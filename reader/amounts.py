@@ -2,7 +2,7 @@
 import re
 from decimal import Decimal
 
-DASHES = {"-", "–", "—", "‒"}
+DASHES = {"-", "\u2013", "\u2014", "\u2012"}
 _NUM = re.compile(r"^\(?-?[\d,]+(\.\d+)?\)?$")
 
 

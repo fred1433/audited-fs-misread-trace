@@ -1,0 +1,11 @@
+{
+ "name": "SSMxT_2022v1.0 (Suruhanjaya Syarikat Malaysia)",
+ "url": "https://www.ssm.com.my/Pages/Register_Business_Company_LLP/Company/document/SSMxT_2022v1.zip",
+ "sha256": "90f3d98aa4d9fa16609739914028f0c975abf1a57c9bf7f0a06661e7ed5389b6",
+ "entry_point": "FS-MFRS: https://mbrs.ssm.com.my/taxonomy/SSMxT2022v1.0/rep/ssm/ca-2016/fs/mfrs/ssmt-fs-mfrs_2022-12-31_entry_point.xsd",
+ "roles_used": {
+  "210000": "Statement of financial position, current/non-current",
+  "310000": "Statement of profit or loss, by function of expense"
+ },
+ "architecture_document": "https://www.ssm.com.my/Pages/Register_Business_Company_LLP/Company/document/SSMxT2022_Architecture_Document.pdf"
+}

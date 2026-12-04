@@ -3,3 +3,6 @@ work/
 __pycache__/
 .pytest_cache/
 runs/scratch/
+runs/repro/
+deploy/
+runs/*/xbrl/*_arelle.txt

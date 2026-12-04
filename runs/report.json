@@ -1,0 +1,5001 @@
+{
+ "alb_facts": [
+  {
+   "concept": "ifrs-full_PropertyPlantAndEquipment",
+   "concept_as": "ifrs-full_PropertyPlantAndEquipment",
+   "context": "ok",
+   "label": "Property, plant and equipment",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "38,878",
+   "read_as": "38,878",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_PropertyPlantAndEquipment",
+   "concept_as": "ifrs-full_PropertyPlantAndEquipment",
+   "context": "ok",
+   "label": "Property, plant and equipment",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "31,230",
+   "read_as": "31,230",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_PropertyPlantAndEquipment",
+   "concept_as": "ifrs-full_PropertyPlantAndEquipment",
+   "context": "ok",
+   "label": "Property, plant and equipment",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "4",
+   "read_as": "4",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_PropertyPlantAndEquipment",
+   "concept_as": "ifrs-full_PropertyPlantAndEquipment",
+   "context": "ok",
+   "label": "Property, plant and equipment",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "5",
+   "read_as": "5",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_RightofuseAssets",
+   "concept_as": "ifrs-full_RightofuseAssets",
+   "context": "ok",
+   "label": "Right-of-use assets",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "39,991",
+   "read_as": "39,991",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_RightofuseAssets",
+   "concept_as": "ifrs-full_RightofuseAssets",
+   "context": "ok",
+   "label": "Right-of-use assets",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "4,427",
+   "read_as": "4,427",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_RightofuseAssets",
+   "concept_as": "ifrs-full_RightofuseAssets",
+   "context": "ok",
+   "label": "Right-of-use assets",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "258",
+   "read_as": "258",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_RightofuseAssets",
+   "concept_as": "ifrs-full_RightofuseAssets",
+   "context": "ok",
+   "label": "Right-of-use assets",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "325",
+   "read_as": "325",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_InvestmentsInSubsidiaries",
+   "concept_as": "ifrs-full_InvestmentsInSubsidiaries",
+   "context": "ok",
+   "label": "Investments in subsidiaries",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_InvestmentsInSubsidiaries",
+   "concept_as": "ifrs-full_InvestmentsInSubsidiaries",
+   "context": "ok",
+   "label": "Investments in subsidiaries",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_InvestmentsInSubsidiaries",
+   "concept_as": "ifrs-full_InvestmentsInSubsidiaries",
+   "context": "ok",
+   "label": "Investments in subsidiaries",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "22,474",
+   "read_as": "22,474",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_InvestmentsInSubsidiaries",
+   "concept_as": "ifrs-full_InvestmentsInSubsidiaries",
+   "context": "ok",
+   "label": "Investments in subsidiaries",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "22,474",
+   "read_as": "22,474",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_NoncurrentReceivables",
+   "concept_as": "ifrs-full_NoncurrentReceivables",
+   "context": "ok",
+   "label": "Trade and other receivables (non-current)",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "1,305",
+   "read_as": "1,305",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_NoncurrentReceivables",
+   "concept_as": "ifrs-full_NoncurrentReceivables",
+   "context": "ok",
+   "label": "Trade and other receivables (non-current)",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "3,449",
+   "read_as": "3,449",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_NoncurrentReceivables",
+   "concept_as": "ifrs-full_NoncurrentReceivables",
+   "context": "ok",
+   "label": "Trade and other receivables (non-current)",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "1,305",
+   "read_as": "1,305",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_NoncurrentReceivables",
+   "concept_as": "ifrs-full_NoncurrentReceivables",
+   "context": "ok",
+   "label": "Trade and other receivables (non-current)",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "3,449",
+   "read_as": "3,449",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_NoncurrentAssets",
+   "concept_as": "ifrs-full_NoncurrentAssets",
+   "context": "ok",
+   "label": "[Total non-current assets]",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "80,174",
+   "read_as": "80,174",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_NoncurrentAssets",
+   "concept_as": "ifrs-full_NoncurrentAssets",
+   "context": "ok",
+   "label": "[Total non-current assets]",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "39,106",
+   "read_as": "39,106",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_NoncurrentAssets",
+   "concept_as": "ifrs-full_NoncurrentAssets",
+   "context": "ok",
+   "label": "[Total non-current assets]",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "24,041",
+   "read_as": "24,041",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_NoncurrentAssets",
+   "concept_as": "ifrs-full_NoncurrentAssets",
+   "context": "ok",
+   "label": "[Total non-current assets]",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "26,253",
+   "read_as": "26,253",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_TradeAndOtherCurrentReceivables",
+   "concept_as": "ifrs-full_TradeAndOtherCurrentReceivables",
+   "context": "ok",
+   "label": "Trade and other receivables (current)",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "9,092",
+   "read_as": "9,092",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_TradeAndOtherCurrentReceivables",
+   "concept_as": "ifrs-full_TradeAndOtherCurrentReceivables",
+   "context": "ok",
+   "label": "Trade and other receivables (current)",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "8,964",
+   "read_as": "8,964",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_TradeAndOtherCurrentReceivables",
+   "concept_as": "ifrs-full_TradeAndOtherCurrentReceivables",
+   "context": "ok",
+   "label": "Trade and other receivables (current)",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "2,178",
+   "read_as": "2,178",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_TradeAndOtherCurrentReceivables",
+   "concept_as": "ifrs-full_TradeAndOtherCurrentReceivables",
+   "context": "ok",
+   "label": "Trade and other receivables (current)",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "1,045",
+   "read_as": "1,045",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_CurrentTaxAssetsCurrent",
+   "concept_as": "ifrs-full_CurrentTaxAssetsCurrent",
+   "context": "ok",
+   "label": "Current tax assets",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "616",
+   "read_as": "616",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_CurrentTaxAssetsCurrent",
+   "concept_as": "ifrs-full_CurrentTaxAssetsCurrent",
+   "context": "ok",
+   "label": "Current tax assets",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "405",
+   "read_as": "405",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_CurrentTaxAssetsCurrent",
+   "concept_as": "ifrs-full_CurrentTaxAssetsCurrent",
+   "context": "ok",
+   "label": "Current tax assets",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "1",
+   "read_as": "1",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_CurrentTaxAssetsCurrent",
+   "concept_as": "ifrs-full_CurrentTaxAssetsCurrent",
+   "context": "ok",
+   "label": "Current tax assets",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "4",
+   "read_as": "4",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_CurrentInvestments",
+   "concept_as": "ifrs-full_CurrentInvestments",
+   "context": "ok",
+   "label": "Other investments",
+   "mapping": "ok",
+   "mapping_status": "judgement",
+   "page": 70,
+   "printed": "712",
+   "read_as": "712",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_CurrentInvestments",
+   "concept_as": "ifrs-full_CurrentInvestments",
+   "context": "ok",
+   "label": "Other investments",
+   "mapping": "ok",
+   "mapping_status": "judgement",
+   "page": 70,
+   "printed": "688",
+   "read_as": "688",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_CurrentInvestments",
+   "concept_as": "ifrs-full_CurrentInvestments",
+   "context": "ok",
+   "label": "Other investments",
+   "mapping": "ok",
+   "mapping_status": "judgement",
+   "page": 70,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_CurrentInvestments",
+   "concept_as": "ifrs-full_CurrentInvestments",
+   "context": "ok",
+   "label": "Other investments",
+   "mapping": "ok",
+   "mapping_status": "judgement",
+   "page": 70,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ssmt_CashAndBankBalances",
+   "concept_as": "ssmt_CashAndBankBalances",
+   "context": "ok",
+   "label": "Cash and bank balances",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "4,628",
+   "read_as": "4,628",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ssmt_CashAndBankBalances",
+   "concept_as": "ssmt_CashAndBankBalances",
+   "context": "ok",
+   "label": "Cash and bank balances",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "4,608",
+   "read_as": "4,608",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ssmt_CashAndBankBalances",
+   "concept_as": "ssmt_CashAndBankBalances",
+   "context": "ok",
+   "label": "Cash and bank balances",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "14",
+   "read_as": "14",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ssmt_CashAndBankBalances",
+   "concept_as": "ssmt_CashAndBankBalances",
+   "context": "ok",
+   "label": "Cash and bank balances",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "8",
+   "read_as": "8",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_CurrentAssets",
+   "concept_as": "ifrs-full_CurrentAssets",
+   "context": "ok",
+   "label": "[Total current assets]",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "15,048",
+   "read_as": "15,048",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_CurrentAssets",
+   "concept_as": "ifrs-full_CurrentAssets",
+   "context": "ok",
+   "label": "[Total current assets]",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "14,665",
+   "read_as": "14,665",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_CurrentAssets",
+   "concept_as": "ifrs-full_CurrentAssets",
+   "context": "ok",
+   "label": "[Total current assets]",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "2,193",
+   "read_as": "2,193",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_CurrentAssets",
+   "concept_as": "ifrs-full_CurrentAssets",
+   "context": "ok",
+   "label": "[Total current assets]",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "1,057",
+   "read_as": "1,057",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_Assets",
+   "concept_as": "ifrs-full_Assets",
+   "context": "ok",
+   "label": "TOTAL ASSETS",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "95,222",
+   "read_as": "95,222",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_Assets",
+   "concept_as": "ifrs-full_Assets",
+   "context": "ok",
+   "label": "TOTAL ASSETS",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "53,771",
+   "read_as": "53,771",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_Assets",
+   "concept_as": "ifrs-full_Assets",
+   "context": "ok",
+   "label": "TOTAL ASSETS",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "26,234",
+   "read_as": "26,234",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_Assets",
+   "concept_as": "ifrs-full_Assets",
+   "context": "ok",
+   "label": "TOTAL ASSETS",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "27,310",
+   "read_as": "27,310",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_IssuedCapital",
+   "concept_as": "ifrs-full_IssuedCapital",
+   "context": "ok",
+   "label": "Share capital",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "23,664",
+   "read_as": "23,664",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_IssuedCapital",
+   "concept_as": "ifrs-full_IssuedCapital",
+   "context": "ok",
+   "label": "Share capital",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "23,664",
+   "read_as": "23,664",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_IssuedCapital",
+   "concept_as": "ifrs-full_IssuedCapital",
+   "context": "ok",
+   "label": "Share capital",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "23,664",
+   "read_as": "23,664",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_IssuedCapital",
+   "concept_as": "ifrs-full_IssuedCapital",
+   "context": "ok",
+   "label": "Share capital",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "23,664",
+   "read_as": "23,664",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_RetainedEarnings",
+   "concept_as": "ifrs-full_RetainedEarnings",
+   "context": "ok",
+   "label": "Accumulated losses",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "(15,563)",
+   "read_as": "(15,563)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_RetainedEarnings",
+   "concept_as": "ifrs-full_RetainedEarnings",
+   "context": "ok",
+   "label": "Accumulated losses",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "(14,563)",
+   "read_as": "(14,563)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_RetainedEarnings",
+   "concept_as": "ifrs-full_RetainedEarnings",
+   "context": "ok",
+   "label": "Accumulated losses",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "(8,556)",
+   "read_as": "(8,556)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_RetainedEarnings",
+   "concept_as": "ifrs-full_RetainedEarnings",
+   "context": "ok",
+   "label": "Accumulated losses",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "(7,818)",
+   "read_as": "(7,818)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_OtherReserves",
+   "concept_as": null,
+   "context": "ok",
+   "label": "Merger reserve",
+   "mapping": "abstained",
+   "mapping_status": "judgement",
+   "page": 70,
+   "printed": "8,526",
+   "read_as": "8,526",
+   "reading": "ok",
+   "result": "abstained",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_OtherReserves",
+   "concept_as": null,
+   "context": "ok",
+   "label": "Merger reserve",
+   "mapping": "abstained",
+   "mapping_status": "judgement",
+   "page": 70,
+   "printed": "8,526",
+   "read_as": "8,526",
+   "reading": "ok",
+   "result": "abstained",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_OtherReserves",
+   "concept_as": null,
+   "context": "ok",
+   "label": "Merger reserve",
+   "mapping": "abstained",
+   "mapping_status": "judgement",
+   "page": 70,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "abstained",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_OtherReserves",
+   "concept_as": null,
+   "context": "ok",
+   "label": "Merger reserve",
+   "mapping": "abstained",
+   "mapping_status": "judgement",
+   "page": 70,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "abstained",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_EquityAttributableToOwnersOfParent",
+   "concept_as": "ifrs-full_EquityAttributableToOwnersOfParent",
+   "context": "ok",
+   "label": "[Equity attributable to owners of the parent]",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "16,627",
+   "read_as": "16,627",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_EquityAttributableToOwnersOfParent",
+   "concept_as": "ifrs-full_EquityAttributableToOwnersOfParent",
+   "context": "ok",
+   "label": "[Equity attributable to owners of the parent]",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "17,627",
+   "read_as": "17,627",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_EquityAttributableToOwnersOfParent",
+   "concept_as": "ifrs-full_EquityAttributableToOwnersOfParent",
+   "context": "ok",
+   "label": "[Equity attributable to owners of the parent]",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "15,108",
+   "read_as": "15,108",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_EquityAttributableToOwnersOfParent",
+   "concept_as": "ifrs-full_EquityAttributableToOwnersOfParent",
+   "context": "ok",
+   "label": "[Equity attributable to owners of the parent]",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "15,846",
+   "read_as": "15,846",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_NoncontrollingInterests",
+   "concept_as": "ifrs-full_NoncontrollingInterests",
+   "context": "ok",
+   "label": "Non-controlling interests",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "8,160",
+   "read_as": "8,160",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_NoncontrollingInterests",
+   "concept_as": "ifrs-full_NoncontrollingInterests",
+   "context": "ok",
+   "label": "Non-controlling interests",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "7,825",
+   "read_as": "7,825",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_NoncontrollingInterests",
+   "concept_as": "ifrs-full_NoncontrollingInterests",
+   "context": "ok",
+   "label": "Non-controlling interests",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_NoncontrollingInterests",
+   "concept_as": "ifrs-full_NoncontrollingInterests",
+   "context": "ok",
+   "label": "Non-controlling interests",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_Equity",
+   "concept_as": "ifrs-full_Equity",
+   "context": "ok",
+   "label": "TOTAL EQUITY",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "24,787",
+   "read_as": "24,787",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_Equity",
+   "concept_as": "ifrs-full_Equity",
+   "context": "ok",
+   "label": "TOTAL EQUITY",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "25,452",
+   "read_as": "25,452",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_Equity",
+   "concept_as": "ifrs-full_Equity",
+   "context": "ok",
+   "label": "TOTAL EQUITY",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "15,108",
+   "read_as": "15,108",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_Equity",
+   "concept_as": "ifrs-full_Equity",
+   "context": "ok",
+   "label": "TOTAL EQUITY",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "15,846",
+   "read_as": "15,846",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ssmt-mfrs_NoncurrentFinanceLeaseLiabilities",
+   "concept_as": "ssmt-mfrs_NoncurrentFinanceLeaseLiabilities",
+   "context": "ok",
+   "label": "Lease liabilities (non-current)",
+   "mapping": "ok",
+   "mapping_status": "judgement",
+   "page": 70,
+   "printed": "36,108",
+   "read_as": "36,108",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ssmt-mfrs_NoncurrentFinanceLeaseLiabilities",
+   "concept_as": "ssmt-mfrs_NoncurrentFinanceLeaseLiabilities",
+   "context": "ok",
+   "label": "Lease liabilities (non-current)",
+   "mapping": "ok",
+   "mapping_status": "judgement",
+   "page": 70,
+   "printed": "1,771",
+   "read_as": "1,771",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ssmt-mfrs_NoncurrentFinanceLeaseLiabilities",
+   "concept_as": "ssmt-mfrs_NoncurrentFinanceLeaseLiabilities",
+   "context": "ok",
+   "label": "Lease liabilities (non-current)",
+   "mapping": "ok",
+   "mapping_status": "judgement",
+   "page": 70,
+   "printed": "179",
+   "read_as": "179",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ssmt-mfrs_NoncurrentFinanceLeaseLiabilities",
+   "concept_as": "ssmt-mfrs_NoncurrentFinanceLeaseLiabilities",
+   "context": "ok",
+   "label": "Lease liabilities (non-current)",
+   "mapping": "ok",
+   "mapping_status": "judgement",
+   "page": 70,
+   "printed": "236",
+   "read_as": "236",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_DeferredTaxLiabilities",
+   "concept_as": "ifrs-full_DeferredTaxLiabilities",
+   "context": "ok",
+   "label": "Deferred tax liabilities",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "2,299",
+   "read_as": "2,299",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_DeferredTaxLiabilities",
+   "concept_as": "ifrs-full_DeferredTaxLiabilities",
+   "context": "ok",
+   "label": "Deferred tax liabilities",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "2,259",
+   "read_as": "2,259",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_DeferredTaxLiabilities",
+   "concept_as": "ifrs-full_DeferredTaxLiabilities",
+   "context": "ok",
+   "label": "Deferred tax liabilities",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_DeferredTaxLiabilities",
+   "concept_as": "ifrs-full_DeferredTaxLiabilities",
+   "context": "ok",
+   "label": "Deferred tax liabilities",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_LongtermBorrowings",
+   "concept_as": "ifrs-full_LongtermBorrowings",
+   "context": "ok",
+   "label": "Borrowing (non-current)",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "15,802",
+   "read_as": "15,802",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_LongtermBorrowings",
+   "concept_as": "ifrs-full_LongtermBorrowings",
+   "context": "ok",
+   "label": "Borrowing (non-current)",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "11,955",
+   "read_as": "11,955",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_LongtermBorrowings",
+   "concept_as": "ifrs-full_LongtermBorrowings",
+   "context": "ok",
+   "label": "Borrowing (non-current)",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_LongtermBorrowings",
+   "concept_as": "ifrs-full_LongtermBorrowings",
+   "context": "ok",
+   "label": "Borrowing (non-current)",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_NoncurrentLiabilities",
+   "concept_as": "ifrs-full_NoncurrentLiabilities",
+   "context": "ok",
+   "label": "[Total non-current liabilities]",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "54,209",
+   "read_as": "54,209",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_NoncurrentLiabilities",
+   "concept_as": "ifrs-full_NoncurrentLiabilities",
+   "context": "ok",
+   "label": "[Total non-current liabilities]",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "15,985",
+   "read_as": "15,985",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_NoncurrentLiabilities",
+   "concept_as": "ifrs-full_NoncurrentLiabilities",
+   "context": "ok",
+   "label": "[Total non-current liabilities]",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "179",
+   "read_as": "179",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_NoncurrentLiabilities",
+   "concept_as": "ifrs-full_NoncurrentLiabilities",
+   "context": "ok",
+   "label": "[Total non-current liabilities]",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "236",
+   "read_as": "236",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ssmt-mfrs_CurrentFinanceLeaseLiabilities",
+   "concept_as": "ssmt-mfrs_CurrentFinanceLeaseLiabilities",
+   "context": "ok",
+   "label": "Lease liabilities (current)",
+   "mapping": "ok",
+   "mapping_status": "judgement",
+   "page": 70,
+   "printed": "2,154",
+   "read_as": "2,154",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ssmt-mfrs_CurrentFinanceLeaseLiabilities",
+   "concept_as": "ssmt-mfrs_CurrentFinanceLeaseLiabilities",
+   "context": "ok",
+   "label": "Lease liabilities (current)",
+   "mapping": "ok",
+   "mapping_status": "judgement",
+   "page": 70,
+   "printed": "1,715",
+   "read_as": "1,715",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ssmt-mfrs_CurrentFinanceLeaseLiabilities",
+   "concept_as": "ssmt-mfrs_CurrentFinanceLeaseLiabilities",
+   "context": "ok",
+   "label": "Lease liabilities (current)",
+   "mapping": "ok",
+   "mapping_status": "judgement",
+   "page": 70,
+   "printed": "57",
+   "read_as": "57",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ssmt-mfrs_CurrentFinanceLeaseLiabilities",
+   "concept_as": "ssmt-mfrs_CurrentFinanceLeaseLiabilities",
+   "context": "ok",
+   "label": "Lease liabilities (current)",
+   "mapping": "ok",
+   "mapping_status": "judgement",
+   "page": 70,
+   "printed": "54",
+   "read_as": "54",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_TradeAndOtherCurrentPayables",
+   "concept_as": "ifrs-full_TradeAndOtherCurrentPayables",
+   "context": "ok",
+   "label": "Trade and other payables",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "11,672",
+   "read_as": "11,672",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_TradeAndOtherCurrentPayables",
+   "concept_as": "ifrs-full_TradeAndOtherCurrentPayables",
+   "context": "ok",
+   "label": "Trade and other payables",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "10,503",
+   "read_as": "10,503",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_TradeAndOtherCurrentPayables",
+   "concept_as": "ifrs-full_TradeAndOtherCurrentPayables",
+   "context": "ok",
+   "label": "Trade and other payables",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "10,890",
+   "read_as": "10,890",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_TradeAndOtherCurrentPayables",
+   "concept_as": "ifrs-full_TradeAndOtherCurrentPayables",
+   "context": "ok",
+   "label": "Trade and other payables",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "11,174",
+   "read_as": "11,174",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_CurrentPortionOfLongtermBorrowings",
+   "concept_as": "ifrs-full_CurrentPortionOfLongtermBorrowings",
+   "context": "ok",
+   "label": "Borrowing (current)",
+   "mapping": "ok",
+   "mapping_status": "judgement",
+   "page": 70,
+   "printed": "2,400",
+   "read_as": "2,400",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_CurrentPortionOfLongtermBorrowings",
+   "concept_as": "ifrs-full_CurrentPortionOfLongtermBorrowings",
+   "context": "ok",
+   "label": "Borrowing (current)",
+   "mapping": "ok",
+   "mapping_status": "judgement",
+   "page": 70,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_CurrentPortionOfLongtermBorrowings",
+   "concept_as": "ifrs-full_CurrentPortionOfLongtermBorrowings",
+   "context": "ok",
+   "label": "Borrowing (current)",
+   "mapping": "ok",
+   "mapping_status": "judgement",
+   "page": 70,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_CurrentPortionOfLongtermBorrowings",
+   "concept_as": "ifrs-full_CurrentPortionOfLongtermBorrowings",
+   "context": "ok",
+   "label": "Borrowing (current)",
+   "mapping": "ok",
+   "mapping_status": "judgement",
+   "page": 70,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_CurrentTaxLiabilitiesCurrent",
+   "concept_as": "ifrs-full_CurrentTaxLiabilitiesCurrent",
+   "context": "ok",
+   "label": "Current tax liabilities",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_CurrentTaxLiabilitiesCurrent",
+   "concept_as": "ifrs-full_CurrentTaxLiabilitiesCurrent",
+   "context": "ok",
+   "label": "Current tax liabilities",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "116",
+   "read_as": "116",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_CurrentTaxLiabilitiesCurrent",
+   "concept_as": "ifrs-full_CurrentTaxLiabilitiesCurrent",
+   "context": "ok",
+   "label": "Current tax liabilities",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_CurrentTaxLiabilitiesCurrent",
+   "concept_as": "ifrs-full_CurrentTaxLiabilitiesCurrent",
+   "context": "ok",
+   "label": "Current tax liabilities",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_CurrentLiabilities",
+   "concept_as": "ifrs-full_CurrentLiabilities",
+   "context": "ok",
+   "label": "[Total current liabilities]",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "16,226",
+   "read_as": "16,226",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_CurrentLiabilities",
+   "concept_as": "ifrs-full_CurrentLiabilities",
+   "context": "ok",
+   "label": "[Total current liabilities]",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "12,334",
+   "read_as": "12,334",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_CurrentLiabilities",
+   "concept_as": "ifrs-full_CurrentLiabilities",
+   "context": "ok",
+   "label": "[Total current liabilities]",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "10,947",
+   "read_as": "10,947",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_CurrentLiabilities",
+   "concept_as": "ifrs-full_CurrentLiabilities",
+   "context": "ok",
+   "label": "[Total current liabilities]",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "11,228",
+   "read_as": "11,228",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_Liabilities",
+   "concept_as": "ifrs-full_Liabilities",
+   "context": "ok",
+   "label": "TOTAL LIABILITIES",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "70,435",
+   "read_as": "70,435",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_Liabilities",
+   "concept_as": "ifrs-full_Liabilities",
+   "context": "ok",
+   "label": "TOTAL LIABILITIES",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "28,319",
+   "read_as": "28,319",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_Liabilities",
+   "concept_as": "ifrs-full_Liabilities",
+   "context": "ok",
+   "label": "TOTAL LIABILITIES",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "11,126",
+   "read_as": "11,126",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_Liabilities",
+   "concept_as": "ifrs-full_Liabilities",
+   "context": "ok",
+   "label": "TOTAL LIABILITIES",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "11,464",
+   "read_as": "11,464",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_EquityAndLiabilities",
+   "concept_as": "ifrs-full_EquityAndLiabilities",
+   "context": "ok",
+   "label": "TOTAL EQUITY AND LIABILITIES",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "95,222",
+   "read_as": "95,222",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_EquityAndLiabilities",
+   "concept_as": "ifrs-full_EquityAndLiabilities",
+   "context": "ok",
+   "label": "TOTAL EQUITY AND LIABILITIES",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "53,771",
+   "read_as": "53,771",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_EquityAndLiabilities",
+   "concept_as": "ifrs-full_EquityAndLiabilities",
+   "context": "ok",
+   "label": "TOTAL EQUITY AND LIABILITIES",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "26,234",
+   "read_as": "26,234",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_EquityAndLiabilities",
+   "concept_as": "ifrs-full_EquityAndLiabilities",
+   "context": "ok",
+   "label": "TOTAL EQUITY AND LIABILITIES",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 70,
+   "printed": "27,310",
+   "read_as": "27,310",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_Revenue",
+   "concept_as": "ifrs-full_Revenue",
+   "context": "ok",
+   "label": "Revenue",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "33,382",
+   "read_as": "33,382",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_Revenue",
+   "concept_as": "ifrs-full_Revenue",
+   "context": "ok",
+   "label": "Revenue",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "31,442",
+   "read_as": "31,442",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_Revenue",
+   "concept_as": "ifrs-full_Revenue",
+   "context": "ok",
+   "label": "Revenue",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "2,028",
+   "read_as": "2,028",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_Revenue",
+   "concept_as": "ifrs-full_Revenue",
+   "context": "ok",
+   "label": "Revenue",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "4,655",
+   "read_as": "4,655",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_CostOfSales",
+   "concept_as": "ifrs-full_CostOfSales",
+   "context": "ok",
+   "label": "Cost of sales",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "(22,993)",
+   "read_as": "(22,993)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_CostOfSales",
+   "concept_as": "ifrs-full_CostOfSales",
+   "context": "ok",
+   "label": "Cost of sales",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "(25,292)",
+   "read_as": "(25,292)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_CostOfSales",
+   "concept_as": "ifrs-full_CostOfSales",
+   "context": "ok",
+   "label": "Cost of sales",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_CostOfSales",
+   "concept_as": "ifrs-full_CostOfSales",
+   "context": "ok",
+   "label": "Cost of sales",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_GrossProfit",
+   "concept_as": "ifrs-full_GrossProfit",
+   "context": "ok",
+   "label": "Gross profit",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "10,389",
+   "read_as": "10,389",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_GrossProfit",
+   "concept_as": "ifrs-full_GrossProfit",
+   "context": "ok",
+   "label": "Gross profit",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "6,150",
+   "read_as": "6,150",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_GrossProfit",
+   "concept_as": "ifrs-full_GrossProfit",
+   "context": "ok",
+   "label": "Gross profit",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "2,028",
+   "read_as": "2,028",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_GrossProfit",
+   "concept_as": "ifrs-full_GrossProfit",
+   "context": "ok",
+   "label": "Gross profit",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "4,655",
+   "read_as": "4,655",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_OtherIncome",
+   "concept_as": "ifrs-full_OtherIncome",
+   "context": "ok",
+   "label": "Other operating income",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "955",
+   "read_as": "955",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_OtherIncome",
+   "concept_as": "ifrs-full_OtherIncome",
+   "context": "ok",
+   "label": "Other operating income",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "985",
+   "read_as": "985",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_OtherIncome",
+   "concept_as": "ifrs-full_OtherIncome",
+   "context": "ok",
+   "label": "Other operating income",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "1",
+   "read_as": "1",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_OtherIncome",
+   "concept_as": "ifrs-full_OtherIncome",
+   "context": "ok",
+   "label": "Other operating income",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_AdministrativeExpense",
+   "concept_as": "ifrs-full_AdministrativeExpense",
+   "context": "ok",
+   "label": "Administrative and other operating expenses",
+   "mapping": "ok",
+   "mapping_status": "judgement",
+   "page": 71,
+   "printed": "(7,868)",
+   "read_as": "(7,868)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_AdministrativeExpense",
+   "concept_as": "ifrs-full_AdministrativeExpense",
+   "context": "ok",
+   "label": "Administrative and other operating expenses",
+   "mapping": "ok",
+   "mapping_status": "judgement",
+   "page": 71,
+   "printed": "(6,688)",
+   "read_as": "(6,688)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_AdministrativeExpense",
+   "concept_as": "ifrs-full_AdministrativeExpense",
+   "context": "ok",
+   "label": "Administrative and other operating expenses",
+   "mapping": "ok",
+   "mapping_status": "judgement",
+   "page": 71,
+   "printed": "(2,810)",
+   "read_as": "(2,810)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_AdministrativeExpense",
+   "concept_as": "ifrs-full_AdministrativeExpense",
+   "context": "ok",
+   "label": "Administrative and other operating expenses",
+   "mapping": "ok",
+   "mapping_status": "judgement",
+   "page": 71,
+   "printed": "(2,474)",
+   "read_as": "(2,474)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_FinanceCosts",
+   "concept_as": "ifrs-full_FinanceCosts",
+   "context": "ok",
+   "label": "Finance costs",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "(1,871)",
+   "read_as": "(1,871)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_FinanceCosts",
+   "concept_as": "ifrs-full_FinanceCosts",
+   "context": "ok",
+   "label": "Finance costs",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "(297)",
+   "read_as": "(297)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_FinanceCosts",
+   "concept_as": "ifrs-full_FinanceCosts",
+   "context": "ok",
+   "label": "Finance costs",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "(375)",
+   "read_as": "(375)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_FinanceCosts",
+   "concept_as": "ifrs-full_FinanceCosts",
+   "context": "ok",
+   "label": "Finance costs",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "(302)",
+   "read_as": "(302)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_ImpairmentLossImpairmentGainAndReversalOfImpairmentLossDeterminedInAccordanceWithIFRS9",
+   "concept_as": null,
+   "context": "ok",
+   "label": "Net gains/(losses) on impairment of financial assets",
+   "mapping": "not scored",
+   "mapping_status": "ambiguous",
+   "page": 71,
+   "printed": "443",
+   "read_as": "443",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_ImpairmentLossImpairmentGainAndReversalOfImpairmentLossDeterminedInAccordanceWithIFRS9",
+   "concept_as": null,
+   "context": "ok",
+   "label": "Net gains/(losses) on impairment of financial assets",
+   "mapping": "not scored",
+   "mapping_status": "ambiguous",
+   "page": 71,
+   "printed": "(2,006)",
+   "read_as": "(2,006)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_ImpairmentLossImpairmentGainAndReversalOfImpairmentLossDeterminedInAccordanceWithIFRS9",
+   "concept_as": null,
+   "context": "ok",
+   "label": "Net gains/(losses) on impairment of financial assets",
+   "mapping": "not scored",
+   "mapping_status": "ambiguous",
+   "page": 71,
+   "printed": "418",
+   "read_as": "418",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_ImpairmentLossImpairmentGainAndReversalOfImpairmentLossDeterminedInAccordanceWithIFRS9",
+   "concept_as": null,
+   "context": "ok",
+   "label": "Net gains/(losses) on impairment of financial assets",
+   "mapping": "not scored",
+   "mapping_status": "ambiguous",
+   "page": 71,
+   "printed": "(1,872)",
+   "read_as": "(1,872)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_ProfitLossBeforeTax",
+   "concept_as": "ifrs-full_ProfitLossBeforeTax",
+   "context": "ok",
+   "label": "Profit/(Loss) before tax",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "2,048",
+   "read_as": "2,048",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_ProfitLossBeforeTax",
+   "concept_as": "ifrs-full_ProfitLossBeforeTax",
+   "context": "ok",
+   "label": "Profit/(Loss) before tax",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "(1,856)",
+   "read_as": "(1,856)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_ProfitLossBeforeTax",
+   "concept_as": "ifrs-full_ProfitLossBeforeTax",
+   "context": "ok",
+   "label": "Profit/(Loss) before tax",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "(738)",
+   "read_as": "(738)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_ProfitLossBeforeTax",
+   "concept_as": "ifrs-full_ProfitLossBeforeTax",
+   "context": "ok",
+   "label": "Profit/(Loss) before tax",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "7",
+   "read_as": "7",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_IncomeTaxExpenseContinuingOperations",
+   "concept_as": "ifrs-full_IncomeTaxExpenseContinuingOperations",
+   "context": "ok",
+   "label": "Tax expense",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "(1,341)",
+   "read_as": "(1,341)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_IncomeTaxExpenseContinuingOperations",
+   "concept_as": "ifrs-full_IncomeTaxExpenseContinuingOperations",
+   "context": "ok",
+   "label": "Tax expense",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "(1,086)",
+   "read_as": "(1,086)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_IncomeTaxExpenseContinuingOperations",
+   "concept_as": "ifrs-full_IncomeTaxExpenseContinuingOperations",
+   "context": "ok",
+   "label": "Tax expense",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_IncomeTaxExpenseContinuingOperations",
+   "concept_as": "ifrs-full_IncomeTaxExpenseContinuingOperations",
+   "context": "ok",
+   "label": "Tax expense",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_ProfitLoss",
+   "concept_as": "ifrs-full_ProfitLoss",
+   "context": "ok",
+   "label": "Profit/(Loss) for the financial year",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "707",
+   "read_as": "707",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_ProfitLoss",
+   "concept_as": "ifrs-full_ProfitLoss",
+   "context": "ok",
+   "label": "Profit/(Loss) for the financial year",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "(2,942)",
+   "read_as": "(2,942)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_ProfitLoss",
+   "concept_as": "ifrs-full_ProfitLoss",
+   "context": "ok",
+   "label": "Profit/(Loss) for the financial year",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "(738)",
+   "read_as": "(738)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_ProfitLoss",
+   "concept_as": "ifrs-full_ProfitLoss",
+   "context": "ok",
+   "label": "Profit/(Loss) for the financial year",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "7",
+   "read_as": "7",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_ProfitLossAttributableToOwnersOfParent",
+   "concept_as": "ifrs-full_ProfitLossAttributableToOwnersOfParent",
+   "context": "ok",
+   "label": "Owners of the parent",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "(1,000)",
+   "read_as": "(1,000)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_ProfitLossAttributableToOwnersOfParent",
+   "concept_as": "ifrs-full_ProfitLossAttributableToOwnersOfParent",
+   "context": "ok",
+   "label": "Owners of the parent",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "(3,741)",
+   "read_as": "(3,741)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_ProfitLossAttributableToOwnersOfParent",
+   "concept_as": "ifrs-full_ProfitLossAttributableToOwnersOfParent",
+   "context": "ok",
+   "label": "Owners of the parent",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "(738)",
+   "read_as": "(738)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_ProfitLossAttributableToOwnersOfParent",
+   "concept_as": "ifrs-full_ProfitLossAttributableToOwnersOfParent",
+   "context": "ok",
+   "label": "Owners of the parent",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "7",
+   "read_as": "7",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_ProfitLossAttributableToNoncontrollingInterests",
+   "concept_as": "ifrs-full_ProfitLossAttributableToNoncontrollingInterests",
+   "context": "ok",
+   "label": "Non-controlling interests",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "1,707",
+   "read_as": "1,707",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_ProfitLossAttributableToNoncontrollingInterests",
+   "concept_as": "ifrs-full_ProfitLossAttributableToNoncontrollingInterests",
+   "context": "ok",
+   "label": "Non-controlling interests",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "799",
+   "read_as": "799",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_ProfitLossAttributableToNoncontrollingInterests",
+   "concept_as": "ifrs-full_ProfitLossAttributableToNoncontrollingInterests",
+   "context": "ok",
+   "label": "Non-controlling interests",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_ProfitLossAttributableToNoncontrollingInterests",
+   "concept_as": "ifrs-full_ProfitLossAttributableToNoncontrollingInterests",
+   "context": "ok",
+   "label": "Non-controlling interests",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "-",
+   "read_as": "-",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_ProfitLoss",
+   "concept_as": "ifrs-full_ProfitLoss",
+   "context": "ok",
+   "label": "[Total attributable]",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "707",
+   "read_as": "707",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_ProfitLoss",
+   "concept_as": "ifrs-full_ProfitLoss",
+   "context": "ok",
+   "label": "[Total attributable]",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "(2,942)",
+   "read_as": "(2,942)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_ProfitLoss",
+   "concept_as": "ifrs-full_ProfitLoss",
+   "context": "ok",
+   "label": "[Total attributable]",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "(738)",
+   "read_as": "(738)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_ProfitLoss",
+   "concept_as": "ifrs-full_ProfitLoss",
+   "context": "ok",
+   "label": "[Total attributable]",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "7",
+   "read_as": "7",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Company",
+   "year": 2024
+  },
+  {
+   "concept": "ifrs-full_BasicEarningsLossPerShare",
+   "concept_as": "ifrs-full_BasicEarningsLossPerShare",
+   "context": "ok",
+   "label": "Loss per ordinary share, basic and diluted",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "(0.21)",
+   "read_as": "(0.21)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2025
+  },
+  {
+   "concept": "ifrs-full_BasicEarningsLossPerShare",
+   "concept_as": "ifrs-full_BasicEarningsLossPerShare",
+   "context": "ok",
+   "label": "Loss per ordinary share, basic and diluted",
+   "mapping": "ok",
+   "mapping_status": "direct",
+   "page": 71,
+   "printed": "(0.79)",
+   "read_as": "(0.79)",
+   "reading": "ok",
+   "result": "exact",
+   "scope": "Group",
+   "year": 2024
+  }
+ ],
+ "alb_p70_rows": {
+  "4": {
+   "cells": {
+    "2": {
+     "bbox": [
+      323.7,
+      223.5,
+      351.7,
+      231.4
+     ],
+     "concept": "ifrs-full_PropertyPlantAndEquipment",
+     "printed": "38,878",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      396.0,
+      223.5,
+      422.4,
+      231.4
+     ],
+     "concept": "ifrs-full_PropertyPlantAndEquipment",
+     "printed": "31,230",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      488.2,
+      223.5,
+      493.2,
+      231.4
+     ],
+     "concept": "ifrs-full_PropertyPlantAndEquipment",
+     "printed": "4",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      559.4,
+      223.5,
+      564.1,
+      231.4
+     ],
+     "concept": "ifrs-full_PropertyPlantAndEquipment",
+     "printed": "5",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "Property, plant and equipment",
+   "section": "Non-current assets"
+  },
+  "5": {
+   "cells": {
+    "2": {
+     "bbox": [
+      323.7,
+      237.2,
+      351.7,
+      245.0
+     ],
+     "concept": "ifrs-full_RightofuseAssets",
+     "printed": "39,991",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      400.8,
+      237.2,
+      422.4,
+      245.0
+     ],
+     "concept": "ifrs-full_RightofuseAssets",
+     "printed": "4,427",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      478.0,
+      237.2,
+      493.2,
+      245.0
+     ],
+     "concept": "ifrs-full_RightofuseAssets",
+     "printed": "258",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      549.8,
+      237.2,
+      564.1,
+      245.0
+     ],
+     "concept": "ifrs-full_RightofuseAssets",
+     "printed": "325",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "Right-of-use assets",
+   "section": "Non-current assets"
+  },
+  "6": {
+   "cells": {
+    "2": {
+     "bbox": [
+      347.9,
+      250.9,
+      351.7,
+      258.7
+     ],
+     "concept": "ifrs-full_InvestmentsInSubsidiaries",
+     "printed": "-",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      418.5,
+      250.9,
+      422.4,
+      258.7
+     ],
+     "concept": "ifrs-full_InvestmentsInSubsidiaries",
+     "printed": "-",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      465.2,
+      250.9,
+      493.2,
+      258.7
+     ],
+     "concept": "ifrs-full_InvestmentsInSubsidiaries",
+     "printed": "22,474",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      537.8,
+      250.9,
+      564.1,
+      258.7
+     ],
+     "concept": "ifrs-full_InvestmentsInSubsidiaries",
+     "printed": "22,474",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "Investments in subsidiaries",
+   "section": "Non-current assets"
+  },
+  "7": {
+   "cells": {
+    "2": {
+     "bbox": [
+      328.8,
+      264.5,
+      351.7,
+      272.4
+     ],
+     "concept": "ifrs-full_NoncurrentReceivables",
+     "printed": "1,305",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      400.8,
+      264.5,
+      422.4,
+      272.4
+     ],
+     "concept": "ifrs-full_NoncurrentReceivables",
+     "printed": "3,449",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      470.3,
+      264.5,
+      493.2,
+      272.4
+     ],
+     "concept": "ifrs-full_NoncurrentReceivables",
+     "printed": "1,305",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      542.6,
+      264.5,
+      564.1,
+      272.4
+     ],
+     "concept": "ifrs-full_NoncurrentReceivables",
+     "printed": "3,449",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "Trade and other receivables",
+   "section": "Non-current assets"
+  },
+  "8": {
+   "cells": {
+    "2": {
+     "bbox": [
+      323.4,
+      278.2,
+      351.5,
+      286.1
+     ],
+     "concept": "ifrs-full_NoncurrentAssets",
+     "printed": "80,174",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      396.0,
+      278.2,
+      422.4,
+      286.1
+     ],
+     "concept": "ifrs-full_NoncurrentAssets",
+     "printed": "39,106",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      465.2,
+      278.2,
+      493.2,
+      286.1
+     ],
+     "concept": "ifrs-full_NoncurrentAssets",
+     "printed": "24,041",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      537.8,
+      278.2,
+      564.1,
+      286.1
+     ],
+     "concept": "ifrs-full_NoncurrentAssets",
+     "printed": "26,253",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "[Total Non-current assets]",
+   "section": "Non-current assets"
+  },
+  "10": {
+   "cells": {
+    "2": {
+     "bbox": [
+      328.8,
+      312.4,
+      351.7,
+      320.3
+     ],
+     "concept": "ifrs-full_TradeAndOtherCurrentReceivables",
+     "printed": "9,092",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      400.8,
+      312.4,
+      422.4,
+      320.3
+     ],
+     "concept": "ifrs-full_TradeAndOtherCurrentReceivables",
+     "printed": "8,964",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      470.3,
+      312.4,
+      493.2,
+      320.3
+     ],
+     "concept": "ifrs-full_TradeAndOtherCurrentReceivables",
+     "printed": "2,178",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      542.6,
+      312.4,
+      564.1,
+      320.3
+     ],
+     "concept": "ifrs-full_TradeAndOtherCurrentReceivables",
+     "printed": "1,045",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "Trade and other receivables",
+   "section": "Current assets"
+  },
+  "11": {
+   "cells": {
+    "2": {
+     "bbox": [
+      336.5,
+      326.1,
+      351.7,
+      334.0
+     ],
+     "concept": "ifrs-full_CurrentTaxAssetsCurrent",
+     "printed": "616",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      408.1,
+      326.1,
+      422.4,
+      334.0
+     ],
+     "concept": "ifrs-full_CurrentTaxAssetsCurrent",
+     "printed": "405",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      488.2,
+      326.1,
+      493.2,
+      334.0
+     ],
+     "concept": "ifrs-full_CurrentTaxAssetsCurrent",
+     "printed": "1",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      559.4,
+      326.1,
+      564.1,
+      334.0
+     ],
+     "concept": "ifrs-full_CurrentTaxAssetsCurrent",
+     "printed": "4",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "Current tax assets",
+   "section": "Current assets"
+  },
+  "12": {
+   "cells": {
+    "2": {
+     "bbox": [
+      336.5,
+      339.8,
+      351.7,
+      347.7
+     ],
+     "concept": "ifrs-full_CurrentInvestments",
+     "printed": "712",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      408.1,
+      339.8,
+      422.4,
+      347.7
+     ],
+     "concept": "ifrs-full_CurrentInvestments",
+     "printed": "688",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      489.4,
+      339.8,
+      493.2,
+      347.7
+     ],
+     "concept": "ifrs-full_CurrentInvestments",
+     "printed": "-",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      560.3,
+      339.8,
+      564.1,
+      347.7
+     ],
+     "concept": "ifrs-full_CurrentInvestments",
+     "printed": "-",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "Other investments",
+   "section": "Current assets"
+  },
+  "13": {
+   "cells": {
+    "2": {
+     "bbox": [
+      328.8,
+      353.5,
+      351.7,
+      361.4
+     ],
+     "concept": "ssmt_CashAndBankBalances",
+     "printed": "4,628",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      400.8,
+      353.5,
+      422.4,
+      361.4
+     ],
+     "concept": "ssmt_CashAndBankBalances",
+     "printed": "4,608",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      483.1,
+      353.5,
+      493.2,
+      361.4
+     ],
+     "concept": "ssmt_CashAndBankBalances",
+     "printed": "14",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      559.4,
+      353.5,
+      564.1,
+      361.4
+     ],
+     "concept": "ssmt_CashAndBankBalances",
+     "printed": "8",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "Cash and bank balances",
+   "section": "Current assets"
+  },
+  "14": {
+   "cells": {
+    "2": {
+     "bbox": [
+      323.4,
+      367.2,
+      351.5,
+      375.0
+     ],
+     "concept": "ifrs-full_CurrentAssets",
+     "printed": "15,048",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      396.0,
+      367.2,
+      422.4,
+      375.0
+     ],
+     "concept": "ifrs-full_CurrentAssets",
+     "printed": "14,665",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      470.3,
+      367.2,
+      493.2,
+      375.0
+     ],
+     "concept": "ifrs-full_CurrentAssets",
+     "printed": "2,193",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      542.6,
+      367.2,
+      564.1,
+      375.0
+     ],
+     "concept": "ifrs-full_CurrentAssets",
+     "printed": "1,057",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "[Total Current assets]",
+   "section": "Current assets"
+  },
+  "15": {
+   "cells": {
+    "2": {
+     "bbox": [
+      323.4,
+      380.8,
+      351.5,
+      388.7
+     ],
+     "concept": "ifrs-full_Assets",
+     "printed": "95,222",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      396.0,
+      380.8,
+      422.4,
+      388.7
+     ],
+     "concept": "ifrs-full_Assets",
+     "printed": "53,771",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      465.2,
+      380.8,
+      493.2,
+      388.7
+     ],
+     "concept": "ifrs-full_Assets",
+     "printed": "26,234",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      537.8,
+      380.8,
+      564.1,
+      388.7
+     ],
+     "concept": "ifrs-full_Assets",
+     "printed": "27,310",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "TOTAL ASSETS",
+   "section": "Current assets"
+  },
+  "18": {
+   "cells": {
+    "2": {
+     "bbox": [
+      323.7,
+      436.4,
+      351.7,
+      444.3
+     ],
+     "concept": "ifrs-full_IssuedCapital",
+     "printed": "23,664",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      396.0,
+      436.4,
+      422.4,
+      444.3
+     ],
+     "concept": "ifrs-full_IssuedCapital",
+     "printed": "23,664",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      465.2,
+      436.4,
+      493.2,
+      444.3
+     ],
+     "concept": "ifrs-full_IssuedCapital",
+     "printed": "23,664",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      537.8,
+      436.4,
+      564.1,
+      444.3
+     ],
+     "concept": "ifrs-full_IssuedCapital",
+     "printed": "23,664",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "Share capital",
+   "section": "Equity attributable to owners of the parent"
+  },
+  "19": {
+   "cells": {
+    "2": {
+     "bbox": [
+      320.3,
+      450.1,
+      355.0,
+      457.9
+     ],
+     "concept": "ifrs-full_RetainedEarnings",
+     "printed": "(15,563)",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      393.2,
+      450.1,
+      425.0,
+      457.9
+     ],
+     "concept": "ifrs-full_RetainedEarnings",
+     "printed": "(14,563)",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      466.8,
+      450.1,
+      496.4,
+      457.9
+     ],
+     "concept": "ifrs-full_RetainedEarnings",
+     "printed": "(8,556)",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      539.7,
+      450.1,
+      566.8,
+      457.9
+     ],
+     "concept": "ifrs-full_RetainedEarnings",
+     "printed": "(7,818)",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "Accumulated losses",
+   "section": "Equity attributable to owners of the parent"
+  },
+  "20": {
+   "cells": {
+    "2": {
+     "bbox": [
+      328.8,
+      463.7,
+      351.7,
+      471.6
+     ],
+     "concept": null,
+     "printed": "8,526",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      400.8,
+      463.7,
+      422.3,
+      471.6
+     ],
+     "concept": null,
+     "printed": "8,526",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      489.4,
+      463.7,
+      493.2,
+      471.6
+     ],
+     "concept": null,
+     "printed": "-",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      560.2,
+      463.7,
+      564.1,
+      471.6
+     ],
+     "concept": null,
+     "printed": "-",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "Merger reserve",
+   "section": "Equity attributable to owners of the parent"
+  },
+  "21": {
+   "cells": {
+    "2": {
+     "bbox": [
+      323.4,
+      477.4,
+      351.5,
+      485.3
+     ],
+     "concept": "ifrs-full_EquityAttributableToOwnersOfParent",
+     "printed": "16,627",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      396.0,
+      477.4,
+      422.3,
+      485.3
+     ],
+     "concept": "ifrs-full_EquityAttributableToOwnersOfParent",
+     "printed": "17,627",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      465.1,
+      477.4,
+      493.2,
+      485.3
+     ],
+     "concept": "ifrs-full_EquityAttributableToOwnersOfParent",
+     "printed": "15,108",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      537.8,
+      477.4,
+      564.1,
+      485.3
+     ],
+     "concept": "ifrs-full_EquityAttributableToOwnersOfParent",
+     "printed": "15,846",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "[Total Equity attributable to owners of the parent]",
+   "section": "Equity attributable to owners of the parent"
+  },
+  "22": {
+   "cells": {
+    "2": {
+     "bbox": [
+      328.5,
+      491.1,
+      351.5,
+      499.0
+     ],
+     "concept": "ifrs-full_NoncontrollingInterests",
+     "printed": "8,160",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      400.8,
+      491.1,
+      422.3,
+      499.0
+     ],
+     "concept": "ifrs-full_NoncontrollingInterests",
+     "printed": "7,825",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      489.4,
+      491.1,
+      493.2,
+      499.0
+     ],
+     "concept": "ifrs-full_NoncontrollingInterests",
+     "printed": "-",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      560.2,
+      491.1,
+      564.1,
+      499.0
+     ],
+     "concept": "ifrs-full_NoncontrollingInterests",
+     "printed": "-",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "Non-controlling interests",
+   "section": "Equity attributable to owners of the parent"
+  },
+  "23": {
+   "cells": {
+    "2": {
+     "bbox": [
+      323.4,
+      504.8,
+      351.5,
+      512.7
+     ],
+     "concept": "ifrs-full_Equity",
+     "printed": "24,787",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      396.0,
+      504.8,
+      422.3,
+      512.7
+     ],
+     "concept": "ifrs-full_Equity",
+     "printed": "25,452",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      465.1,
+      504.8,
+      493.2,
+      512.7
+     ],
+     "concept": "ifrs-full_Equity",
+     "printed": "15,108",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      537.8,
+      504.8,
+      564.1,
+      512.7
+     ],
+     "concept": "ifrs-full_Equity",
+     "printed": "15,846",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "TOTAL EQUITY",
+   "section": "Equity attributable to owners of the parent"
+  },
+  "26": {
+   "cells": {
+    "2": {
+     "bbox": [
+      323.7,
+      559.8,
+      351.7,
+      567.7
+     ],
+     "concept": "ssmt-mfrs_NoncurrentFinanceLeaseLiabilities",
+     "printed": "36,108",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      400.8,
+      559.8,
+      422.3,
+      567.7
+     ],
+     "concept": "ssmt-mfrs_NoncurrentFinanceLeaseLiabilities",
+     "printed": "1,771",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      478.0,
+      559.8,
+      493.2,
+      567.7
+     ],
+     "concept": "ssmt-mfrs_NoncurrentFinanceLeaseLiabilities",
+     "printed": "179",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      549.8,
+      559.8,
+      564.1,
+      567.7
+     ],
+     "concept": "ssmt-mfrs_NoncurrentFinanceLeaseLiabilities",
+     "printed": "236",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "Lease liabilities",
+   "section": "Non-current liabilities"
+  },
+  "27": {
+   "cells": {
+    "2": {
+     "bbox": [
+      328.8,
+      573.5,
+      351.7,
+      581.4
+     ],
+     "concept": "ifrs-full_DeferredTaxLiabilities",
+     "printed": "2,299",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      400.8,
+      573.5,
+      422.3,
+      581.4
+     ],
+     "concept": "ifrs-full_DeferredTaxLiabilities",
+     "printed": "2,259",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      489.4,
+      573.5,
+      493.2,
+      581.4
+     ],
+     "concept": "ifrs-full_DeferredTaxLiabilities",
+     "printed": "-",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      560.2,
+      573.5,
+      564.1,
+      581.4
+     ],
+     "concept": "ifrs-full_DeferredTaxLiabilities",
+     "printed": "-",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "Deferred tax liabilities",
+   "section": "Non-current liabilities"
+  },
+  "28": {
+   "cells": {
+    "2": {
+     "bbox": [
+      323.7,
+      587.2,
+      351.7,
+      595.1
+     ],
+     "concept": "ifrs-full_LongtermBorrowings",
+     "printed": "15,802",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      396.0,
+      587.2,
+      422.3,
+      595.1
+     ],
+     "concept": "ifrs-full_LongtermBorrowings",
+     "printed": "11,955",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      489.4,
+      587.2,
+      493.2,
+      595.1
+     ],
+     "concept": "ifrs-full_LongtermBorrowings",
+     "printed": "-",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      560.2,
+      587.2,
+      564.1,
+      595.1
+     ],
+     "concept": "ifrs-full_LongtermBorrowings",
+     "printed": "-",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "Borrowing",
+   "section": "Non-current liabilities"
+  },
+  "29": {
+   "cells": {
+    "2": {
+     "bbox": [
+      323.4,
+      600.9,
+      351.5,
+      608.7
+     ],
+     "concept": "ifrs-full_NoncurrentLiabilities",
+     "printed": "54,209",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      396.0,
+      600.9,
+      422.3,
+      608.7
+     ],
+     "concept": "ifrs-full_NoncurrentLiabilities",
+     "printed": "15,985",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      478.0,
+      600.9,
+      493.2,
+      608.7
+     ],
+     "concept": "ifrs-full_NoncurrentLiabilities",
+     "printed": "179",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      549.8,
+      600.9,
+      564.1,
+      608.7
+     ],
+     "concept": "ifrs-full_NoncurrentLiabilities",
+     "printed": "236",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "[Total Non-current liabilities]",
+   "section": "Non-current liabilities"
+  },
+  "31": {
+   "cells": {
+    "2": {
+     "bbox": [
+      328.8,
+      635.1,
+      351.7,
+      643.0
+     ],
+     "concept": "ssmt-mfrs_CurrentFinanceLeaseLiabilities",
+     "printed": "2,154",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      400.8,
+      635.1,
+      422.3,
+      643.0
+     ],
+     "concept": "ssmt-mfrs_CurrentFinanceLeaseLiabilities",
+     "printed": "1,715",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      483.1,
+      635.1,
+      493.2,
+      643.0
+     ],
+     "concept": "ssmt-mfrs_CurrentFinanceLeaseLiabilities",
+     "printed": "57",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      554.6,
+      635.1,
+      564.1,
+      643.0
+     ],
+     "concept": "ssmt-mfrs_CurrentFinanceLeaseLiabilities",
+     "printed": "54",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "Lease liabilities",
+   "section": "Current liabilities"
+  },
+  "32": {
+   "cells": {
+    "2": {
+     "bbox": [
+      323.7,
+      648.8,
+      351.7,
+      656.7
+     ],
+     "concept": "ifrs-full_TradeAndOtherCurrentPayables",
+     "printed": "11,672",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      396.0,
+      648.8,
+      422.3,
+      656.7
+     ],
+     "concept": "ifrs-full_TradeAndOtherCurrentPayables",
+     "printed": "10,503",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      465.1,
+      648.8,
+      493.2,
+      656.7
+     ],
+     "concept": "ifrs-full_TradeAndOtherCurrentPayables",
+     "printed": "10,890",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      537.8,
+      648.8,
+      564.1,
+      656.7
+     ],
+     "concept": "ifrs-full_TradeAndOtherCurrentPayables",
+     "printed": "11,174",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "Trade and other payables",
+   "section": "Current liabilities"
+  },
+  "33": {
+   "cells": {
+    "2": {
+     "bbox": [
+      328.8,
+      662.5,
+      351.7,
+      670.3
+     ],
+     "concept": "ifrs-full_CurrentPortionOfLongtermBorrowings",
+     "printed": "2,400",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      418.5,
+      662.5,
+      422.3,
+      670.3
+     ],
+     "concept": "ifrs-full_CurrentPortionOfLongtermBorrowings",
+     "printed": "-",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      489.4,
+      662.5,
+      493.2,
+      670.3
+     ],
+     "concept": "ifrs-full_CurrentPortionOfLongtermBorrowings",
+     "printed": "-",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      560.2,
+      662.5,
+      564.1,
+      670.3
+     ],
+     "concept": "ifrs-full_CurrentPortionOfLongtermBorrowings",
+     "printed": "-",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "Borrowing",
+   "section": "Current liabilities"
+  },
+  "34": {
+   "cells": {
+    "2": {
+     "bbox": [
+      347.9,
+      676.1,
+      351.7,
+      684.0
+     ],
+     "concept": "ifrs-full_CurrentTaxLiabilitiesCurrent",
+     "printed": "-",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      408.1,
+      676.1,
+      422.3,
+      684.0
+     ],
+     "concept": "ifrs-full_CurrentTaxLiabilitiesCurrent",
+     "printed": "116",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      489.4,
+      676.1,
+      493.2,
+      684.0
+     ],
+     "concept": "ifrs-full_CurrentTaxLiabilitiesCurrent",
+     "printed": "-",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      560.2,
+      676.1,
+      564.1,
+      684.0
+     ],
+     "concept": "ifrs-full_CurrentTaxLiabilitiesCurrent",
+     "printed": "-",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "Current tax liabilities",
+   "section": "Current liabilities"
+  },
+  "35": {
+   "cells": {
+    "2": {
+     "bbox": [
+      323.4,
+      689.8,
+      351.5,
+      697.7
+     ],
+     "concept": "ifrs-full_CurrentLiabilities",
+     "printed": "16,226",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      396.0,
+      689.8,
+      422.3,
+      697.7
+     ],
+     "concept": "ifrs-full_CurrentLiabilities",
+     "printed": "12,334",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      465.1,
+      689.8,
+      493.2,
+      697.7
+     ],
+     "concept": "ifrs-full_CurrentLiabilities",
+     "printed": "10,947",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      537.7,
+      689.8,
+      564.1,
+      697.7
+     ],
+     "concept": "ifrs-full_CurrentLiabilities",
+     "printed": "11,228",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "[Total Current liabilities]",
+   "section": "Current liabilities"
+  },
+  "36": {
+   "cells": {
+    "2": {
+     "bbox": [
+      323.4,
+      703.5,
+      351.5,
+      711.4
+     ],
+     "concept": "ifrs-full_Liabilities",
+     "printed": "70,435",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      396.0,
+      703.5,
+      422.3,
+      711.4
+     ],
+     "concept": "ifrs-full_Liabilities",
+     "printed": "28,319",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      465.1,
+      703.5,
+      493.2,
+      711.4
+     ],
+     "concept": "ifrs-full_Liabilities",
+     "printed": "11,126",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      537.7,
+      703.5,
+      564.1,
+      711.4
+     ],
+     "concept": "ifrs-full_Liabilities",
+     "printed": "11,464",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "TOTAL LIABILITIES",
+   "section": "Current liabilities"
+  },
+  "37": {
+   "cells": {
+    "2": {
+     "bbox": [
+      323.4,
+      717.2,
+      351.5,
+      725.1
+     ],
+     "concept": "ifrs-full_EquityAndLiabilities",
+     "printed": "95,222",
+     "scope": "Group",
+     "year": 2025
+    },
+    "3": {
+     "bbox": [
+      396.0,
+      717.2,
+      422.3,
+      725.1
+     ],
+     "concept": "ifrs-full_EquityAndLiabilities",
+     "printed": "53,771",
+     "scope": "Group",
+     "year": 2024
+    },
+    "4": {
+     "bbox": [
+      465.1,
+      717.2,
+      493.2,
+      725.1
+     ],
+     "concept": "ifrs-full_EquityAndLiabilities",
+     "printed": "26,234",
+     "scope": "Company",
+     "year": 2025
+    },
+    "5": {
+     "bbox": [
+      537.7,
+      717.2,
+      564.1,
+      725.1
+     ],
+     "concept": "ifrs-full_EquityAndLiabilities",
+     "printed": "27,310",
+     "scope": "Company",
+     "year": 2024
+    }
+   },
+   "label": "TOTAL EQUITY AND LIABILITIES",
+   "section": "Current liabilities"
+  }
+ },
+ "causes": [
+  {
+   "cause": "The column header was taken to end at the first amount, so the headings above it (\"Non-current assets\") were swallowed into the header; on a page whose years sit alone in their cells, the year row became a data row and the note column was read as amounts.",
+   "facts": 50,
+   "fix": "The header ends at the first row with a label in the label column.",
+   "fix_commit": "a7a603b",
+   "found": {
+    "flagged_by_checks": 33,
+    "of": 50,
+    "results_before": {
+     "abstained": 10,
+     "error": 33,
+     "omission": 7
+    }
+   },
+   "id": 1,
+   "status": "confirmed",
+   "test": "test_heading_above_first_amount_stays_a_section",
+   "test_commit": "e5f7e95",
+   "where": [
+    {
+     "doc": "ALB2025",
+     "facts": 8,
+     "page": 70
+    },
+    {
+     "doc": "CRG2025",
+     "facts": 6,
+     "page": 88
+    },
+    {
+     "doc": "CRG2025",
+     "facts": 12,
+     "page": 89
+    },
+    {
+     "doc": "CRG2025",
+     "facts": 24,
+     "page": 90
+    }
+   ]
+  },
+  {
+   "cause": "Docling's grid placed \"Group\" in one cell only (p86-87) or spread it over all five columns (p88); reading the entity from each column's grid text left a column without an entity, or put the Company 2025 column under Group.",
+   "facts": 53,
+   "fix": "Each column takes the nearest \"Group\" or \"Company\" printed above it (PDF text layer).",
+   "fix_commit": "1d4bcb2",
+   "found": {
+    "flagged_by_checks": 53,
+    "of": 53,
+    "results_before": {
+     "abstained": 41,
+     "error": 12
+    }
+   },
+   "id": 2,
+   "status": "confirmed",
+   "test": "test_entity_comes_from_where_the_word_is_printed",
+   "test_commit": "fb59c76",
+   "where": [
+    {
+     "doc": "CRG2025",
+     "facts": 16,
+     "page": 88
+    },
+    {
+     "doc": "CRG2025",
+     "facts": 13,
+     "page": 89
+    },
+    {
+     "doc": "CRG2025",
+     "facts": 24,
+     "page": 90
+    }
+   ]
+  },
+  {
+   "cause": "The local model was offered statement totals as candidates for single lines: \"Reserves\" went to Equity attributable to owners, \"Short term funds\" to Current assets.",
+   "facts": 8,
+   "fix": "For a line that is not a total, the totals of the SSMxT calculation linkbase are removed from the list.",
+   "fix_commit": "7888c16",
+   "found": {
+    "flagged_by_checks": 8,
+    "of": 8,
+    "results_before": {
+     "error": 8
+    }
+   },
+   "id": 3,
+   "status": "confirmed",
+   "test": "test_model_is_never_offered_a_total_for_a_plain_line",
+   "test_commit": "f9333b3",
+   "where": [
+    {
+     "doc": "CRG2025",
+     "facts": 8,
+     "page": 88
+    }
+   ]
+  },
+  {
+   "cause": "The rule for a printed \"TOTAL EQUITY\" also matched the unlabelled subtotal under \"Equity attributable to owners of the parent\".",
+   "facts": 4,
+   "fix": "Printed-total rules match the whole label.",
+   "fix_commit": "7888c16",
+   "found": {
+    "flagged_by_checks": 4,
+    "of": 4,
+    "results_before": {
+     "error": 4
+    }
+   },
+   "id": 4,
+   "status": "confirmed",
+   "test": "test_unlabelled_equity_subtotal_is_not_total_equity",
+   "test_commit": "f9333b3",
+   "where": [
+    {
+     "doc": "ALB2025",
+     "facts": 4,
+     "page": 70
+    }
+   ]
+  },
+  {
+   "cause": "Earnings per share printed in sen under a column headed RM was read as ringgit.",
+   "facts": 2,
+   "fix": "A heading or label printed \"(sen)\" sets the unit of its row.",
+   "fix_commit": "7888c16",
+   "found": {
+    "flagged_by_checks": 0,
+    "of": 2,
+    "results_before": {
+     "error": 2
+    }
+   },
+   "id": 5,
+   "status": "confirmed",
+   "test": "test_eps_printed_in_sen_under_an_rm_header",
+   "test_commit": "f9333b3",
+   "where": [
+    {
+     "doc": "CRG2025",
+     "facts": 2,
+     "page": 90
+    }
+   ]
+  }
+ ],
+ "commits": {
+  "fix1": "a7a603b",
+  "fix2": "1d4bcb2",
+  "fix3": "7888c16",
+  "initial_run": "1d78407",
+  "test1": "e5f7e95",
+  "test2": "fb59c76",
+  "test3": "f9333b3",
+  "v1": "f07c02c"
+ },
+ "detection": {
+  "after_fix1": {
+   "abstentions": 41,
+   "errors": 30,
+   "errors_flagged_by_checks": 28,
+   "exact": 269,
+   "exact_flagged_by_checks": 63,
+   "expected": 340,
+   "omissions": 0
+  },
+  "after_fix2": {
+   "abstentions": 0,
+   "errors": 18,
+   "errors_flagged_by_checks": 16,
+   "exact": 322,
+   "exact_flagged_by_checks": 62,
+   "expected": 340,
+   "omissions": 0
+  },
+  "corrected": {
+   "abstentions": 4,
+   "errors": 0,
+   "errors_flagged_by_checks": 0,
+   "exact": 336,
+   "exact_flagged_by_checks": 8,
+   "expected": 340,
+   "omissions": 0
+  },
+  "initial": {
+   "abstentions": 39,
+   "errors": 75,
+   "errors_flagged_by_checks": 75,
+   "exact": 219,
+   "exact_flagged_by_checks": 92,
+   "expected": 340,
+   "omissions": 7
+  }
+ },
+ "env": {
+  "docling_options": {
+   "cell_matching": true,
+   "ocr": false,
+   "remote_services": false,
+   "table_structure": "TableFormer ACCURATE"
+  },
+  "docling_seconds_per_page": {
+   "ALB2024_p67": 58.48,
+   "ALB2024_p68": 11.59,
+   "ALB2025_p70": 26.43,
+   "ALB2025_p71": 19.83,
+   "CRG2025_p88": 26.24,
+   "CRG2025_p89": 12.61,
+   "CRG2025_p90": 22.33
+  },
+  "full_chain_peak_memory_gb": 2.3,
+  "full_chain_wall_seconds": 313.0,
+  "machine": {
+   "chip": "Apple M1 Max",
+   "memory_gb": 64,
+   "os": "macOS 27.2.1",
+   "python": "3.12.13"
+  },
+  "model": {
+   "family": "qwen2",
+   "name": "qwen2.5:3b",
+   "num_ctx": 4096,
+   "parameter_size": "3.1B",
+   "quantization": "Q4_K_M",
+   "seed": 7,
+   "temperature": 0,
+   "used_for": "lines no rule maps"
+  },
+  "model_calls": 11,
+  "network": "reproduction run with outbound network denied except 127.0.0.1 (macOS sandbox-exec)",
+  "ollama_server": "0.40.13",
+  "packages": {
+   "arelle-release": "2.47.6",
+   "docling": "2.156.0",
+   "docling-core": "2.109.0",
+   "docling-ibm-models": "4.0.5",
+   "docling-parse": "7.28.0",
+   "pymupdf": "2.2"
+  },
+  "paid_api_calls": 0,
+  "peak_memory_method": "sum of resident memory of the whole process tree (Docling, reader, Ollama server and runner), sampled every 2 s"
+ },
+ "focal": {
+  "corrected": {
+   "bbox": [
+    328.8,
+    264.5,
+    351.7,
+    272.4
+   ],
+   "col": 2,
+   "concept": "ifrs-full_NoncurrentReceivables",
+   "concept_how": "rule",
+   "doc": "ALB2025",
+   "kind": "number",
+   "label": "Trade and other receivables",
+   "note": "8",
+   "page": 70,
+   "period_end": "2025-05-31",
+   "printed": "1,305",
+   "row": 7,
+   "scale": 1000,
+   "scope": "Group",
+   "section": "Non-current assets",
+   "statement": "sofp",
+   "table": 0,
+   "unit": "MYR",
+   "value": "1305",
+   "year": 2025
+  },
+  "corrected_checks": [],
+  "initial": {
+   "bbox": [
+    328.8,
+    264.5,
+    351.7,
+    272.4
+   ],
+   "col": 2,
+   "concept": "ifrs-full_TradeAndOtherCurrentReceivables",
+   "concept_how": "rule",
+   "doc": "ALB2025",
+   "kind": "number",
+   "label": "Trade and other receivables",
+   "note": "8",
+   "page": 70,
+   "period_end": "2025-05-31",
+   "printed": "1,305",
+   "row": 7,
+   "scale": 1000,
+   "scope": "Group",
+   "section": "",
+   "statement": "sofp",
+   "table": 0,
+   "unit": "MYR",
+   "value": "1305",
+   "year": 2025
+  },
+  "initial_checks": [
+   {
+    "detail": "ifrs-full_TradeAndOtherCurrentReceivables: ['1305', '9092']",
+    "doc": "ALB2025",
+    "facts": [
+     "ALB2025|70|7|2|2025",
+     "ALB2025|70|10|2|2025"
+    ],
+    "name": "one value per concept",
+    "ok": false,
+    "scope": "Group",
+    "year": 2025
+   },
+   {
+    "detail": "printed 15048, lines add to 7261",
+    "doc": "ALB2025",
+    "facts": [
+     "ALB2025|70|14|2|2025",
+     "ALB2025|70|12|2|2025",
+     "ALB2025|70|11|2|2025",
+     "ALB2025|70|7|2|2025",
+     "ALB2025|70|10|2|2025",
+     "ALB2025|70|13|2|2025"
+    ],
+    "name": "CurrentAssets = sum of its lines",
+    "ok": false,
+    "scope": "Group",
+    "year": 2025
+   }
+  ],
+  "reference": {
+   "concept": "ifrs-full_NoncurrentReceivables",
+   "printed": "1,305",
+   "scope": "Group",
+   "year": 2025
+  }
+ },
+ "missed_by_checks": {
+  "after_fix1": [
+   {
+    "doc": "CRG2025",
+    "label": "Earnings per ordinary share, basic and diluted",
+    "printed": "1.75",
+    "read_as": "Group 2025 MYRx1",
+    "scope": "Group",
+    "year": 2025
+   },
+   {
+    "doc": "CRG2025",
+    "label": "Earnings per ordinary share, basic and diluted",
+    "printed": "2.40",
+    "read_as": "Group 2024 MYRx1",
+    "scope": "Group",
+    "year": 2024
+   }
+  ],
+  "after_fix2": [
+   {
+    "doc": "CRG2025",
+    "label": "Earnings per ordinary share, basic and diluted",
+    "printed": "1.75",
+    "read_as": "Group 2025 MYRx1",
+    "scope": "Group",
+    "year": 2025
+   },
+   {
+    "doc": "CRG2025",
+    "label": "Earnings per ordinary share, basic and diluted",
+    "printed": "2.40",
+    "read_as": "Group 2024 MYRx1",
+    "scope": "Group",
+    "year": 2024
+   }
+  ],
+  "corrected": [],
+  "initial": []
+ },
+ "model_calls": {
+  "corrected": [
+   {
+    "answer": "{\"concept\": \"ifrs-full_MergerReserve\"}",
+    "label": "Merger reserve",
+    "pick": "ifrs-full_MergerReserve",
+    "section": "Equity attributable to owners of the parent",
+    "statement": "sofp"
+   },
+   {
+    "answer": "{\"concept\": \"ifrs-full_OtherExpenseByFunction: Net gains/(losses) on impairment of financial assets\"}",
+    "label": "Net gains/(losses) on impairment of financial assets",
+    "pick": "ifrs-full_OtherExpenseByFunction: Net gains/(losses) on impairment of financial assets",
+    "section": "",
+    "statement": "pl"
+   },
+   {
+    "answer": "{\"concept\": \"ifrs-full_MergerReserve\"}",
+    "label": "Merger reserve",
+    "pick": "ifrs-full_MergerReserve",
+    "section": "Equity attributable to owners of the parent",
+    "statement": "sofp"
+   },
+   {
+    "answer": "{\"concept\": \"ifrs-full_OtherExpenseByFunction: Net losses on impairment of financial assets\"}",
+    "label": "Net losses on impairment of financial assets",
+    "pick": "ifrs-full_OtherExpenseByFunction: Net losses on impairment of financial assets",
+    "section": "",
+    "statement": "pl"
+   },
+   {
+    "answer": "{\"concept\": \"ifrs-full_CurrentInvestments\"}",
+    "label": "Short term funds",
+    "pick": "ifrs-full_CurrentInvestments",
+    "section": "Current assets",
+    "statement": "sofp"
+   },
+   {
+    "answer": "{\"concept\": \"ifrs-full_OtherReserves\"}",
+    "label": "Reserves",
+    "pick": "ifrs-full_OtherReserves",
+    "section": "Equity attributable to owners of the parent",
+    "statement": "sofp"
+   },
+   {
+    "answer": "{\"concept\": \"ifrs-full_OtherExpenseByFunction: Fair valuation gain (loss) arising from distribution of non-cash assets to owners\"}",
+    "label": "financial assets and contract assets",
+    "pick": "ifrs-full_OtherExpenseByFunction: Fair valuation gain (loss) arising from distribution of non-cash assets to owners",
+    "section": "Net gain/(loss) on impairment of",
+    "statement": "pl"
+   },
+   {
+    "answer": "{\"concept\": null}",
+    "label": "Derecognition of foreign subsidiaries",
+    "pick": null,
+    "section": "Other comprehensive income, net of tax Item that has reclassified to profit or loss",
+    "statement": "pl"
+   },
+   {
+    "answer": "{\"concept\": \"ifrs-full_OtherExpenseByFunction\"}",
+    "label": "Fair value adjustment on other investment",
+    "pick": "ifrs-full_OtherExpenseByFunction",
+    "section": "Items that will not be reclassified subsequently to profit or loss",
+    "statement": "pl"
+   },
+   {
+    "answer": "{\"concept\": null}",
+    "label": "Total other comprehensive (loss)/ income, net of tax",
+    "pick": null,
+    "section": "Items that will not be reclassified subsequently to profit or loss",
+    "statement": "pl"
+   },
+   {
+    "answer": "{\"concept\": null}",
+    "label": "Total comprehensive income",
+    "pick": null,
+    "section": "Items that will not be reclassified subsequently to profit or loss",
+    "statement": "pl"
+   }
+  ],
+  "initial": [
+   {
+    "answer": "{\"concept\": null}",
+    "label": "[Total ]",
+    "pick": null,
+    "section": "",
+    "statement": "sofp"
+   },
+   {
+    "answer": "{\"concept\": \"ifrs-full_EquityAttributableToOwnersOfParent\"}",
+    "label": "Merger reserve",
+    "pick": "ifrs-full_EquityAttributableToOwnersOfParent",
+    "section": "Equity attributable to owners of the parent",
+    "statement": "sofp"
+   },
+   {
+    "answer": "{\"concept\": \"ifrs-full_OtherExpenseByFunction: Other expense, by function\"}",
+    "label": "Net gains/(losses) on impairment of financial assets",
+    "pick": "ifrs-full_OtherExpenseByFunction: Other expense, by function",
+    "section": "",
+    "statement": "pl"
+   },
+   {
+    "answer": "{\"concept\": null}",
+    "label": "[Total ]",
+    "pick": null,
+    "section": "",
+    "statement": "sofp"
+   },
+   {
+    "answer": "{\"concept\": \"ifrs-full_EquityAttributableToOwnersOfParent\"}",
+    "label": "Merger reserve",
+    "pick": "ifrs-full_EquityAttributableToOwnersOfParent",
+    "section": "Equity attributable to owners of the parent",
+    "statement": "sofp"
+   },
+   {
+    "answer": "{\"concept\": \"ifrs-full_OtherExpenseByFunction: Net losses on impairment of financial assets\"}",
+    "label": "Net losses on impairment of financial assets",
+    "pick": "ifrs-full_OtherExpenseByFunction: Net losses on impairment of financial assets",
+    "section": "",
+    "statement": "pl"
+   },
+   {
+    "answer": "{\"concept\": null}",
+    "label": "[Total ]",
+    "pick": null,
+    "section": "",
+    "statement": "sofp"
+   },
+   {
+    "answer": "{\"concept\": \"ifrs-full_CurrentAssets\"}",
+    "label": "Short term funds",
+    "pick": "ifrs-full_CurrentAssets",
+    "section": "Current assets",
+    "statement": "sofp"
+   },
+   {
+    "answer": "{\"concept\": \"ifrs-full_EquityAttributableToOwnersOfParent\"}",
+    "label": "Reserves",
+    "pick": "ifrs-full_EquityAttributableToOwnersOfParent",
+    "section": "Equity attributable to owners of the parent",
+    "statement": "sofp"
+   },
+   {
+    "answer": "{\"concept\": null}",
+    "label": "[Total ]",
+    "pick": null,
+    "section": "",
+    "statement": "sofp"
+   },
+   {
+    "answer": "{\"concept\": \"ifrs-full_ProfitLoss\"}",
+    "label": "[Total ]",
+    "pick": "ifrs-full_ProfitLoss",
+    "section": "",
+    "statement": "pl"
+   },
+   {
+    "answer": "{\"concept\": null}",
+    "label": "financial assets and contract assets",
+    "pick": null,
+    "section": "Net gain/(loss) on impairment of",
+    "statement": "pl"
+   },
+   {
+    "answer": "{\"concept\": null}",
+    "label": "Derecognition of foreign subsidiaries",
+    "pick": null,
+    "section": "Other comprehensive income, net of tax Item that has reclassified to profit or loss",
+    "statement": "pl"
+   },
+   {
+    "answer": "{\"concept\": \"ssmt-mfrs_FairValuationGainLossArisingFromDistributionOfNoncashAssetsToOwners\"}",
+    "label": "Fair value adjustment on other investment",
+    "pick": "ssmt-mfrs_FairValuationGainLossArisingFromDistributionOfNoncashAssetsToOwners",
+    "section": "Items that will not be reclassified subsequently to profit or loss",
+    "statement": "pl"
+   },
+   {
+    "answer": "{\"concept\": null}",
+    "label": "Total other comprehensive (loss)/ income, net of tax",
+    "pick": null,
+    "section": "Items that will not be reclassified subsequently to profit or loss",
+    "statement": "pl"
+   },
+   {
+    "answer": "{\"concept\": null}",
+    "label": "Total comprehensive income",
+    "pick": null,
+    "section": "Items that will not be reclassified subsequently to profit or loss",
+    "statement": "pl"
+   }
+  ]
+ },
+ "open": [
+  {
+   "detail": "The model proposed ifrs-full_MergerReserve, which is not in role 210000, so the reader rejected it and left the line without a concept for a person to decide. Our reference uses Other reserves.",
+   "facts": 4,
+   "status": "unresolved",
+   "what": "Merger reserve (ALB2025 p68, note 12)"
+  },
+  {
+   "detail": "Role 310000 has no impairment concept. The line is read and scored for reading and context, not for mapping, and is left out of the XBRL instance.",
+   "status": "unresolved",
+   "what": "Impairment line on both profit or loss pages"
+  },
+  {
+   "detail": "\"Net gain/(loss) on impairment of / financial assets and contract assets\" comes out of Docling as two rows; the first half is taken as a heading. The amounts are read right; not fixed.",
+   "status": "unresolved",
+   "what": "Label printed on two lines (CRG2025 p88)"
+  },
+  {
+   "detail": "Outside the scored scope. \"Total comprehensive income attributable to owners\" matches the owners rule and gives a second value for that concept; the one-value-per-concept check flags it.",
+   "status": "unresolved",
+   "what": "Comprehensive income lines (CRG2025 p88)"
+  }
+ ],
+ "prior_year": {
+  "agree": 77,
+  "compared": 77,
+  "differ": []
+ },
+ "summaries": {
+  "after_fix1": {
+   "ALB2025": {
+    "abstentions": 0,
+    "context_ok": 166,
+    "errors": 8,
+    "errors_by_part": {
+     "mapping": 8
+    },
+    "errors_flagged_by_checks": 8,
+    "exact": 158,
+    "exact_flagged_by_checks": 20,
+    "expected": 166,
+    "mapping_not_scored": 4,
+    "mapping_ok": 154,
+    "mapping_scored": 162,
+    "omissions": 0,
+    "reading_ok": 166
+   },
+   "CRG2025": {
+    "abstentions": 41,
+    "context_ok": 117,
+    "errors": 22,
+    "errors_by_part": {
+     "context": 14,
+     "mapping": 8
+    },
+    "errors_flagged_by_checks": 20,
+    "exact": 111,
+    "exact_flagged_by_checks": 43,
+    "expected": 174,
+    "mapping_not_scored": 4,
+    "mapping_ok": 162,
+    "mapping_scored": 170,
+    "omissions": 0,
+    "reading_ok": 174
+   },
+   "all": {
+    "abstentions": 41,
+    "context_ok": 283,
+    "errors": 30,
+    "errors_by_part": {
+     "context": 14,
+     "mapping": 16
+    },
+    "errors_flagged_by_checks": 28,
+    "exact": 269,
+    "exact_flagged_by_checks": 63,
+    "expected": 340,
+    "mapping_not_scored": 8,
+    "mapping_ok": 316,
+    "mapping_scored": 332,
+    "omissions": 0,
+    "reading_ok": 340
+   }
+  },
+  "after_fix2": {
+   "ALB2025": {
+    "abstentions": 0,
+    "context_ok": 166,
+    "errors": 8,
+    "errors_by_part": {
+     "mapping": 8
+    },
+    "errors_flagged_by_checks": 8,
+    "exact": 158,
+    "exact_flagged_by_checks": 20,
+    "expected": 166,
+    "mapping_not_scored": 4,
+    "mapping_ok": 154,
+    "mapping_scored": 162,
+    "omissions": 0,
+    "reading_ok": 166
+   },
+   "CRG2025": {
+    "abstentions": 0,
+    "context_ok": 172,
+    "errors": 10,
+    "errors_by_part": {
+     "context": 2,
+     "mapping": 8
+    },
+    "errors_flagged_by_checks": 8,
+    "exact": 164,
+    "exact_flagged_by_checks": 42,
+    "expected": 174,
+    "mapping_not_scored": 4,
+    "mapping_ok": 162,
+    "mapping_scored": 170,
+    "omissions": 0,
+    "reading_ok": 174
+   },
+   "all": {
+    "abstentions": 0,
+    "context_ok": 338,
+    "errors": 18,
+    "errors_by_part": {
+     "context": 2,
+     "mapping": 16
+    },
+    "errors_flagged_by_checks": 16,
+    "exact": 322,
+    "exact_flagged_by_checks": 62,
+    "expected": 340,
+    "mapping_not_scored": 8,
+    "mapping_ok": 316,
+    "mapping_scored": 332,
+    "omissions": 0,
+    "reading_ok": 340
+   }
+  },
+  "corrected": {
+   "ALB2025": {
+    "abstentions": 4,
+    "context_ok": 166,
+    "errors": 0,
+    "errors_by_part": {},
+    "errors_flagged_by_checks": 0,
+    "exact": 162,
+    "exact_flagged_by_checks": 6,
+    "expected": 166,
+    "mapping_not_scored": 4,
+    "mapping_ok": 158,
+    "mapping_scored": 162,
+    "omissions": 0,
+    "reading_ok": 166
+   },
+   "CRG2025": {
+    "abstentions": 0,
+    "context_ok": 174,
+    "errors": 0,
+    "errors_by_part": {},
+    "errors_flagged_by_checks": 0,
+    "exact": 174,
+    "exact_flagged_by_checks": 2,
+    "expected": 174,
+    "mapping_not_scored": 4,
+    "mapping_ok": 170,
+    "mapping_scored": 170,
+    "omissions": 0,
+    "reading_ok": 174
+   },
+   "all": {
+    "abstentions": 4,
+    "context_ok": 340,
+    "errors": 0,
+    "errors_by_part": {},
+    "errors_flagged_by_checks": 0,
+    "exact": 336,
+    "exact_flagged_by_checks": 8,
+    "expected": 340,
+    "mapping_not_scored": 8,
+    "mapping_ok": 328,
+    "mapping_scored": 332,
+    "omissions": 0,
+    "reading_ok": 340
+   }
+  },
+  "initial": {
+   "ALB2025": {
+    "abstentions": 4,
+    "context_ok": 166,
+    "errors": 12,
+    "errors_by_part": {
+     "mapping": 12
+    },
+    "errors_flagged_by_checks": 12,
+    "exact": 150,
+    "exact_flagged_by_checks": 44,
+    "expected": 166,
+    "mapping_not_scored": 4,
+    "mapping_ok": 146,
+    "mapping_scored": 162,
+    "omissions": 0,
+    "reading_ok": 166
+   },
+   "CRG2025": {
+    "abstentions": 35,
+    "context_ok": 93,
+    "errors": 63,
+    "errors_by_part": {
+     "mapping": 24,
+     "reading": 39
+    },
+    "errors_flagged_by_checks": 63,
+    "exact": 69,
+    "exact_flagged_by_checks": 48,
+    "expected": 174,
+    "mapping_not_scored": 4,
+    "mapping_ok": 131,
+    "mapping_scored": 170,
+    "omissions": 7,
+    "reading_ok": 128
+   },
+   "all": {
+    "abstentions": 39,
+    "context_ok": 259,
+    "errors": 75,
+    "errors_by_part": {
+     "mapping": 36,
+     "reading": 39
+    },
+    "errors_flagged_by_checks": 75,
+    "exact": 219,
+    "exact_flagged_by_checks": 92,
+    "expected": 340,
+    "mapping_not_scored": 8,
+    "mapping_ok": 277,
+    "mapping_scored": 332,
+    "omissions": 7,
+    "reading_ok": 294
+   }
+  }
+ },
+ "xbrl": {
+  "calculation_inconsistencies": [
+   {
+    "computed": [
+     16259500,
+     16262500
+    ],
+    "reported": [
+     24786500,
+     24787500
+    ],
+    "role": "200100",
+    "total": "ifrs-full:Equity"
+   },
+   {
+    "computed": [
+     16924500,
+     16927500
+    ],
+    "reported": [
+     25451500,
+     25452500
+    ],
+    "role": "200100",
+    "total": "ifrs-full:Equity"
+   },
+   {
+    "computed": [
+     8100000,
+     8102000
+    ],
+    "reported": [
+     16626500,
+     16627500
+    ],
+    "role": "200100a",
+    "total": "ifrs-full:EquityAttributableToOwnersOfParent"
+   },
+   {
+    "computed": [
+     9100000,
+     9102000
+    ],
+    "reported": [
+     17626500,
+     17627500
+    ],
+    "role": "200100a",
+    "total": "ifrs-full:EquityAttributableToOwnersOfParent"
+   },
+   {
+    "computed": [
+     1876500,
+     1881500
+    ],
+    "reported": [
+     6500,
+     7500
+    ],
+    "role": "300100",
+    "total": "ifrs-full:ProfitLossBeforeTax"
+   },
+   {
+    "computed": [
+     147500,
+     152500
+    ],
+    "reported": [
+     -1856500,
+     -1855500
+    ],
+    "role": "300100",
+    "total": "ifrs-full:ProfitLossBeforeTax"
+   },
+   {
+    "computed": [
+     -1158500,
+     -1153500
+    ],
+    "reported": [
+     -738500,
+     -737500
+    ],
+    "role": "300100",
+    "total": "ifrs-full:ProfitLossBeforeTax"
+   },
+   {
+    "computed": [
+     1602500,
+     1607500
+    ],
+    "reported": [
+     2047500,
+     2048500
+    ],
+    "role": "300100",
+    "total": "ifrs-full:ProfitLossBeforeTax"
+   }
+  ],
+  "facts_written": 154,
+  "instance_messages": {
+   "calc11e:inconsistentCalculationUsingRounding": 8
+  },
+  "left_out": [
+   {
+    "concept": null,
+    "label": "Merger reserve",
+    "printed": "8,526",
+    "scope": "Group",
+    "why": "no concept",
+    "year": 2025
+   },
+   {
+    "concept": null,
+    "label": "Merger reserve",
+    "printed": "8,526",
+    "scope": "Group",
+    "why": "no concept",
+    "year": 2024
+   },
+   {
+    "concept": null,
+    "label": "Merger reserve",
+    "printed": "-",
+    "scope": "Company",
+    "why": "no concept",
+    "year": 2025
+   },
+   {
+    "concept": null,
+    "label": "Merger reserve",
+    "printed": "-",
+    "scope": "Company",
+    "why": "no concept",
+    "year": 2024
+   },
+   {
+    "concept": null,
+    "label": "Net gains/(losses) on impairment of financial assets",
+    "printed": "443",
+    "scope": "Group",
+    "why": "no concept",
+    "year": 2025
+   },
+   {
+    "concept": null,
+    "label": "Net gains/(losses) on impairment of financial assets",
+    "printed": "(2,006)",
+    "scope": "Group",
+    "why": "no concept",
+    "year": 2024
+   },
+   {
+    "concept": null,
+    "label": "Net gains/(losses) on impairment of financial assets",
+    "printed": "418",
+    "scope": "Company",
+    "why": "no concept",
+    "year": 2025
+   },
+   {
+    "concept": null,
+    "label": "Net gains/(losses) on impairment of financial assets",
+    "printed": "(1,872)",
+    "scope": "Company",
+    "why": "no concept",
+    "year": 2024
+   }
+  ],
+  "taxonomy_messages": {
+   "err:XPST0003": 169,
+   "err:XPST0081": 112,
+   "parser:unableToParse": 56,
+   "xbrlte:abstractRuleNodeNoChildren": 285
+  },
+  "validated": true
+ }
+}

@@ -1,0 +1,66 @@
+[
+ {
+  "concept": null,
+  "label": "Merger reserve",
+  "printed": "8,526",
+  "scope": "Group",
+  "why": "no concept",
+  "year": 2025
+ },
+ {
+  "concept": null,
+  "label": "Merger reserve",
+  "printed": "8,526",
+  "scope": "Group",
+  "why": "no concept",
+  "year": 2024
+ },
+ {
+  "concept": null,
+  "label": "Merger reserve",
+  "printed": "-",
+  "scope": "Company",
+  "why": "no concept",
+  "year": 2025
+ },
+ {
+  "concept": null,
+  "label": "Merger reserve",
+  "printed": "-",
+  "scope": "Company",
+  "why": "no concept",
+  "year": 2024
+ },
+ {
+  "concept": null,
+  "label": "Net gains/(losses) on impairment of financial assets",
+  "printed": "443",
+  "scope": "Group",
+  "why": "no concept",
+  "year": 2025
+ },
+ {
+  "concept": null,
+  "label": "Net gains/(losses) on impairment of financial assets",
+  "printed": "(2,006)",
+  "scope": "Group",
+  "why": "no concept",
+  "year": 2024
+ },
+ {
+  "concept": null,
+  "label": "Net gains/(losses) on impairment of financial assets",
+  "printed": "418",
+  "scope": "Company",
+  "why": "no concept",
+  "year": 2025
+ },
+ {
+  "concept": null,
+  "label": "Net gains/(losses) on impairment of financial assets",
+  "printed": "(1,872)",
+  "scope": "Company",
+  "why": "no concept",
+  "year": 2024
+ }
+]

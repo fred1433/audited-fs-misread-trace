@@ -1,0 +1,110 @@
+{
+ "calculation_inconsistencies": [
+  {
+   "computed": [
+    16259500,
+    16262500
+   ],
+   "reported": [
+    24786500,
+    24787500
+   ],
+   "role": "200100",
+   "total": "ifrs-full:Equity"
+  },
+  {
+   "computed": [
+    16924500,
+    16927500
+   ],
+   "reported": [
+    25451500,
+    25452500
+   ],
+   "role": "200100",
+   "total": "ifrs-full:Equity"
+  },
+  {
+   "computed": [
+    8100000,
+    8102000
+   ],
+   "reported": [
+    16626500,
+    16627500
+   ],
+   "role": "200100a",
+   "total": "ifrs-full:EquityAttributableToOwnersOfParent"
+  },
+  {
+   "computed": [
+    9100000,
+    9102000
+   ],
+   "reported": [
+    17626500,
+    17627500
+   ],
+   "role": "200100a",
+   "total": "ifrs-full:EquityAttributableToOwnersOfParent"
+  },
+  {
+   "computed": [
+    1876500,
+    1881500
+   ],
+   "reported": [
+    6500,
+    7500
+   ],
+   "role": "300100",
+   "total": "ifrs-full:ProfitLossBeforeTax"
+  },
+  {
+   "computed": [
+    147500,
+    152500
+   ],
+   "reported": [
+    -1856500,
+    -1855500
+   ],
+   "role": "300100",
+   "total": "ifrs-full:ProfitLossBeforeTax"
+  },
+  {
+   "computed": [
+    -1158500,
+    -1153500
+   ],
+   "reported": [
+    -738500,
+    -737500
+   ],
+   "role": "300100",
+   "total": "ifrs-full:ProfitLossBeforeTax"
+  },
+  {
+   "computed": [
+    1602500,
+    1607500
+   ],
+   "reported": [
+    2047500,
+    2048500
+   ],
+   "role": "300100",
+   "total": "ifrs-full:ProfitLossBeforeTax"
+  }
+ ],
+ "instance_messages": {
+  "calc11e:inconsistentCalculationUsingRounding": 8
+ },
+ "taxonomy_messages": {
+  "err:XPST0003": 169,
+  "err:XPST0081": 112,
+  "parser:unableToParse": 56,
+  "xbrlte:abstractRuleNodeNoChildren": 285
+ },
+ "validated": true
+}

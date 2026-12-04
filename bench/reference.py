@@ -9,7 +9,7 @@ from decimal import Decimal
 from pathlib import Path
 
 from bench.checks import run_checks
-from reader.numbers import parse_amount
+from reader.amounts import parse_amount
 
 ROOT = Path(__file__).resolve().parent.parent
 COLS = [("Group", 0), ("Group", -1), ("Company", 0), ("Company", -1)]

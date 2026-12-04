@@ -13,7 +13,7 @@ from datetime import date
 from pathlib import Path
 
 from reader.mapping import map_line
-from reader.numbers import is_amount, parse_amount
+from reader.amounts import is_amount, parse_amount
 from reader.scope import column_scopes, column_units, column_years
 from reader.table import load_tables, page_texts
 
@@ -82,7 +82,7 @@ def read_table(tab, statement, end, model, page_pdf):
     return facts
 
 
-def main(run_name, use_model=True):
+def main(run_name, use_model=True, docling_dir="runs/docling"):
     sources = json.loads((ROOT / "sources.json").read_text())
     model = None
     if use_model:
@@ -93,7 +93,7 @@ def main(run_name, use_model=True):
         doc_facts = []
         for statement, pages in src["pages"].items():
             for p in pages:
-                path = ROOT / "runs" / "docling" / f"{doc_id}_p{p}.json"
+                path = ROOT / docling_dir / f"{doc_id}_p{p}.json"
                 texts = page_texts(path)
                 end = period_end(texts)
                 st = statement_of(texts) or statement
@@ -115,4 +115,5 @@ def main(run_name, use_model=True):
 
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    main(args[0] if args else "initial", use_model="--no-model" not in sys.argv)
+    main(args[0] if args else "initial", use_model="--no-model" not in sys.argv,
+         docling_dir=args[1] if len(args) > 1 else "runs/docling")

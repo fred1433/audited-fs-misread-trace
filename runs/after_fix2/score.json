@@ -4,8 +4,8 @@
    "detail": "ifrs-full_Equity: ['17627', '25452']",
    "doc": "ALB2024",
    "facts": [
-    "ALB2024|67|22|2|2024",
-    "ALB2024|67|24|2|2024"
+    "ALB2024|67|0|22|2|2024",
+    "ALB2024|67|0|24|2|2024"
    ],
    "name": "one value per concept",
    "ok": false,
@@ -16,9 +16,9 @@
    "detail": "printed 8526, lines add to 9101",
    "doc": "ALB2024",
    "facts": [
-    "ALB2024|67|21|2|2024",
-    "ALB2024|67|19|2|2024",
-    "ALB2024|67|20|2|2024"
+    "ALB2024|67|0|21|2|2024",
+    "ALB2024|67|0|19|2|2024",
+    "ALB2024|67|0|20|2|2024"
    ],
    "name": "Equity attributable = sum of its lines",
    "ok": false,
@@ -29,10 +29,10 @@
    "detail": "printed 17627, lines add to 16351",
    "doc": "ALB2024",
    "facts": [
-    "ALB2024|67|22|2|2024",
-    "ALB2024|67|24|2|2024",
-    "ALB2024|67|21|2|2024",
-    "ALB2024|67|23|2|2024"
+    "ALB2024|67|0|22|2|2024",
+    "ALB2024|67|0|24|2|2024",
+    "ALB2024|67|0|21|2|2024",
+    "ALB2024|67|0|23|2|2024"
    ],
    "name": "Equity = owners + non-controlling",
    "ok": false,
@@ -43,10 +43,10 @@
    "detail": "printed 53771, lines add to 45946",
    "doc": "ALB2024",
    "facts": [
-    "ALB2024|67|37|2|2024",
-    "ALB2024|67|22|2|2024",
-    "ALB2024|67|24|2|2024",
-    "ALB2024|67|36|2|2024"
+    "ALB2024|67|0|37|2|2024",
+    "ALB2024|67|0|22|2|2024",
+    "ALB2024|67|0|24|2|2024",
+    "ALB2024|67|0|36|2|2024"
    ],
    "name": "Equity and liabilities = equity + liabilities",
    "ok": false,
@@ -57,8 +57,8 @@
    "detail": "ifrs-full_Equity: ['21368', '28786']",
    "doc": "ALB2024",
    "facts": [
-    "ALB2024|67|22|3|2023",
-    "ALB2024|67|24|3|2023"
+    "ALB2024|67|0|22|3|2023",
+    "ALB2024|67|0|24|3|2023"
    ],
    "name": "one value per concept",
    "ok": false,
@@ -69,9 +69,9 @@
    "detail": "printed 8526, lines add to 12842",
    "doc": "ALB2024",
    "facts": [
-    "ALB2024|67|21|3|2023",
-    "ALB2024|67|19|3|2023",
-    "ALB2024|67|20|3|2023"
+    "ALB2024|67|0|21|3|2023",
+    "ALB2024|67|0|19|3|2023",
+    "ALB2024|67|0|20|3|2023"
    ],
    "name": "Equity attributable = sum of its lines",
    "ok": false,
@@ -82,10 +82,10 @@
    "detail": "printed 21368, lines add to 15944",
    "doc": "ALB2024",
    "facts": [
-    "ALB2024|67|22|3|2023",
-    "ALB2024|67|24|3|2023",
-    "ALB2024|67|21|3|2023",
-    "ALB2024|67|23|3|2023"
+    "ALB2024|67|0|22|3|2023",
+    "ALB2024|67|0|24|3|2023",
+    "ALB2024|67|0|21|3|2023",
+    "ALB2024|67|0|23|3|2023"
    ],
    "name": "Equity = owners + non-controlling",
    "ok": false,
@@ -96,10 +96,10 @@
    "detail": "printed 44173, lines add to 36755",
    "doc": "ALB2024",
    "facts": [
-    "ALB2024|67|37|3|2023",
-    "ALB2024|67|22|3|2023",
-    "ALB2024|67|24|3|2023",
-    "ALB2024|67|36|3|2023"
+    "ALB2024|67|0|37|3|2023",
+    "ALB2024|67|0|22|3|2023",
+    "ALB2024|67|0|24|3|2023",
+    "ALB2024|67|0|36|3|2023"
    ],
    "name": "Equity and liabilities = equity + liabilities",
    "ok": false,
@@ -110,9 +110,9 @@
    "detail": "printed 0, lines add to 15846",
    "doc": "ALB2024",
    "facts": [
-    "ALB2024|67|21|4|2024",
-    "ALB2024|67|19|4|2024",
-    "ALB2024|67|20|4|2024"
+    "ALB2024|67|0|21|4|2024",
+    "ALB2024|67|0|19|4|2024",
+    "ALB2024|67|0|20|4|2024"
    ],
    "name": "Equity attributable = sum of its lines",
    "ok": false,
@@ -123,10 +123,10 @@
    "detail": "printed 15846, lines add to 0",
    "doc": "ALB2024",
    "facts": [
-    "ALB2024|67|22|4|2024",
-    "ALB2024|67|24|4|2024",
-    "ALB2024|67|21|4|2024",
-    "ALB2024|67|23|4|2024"
+    "ALB2024|67|0|22|4|2024",
+    "ALB2024|67|0|24|4|2024",
+    "ALB2024|67|0|21|4|2024",
+    "ALB2024|67|0|23|4|2024"
    ],
    "name": "Equity = owners + non-controlling",
    "ok": false,
@@ -137,9 +137,9 @@
    "detail": "printed 0, lines add to 15839",
    "doc": "ALB2024",
    "facts": [
-    "ALB2024|67|21|5|2023",
-    "ALB2024|67|19|5|2023",
-    "ALB2024|67|20|5|2023"
+    "ALB2024|67|0|21|5|2023",
+    "ALB2024|67|0|19|5|2023",
+    "ALB2024|67|0|20|5|2023"
    ],
    "name": "Equity attributable = sum of its lines",
    "ok": false,
@@ -150,10 +150,10 @@
    "detail": "printed 15839, lines add to 0",
    "doc": "ALB2024",
    "facts": [
-    "ALB2024|67|22|5|2023",
-    "ALB2024|67|24|5|2023",
-    "ALB2024|67|21|5|2023",
-    "ALB2024|67|23|5|2023"
+    "ALB2024|67|0|22|5|2023",
+    "ALB2024|67|0|24|5|2023",
+    "ALB2024|67|0|21|5|2023",
+    "ALB2024|67|0|23|5|2023"
    ],
    "name": "Equity = owners + non-controlling",
    "ok": false,
@@ -164,8 +164,8 @@
    "detail": "ifrs-full_Equity: ['16627', '24787']",
    "doc": "ALB2025",
    "facts": [
-    "ALB2025|70|21|2|2025",
-    "ALB2025|70|23|2|2025"
+    "ALB2025|70|0|21|2|2025",
+    "ALB2025|70|0|23|2|2025"
    ],
    "name": "one value per concept",
    "ok": false,
@@ -176,9 +176,9 @@
    "detail": "printed 8526, lines add to 8101",
    "doc": "ALB2025",
    "facts": [
-    "ALB2025|70|20|2|2025",
-    "ALB2025|70|18|2|2025",
-    "ALB2025|70|19|2|2025"
+    "ALB2025|70|0|20|2|2025",
+    "ALB2025|70|0|18|2|2025",
+    "ALB2025|70|0|19|2|2025"
    ],
    "name": "Equity attributable = sum of its lines",
    "ok": false,
@@ -189,10 +189,10 @@
    "detail": "printed 16627, lines add to 16686",
    "doc": "ALB2025",
    "facts": [
-    "ALB2025|70|21|2|2025",
-    "ALB2025|70|23|2|2025",
-    "ALB2025|70|20|2|2025",
-    "ALB2025|70|22|2|2025"
+    "ALB2025|70|0|21|2|2025",
+    "ALB2025|70|0|23|2|2025",
+    "ALB2025|70|0|20|2|2025",
+    "ALB2025|70|0|22|2|2025"
    ],
    "name": "Equity = owners + non-controlling",
    "ok": false,
@@ -203,10 +203,10 @@
    "detail": "printed 95222, lines add to 87062",
    "doc": "ALB2025",
    "facts": [
-    "ALB2025|70|37|2|2025",
-    "ALB2025|70|21|2|2025",
-    "ALB2025|70|23|2|2025",
-    "ALB2025|70|36|2|2025"
+    "ALB2025|70|0|37|2|2025",
+    "ALB2025|70|0|21|2|2025",
+    "ALB2025|70|0|23|2|2025",
+    "ALB2025|70|0|36|2|2025"
    ],
    "name": "Equity and liabilities = equity + liabilities",
    "ok": false,
@@ -217,8 +217,8 @@
    "detail": "ifrs-full_Equity: ['17627', '25452']",
    "doc": "ALB2025",
    "facts": [
-    "ALB2025|70|21|3|2024",
-    "ALB2025|70|23|3|2024"
+    "ALB2025|70|0|21|3|2024",
+    "ALB2025|70|0|23|3|2024"
    ],
    "name": "one value per concept",
    "ok": false,
@@ -229,9 +229,9 @@
    "detail": "printed 8526, lines add to 9101",
    "doc": "ALB2025",
    "facts": [
-    "ALB2025|70|20|3|2024",
-    "ALB2025|70|18|3|2024",
-    "ALB2025|70|19|3|2024"
+    "ALB2025|70|0|20|3|2024",
+    "ALB2025|70|0|18|3|2024",
+    "ALB2025|70|0|19|3|2024"
    ],
    "name": "Equity attributable = sum of its lines",
    "ok": false,
@@ -242,10 +242,10 @@
    "detail": "printed 17627, lines add to 16351",
    "doc": "ALB2025",
    "facts": [
-    "ALB2025|70|21|3|2024",
-    "ALB2025|70|23|3|2024",
-    "ALB2025|70|20|3|2024",
-    "ALB2025|70|22|3|2024"
+    "ALB2025|70|0|21|3|2024",
+    "ALB2025|70|0|23|3|2024",
+    "ALB2025|70|0|20|3|2024",
+    "ALB2025|70|0|22|3|2024"
    ],
    "name": "Equity = owners + non-controlling",
    "ok": false,
@@ -256,10 +256,10 @@
    "detail": "printed 53771, lines add to 45946",
    "doc": "ALB2025",
    "facts": [
-    "ALB2025|70|37|3|2024",
-    "ALB2025|70|21|3|2024",
-    "ALB2025|70|23|3|2024",
-    "ALB2025|70|36|3|2024"
+    "ALB2025|70|0|37|3|2024",
+    "ALB2025|70|0|21|3|2024",
+    "ALB2025|70|0|23|3|2024",
+    "ALB2025|70|0|36|3|2024"
    ],
    "name": "Equity and liabilities = equity + liabilities",
    "ok": false,
@@ -270,9 +270,9 @@
    "detail": "printed 0, lines add to 15108",
    "doc": "ALB2025",
    "facts": [
-    "ALB2025|70|20|4|2025",
-    "ALB2025|70|18|4|2025",
-    "ALB2025|70|19|4|2025"
+    "ALB2025|70|0|20|4|2025",
+    "ALB2025|70|0|18|4|2025",
+    "ALB2025|70|0|19|4|2025"
    ],
    "name": "Equity attributable = sum of its lines",
    "ok": false,
@@ -283,10 +283,10 @@
    "detail": "printed 15108, lines add to 0",
    "doc": "ALB2025",
    "facts": [
-    "ALB2025|70|21|4|2025",
-    "ALB2025|70|23|4|2025",
-    "ALB2025|70|20|4|2025",
-    "ALB2025|70|22|4|2025"
+    "ALB2025|70|0|21|4|2025",
+    "ALB2025|70|0|23|4|2025",
+    "ALB2025|70|0|20|4|2025",
+    "ALB2025|70|0|22|4|2025"
    ],
    "name": "Equity = owners + non-controlling",
    "ok": false,
@@ -297,9 +297,9 @@
    "detail": "printed 0, lines add to 15846",
    "doc": "ALB2025",
    "facts": [
-    "ALB2025|70|20|5|2024",
-    "ALB2025|70|18|5|2024",
-    "ALB2025|70|19|5|2024"
+    "ALB2025|70|0|20|5|2024",
+    "ALB2025|70|0|18|5|2024",
+    "ALB2025|70|0|19|5|2024"
    ],
    "name": "Equity attributable = sum of its lines",
    "ok": false,
@@ -310,10 +310,10 @@
    "detail": "printed 15846, lines add to 0",
    "doc": "ALB2025",
    "facts": [
-    "ALB2025|70|21|5|2024",
-    "ALB2025|70|23|5|2024",
-    "ALB2025|70|20|5|2024",
-    "ALB2025|70|22|5|2024"
+    "ALB2025|70|0|21|5|2024",
+    "ALB2025|70|0|23|5|2024",
+    "ALB2025|70|0|20|5|2024",
+    "ALB2025|70|0|22|5|2024"
    ],
    "name": "Equity = owners + non-controlling",
    "ok": false,
@@ -324,8 +324,8 @@
    "detail": "ifrs-full_CurrentAssets: ['131563272', '36608696']",
    "doc": "CRG2025",
    "facts": [
-    "CRG2025|88|17|2|2025",
-    "CRG2025|88|18|2|2025"
+    "CRG2025|88|0|17|2|2025",
+    "CRG2025|88|0|18|2|2025"
    ],
    "name": "one value per concept",
    "ok": false,
@@ -336,8 +336,8 @@
    "detail": "ifrs-full_ProfitLossAttributableToOwnersOfParent: ['10899656', '15666236']",
    "doc": "CRG2025",
    "facts": [
-    "CRG2025|90|21|2|2025",
-    "CRG2025|90|22|2|2025"
+    "CRG2025|90|0|21|2|2025",
+    "CRG2025|90|0|22|2|2025"
    ],
    "name": "one value per concept",
    "ok": false,
@@ -348,13 +348,13 @@
    "detail": "printed 36608696, lines add to 94954576",
    "doc": "CRG2025",
    "facts": [
-    "CRG2025|88|17|2|2025",
-    "CRG2025|88|18|2|2025",
-    "CRG2025|88|12|2|2025",
-    "CRG2025|88|15|2|2025",
-    "CRG2025|88|13|2|2025",
-    "CRG2025|88|14|2|2025",
-    "CRG2025|88|16|2|2025"
+    "CRG2025|88|0|17|2|2025",
+    "CRG2025|88|0|18|2|2025",
+    "CRG2025|88|0|12|2|2025",
+    "CRG2025|88|0|15|2|2025",
+    "CRG2025|88|0|13|2|2025",
+    "CRG2025|88|0|14|2|2025",
+    "CRG2025|88|0|16|2|2025"
    ],
    "name": "CurrentAssets = sum of its lines",
    "ok": false,
@@ -365,8 +365,8 @@
    "detail": "printed 45661567, lines add to 113441532",
    "doc": "CRG2025",
    "facts": [
-    "CRG2025|88|23|2|2025",
-    "CRG2025|88|22|2|2025"
+    "CRG2025|88|0|23|2|2025",
+    "CRG2025|88|0|22|2|2025"
    ],
    "name": "Equity attributable = sum of its lines",
    "ok": false,
@@ -377,8 +377,8 @@
    "detail": "printed 159103099, lines add to 45661567",
    "doc": "CRG2025",
    "facts": [
-    "CRG2025|88|24|2|2025",
-    "CRG2025|88|23|2|2025"
+    "CRG2025|88|0|24|2|2025",
+    "CRG2025|88|0|23|2|2025"
    ],
    "name": "Equity = owners + non-controlling",
    "ok": false,
@@ -389,10 +389,10 @@
    "detail": "printed 194387668, lines add to 99433092",
    "doc": "CRG2025",
    "facts": [
-    "CRG2025|88|19|2|2025",
-    "CRG2025|88|10|2|2025",
-    "CRG2025|88|17|2|2025",
-    "CRG2025|88|18|2|2025"
+    "CRG2025|88|0|19|2|2025",
+    "CRG2025|88|0|10|2|2025",
+    "CRG2025|88|0|17|2|2025",
+    "CRG2025|88|0|18|2|2025"
    ],
    "name": "Assets = non-current + current",
    "ok": false,
@@ -403,8 +403,8 @@
    "detail": "ifrs-full_CurrentAssets: ['83043233', '9090851']",
    "doc": "CRG2025",
    "facts": [
-    "CRG2025|88|17|3|2024",
-    "CRG2025|88|18|3|2024"
+    "CRG2025|88|0|17|3|2024",
+    "CRG2025|88|0|18|3|2024"
    ],
    "name": "one value per concept",
    "ok": false,
@@ -415,8 +415,8 @@
    "detail": "ifrs-full_ProfitLossAttributableToOwnersOfParent: ['19304978', '19554526']",
    "doc": "CRG2025",
    "facts": [
-    "CRG2025|90|21|3|2024",
-    "CRG2025|90|22|3|2024"
+    "CRG2025|90|0|21|3|2024",
+    "CRG2025|90|0|22|3|2024"
    ],
    "name": "one value per concept",
    "ok": false,
@@ -427,13 +427,13 @@
    "detail": "printed 9090851, lines add to 73952382",
    "doc": "CRG2025",
    "facts": [
-    "CRG2025|88|17|3|2024",
-    "CRG2025|88|18|3|2024",
-    "CRG2025|88|12|3|2024",
-    "CRG2025|88|15|3|2024",
-    "CRG2025|88|13|3|2024",
-    "CRG2025|88|14|3|2024",
-    "CRG2025|88|16|3|2024"
+    "CRG2025|88|0|17|3|2024",
+    "CRG2025|88|0|18|3|2024",
+    "CRG2025|88|0|12|3|2024",
+    "CRG2025|88|0|15|3|2024",
+    "CRG2025|88|0|13|3|2024",
+    "CRG2025|88|0|14|3|2024",
+    "CRG2025|88|0|16|3|2024"
    ],
    "name": "CurrentAssets = sum of its lines",
    "ok": false,
@@ -444,8 +444,8 @@
    "detail": "printed 43677754, lines add to 68000000",
    "doc": "CRG2025",
    "facts": [
-    "CRG2025|88|23|3|2024",
-    "CRG2025|88|22|3|2024"
+    "CRG2025|88|0|23|3|2024",
+    "CRG2025|88|0|22|3|2024"
    ],
    "name": "Equity attributable = sum of its lines",
    "ok": false,
@@ -456,8 +456,8 @@
    "detail": "printed 111677754, lines add to 43677754",
    "doc": "CRG2025",
    "facts": [
-    "CRG2025|88|24|3|2024",
-    "CRG2025|88|23|3|2024"
+    "CRG2025|88|0|24|3|2024",
+    "CRG2025|88|0|23|3|2024"
    ],
    "name": "Equity = owners + non-controlling",
    "ok": false,
@@ -468,10 +468,10 @@
    "detail": "printed 150098244, lines add to 76145862",
    "doc": "CRG2025",
    "facts": [
-    "CRG2025|88|19|3|2024",
-    "CRG2025|88|10|3|2024",
-    "CRG2025|88|17|3|2024",
-    "CRG2025|88|18|3|2024"
+    "CRG2025|88|0|19|3|2024",
+    "CRG2025|88|0|10|3|2024",
+    "CRG2025|88|0|17|3|2024",
+    "CRG2025|88|0|18|3|2024"
    ],
    "name": "Assets = non-current + current",
    "ok": false,
@@ -482,8 +482,8 @@
    "detail": "ifrs-full_CurrentAssets: ['15536644', '40221463']",
    "doc": "CRG2025",
    "facts": [
-    "CRG2025|88|17|4|2025",
-    "CRG2025|88|18|4|2025"
+    "CRG2025|88|0|17|4|2025",
+    "CRG2025|88|0|18|4|2025"
    ],
    "name": "one value per concept",
    "ok": false,
@@ -494,13 +494,13 @@
    "detail": "printed 15536644, lines add to 24684819",
    "doc": "CRG2025",
    "facts": [
-    "CRG2025|88|17|4|2025",
-    "CRG2025|88|18|4|2025",
-    "CRG2025|88|12|4|2025",
-    "CRG2025|88|15|4|2025",
-    "CRG2025|88|13|4|2025",
-    "CRG2025|88|14|4|2025",
-    "CRG2025|88|16|4|2025"
+    "CRG2025|88|0|17|4|2025",
+    "CRG2025|88|0|18|4|2025",
+    "CRG2025|88|0|12|4|2025",
+    "CRG2025|88|0|15|4|2025",
+    "CRG2025|88|0|13|4|2025",
+    "CRG2025|88|0|14|4|2025",
+    "CRG2025|88|0|16|4|2025"
    ],
    "name": "CurrentAssets = sum of its lines",
    "ok": false,
@@ -511,8 +511,8 @@
    "detail": "printed 26332792, lines add to 113441532",
    "doc": "CRG2025",
    "facts": [
-    "CRG2025|88|23|4|2025",
-    "CRG2025|88|22|4|2025"
+    "CRG2025|88|0|23|4|2025",
+    "CRG2025|88|0|22|4|2025"
    ],
    "name": "Equity attributable = sum of its lines",
    "ok": false,
@@ -523,8 +523,8 @@
    "detail": "printed 139774324, lines add to 26332792",
    "doc": "CRG2025",
    "facts": [
-    "CRG2025|88|24|4|2025",
-    "CRG2025|88|23|4|2025"
+    "CRG2025|88|0|24|4|2025",
+    "CRG2025|88|0|23|4|2025"
    ],
    "name": "Equity = owners + non-controlling",
    "ok": false,
@@ -535,10 +535,10 @@
    "detail": "printed 146317097, lines add to 121632278",
    "doc": "CRG2025",
    "facts": [
-    "CRG2025|88|19|4|2025",
-    "CRG2025|88|10|4|2025",
-    "CRG2025|88|17|4|2025",
-    "CRG2025|88|18|4|2025"
+    "CRG2025|88|0|19|4|2025",
+    "CRG2025|88|0|10|4|2025",
+    "CRG2025|88|0|17|4|2025",
+    "CRG2025|88|0|18|4|2025"
    ],
    "name": "Assets = non-current + current",
    "ok": false,
@@ -549,8 +549,8 @@
    "detail": "ifrs-full_CurrentAssets: ['0', '10422869']",
    "doc": "CRG2025",
    "facts": [
-    "CRG2025|88|17|5|2024",
-    "CRG2025|88|18|5|2024"
+    "CRG2025|88|0|17|5|2024",
+    "CRG2025|88|0|18|5|2024"
    ],
    "name": "one value per concept",
    "ok": false,
@@ -561,13 +561,13 @@
    "detail": "printed 0, lines add to 10422869",
    "doc": "CRG2025",
    "facts": [
-    "CRG2025|88|17|5|2024",
-    "CRG2025|88|18|5|2024",
-    "CRG2025|88|12|5|2024",
-    "CRG2025|88|15|5|2024",
-    "CRG2025|88|13|5|2024",
-    "CRG2025|88|14|5|2024",
-    "CRG2025|88|16|5|2024"
+    "CRG2025|88|0|17|5|2024",
+    "CRG2025|88|0|18|5|2024",
+    "CRG2025|88|0|12|5|2024",
+    "CRG2025|88|0|15|5|2024",
+    "CRG2025|88|0|13|5|2024",
+    "CRG2025|88|0|14|5|2024",
+    "CRG2025|88|0|16|5|2024"
    ],
    "name": "CurrentAssets = sum of its lines",
    "ok": false,
@@ -578,8 +578,8 @@
    "detail": "printed 29495507, lines add to 68000000",
    "doc": "CRG2025",
    "facts": [
-    "CRG2025|88|23|5|2024",
-    "CRG2025|88|22|5|2024"
+    "CRG2025|88|0|23|5|2024",
+    "CRG2025|88|0|22|5|2024"
    ],
    "name": "Equity attributable = sum of its lines",
    "ok": false,
@@ -590,8 +590,8 @@
    "detail": "printed 97495507, lines add to 29495507",
    "doc": "CRG2025",
    "facts": [
-    "CRG2025|88|24|5|2024",
-    "CRG2025|88|23|5|2024"
+    "CRG2025|88|0|24|5|2024",
+    "CRG2025|88|0|23|5|2024"
    ],
    "name": "Equity = owners + non-controlling",
    "ok": false,
@@ -602,10 +602,10 @@
    "detail": "printed 105153447, lines add to 94730578",
    "doc": "CRG2025",
    "facts": [
-    "CRG2025|88|19|5|2024",
-    "CRG2025|88|10|5|2024",
-    "CRG2025|88|17|5|2024",
-    "CRG2025|88|18|5|2024"
+    "CRG2025|88|0|19|5|2024",
+    "CRG2025|88|0|10|5|2024",
+    "CRG2025|88|0|17|5|2024",
+    "CRG2025|88|0|18|5|2024"
    ],
    "name": "Assets = non-current + current",
    "ok": false,
@@ -616,7 +616,7 @@
    "detail": "ifrs-full_Equity: this report 17,627, last year's report 25,452",
    "doc": "ALB2025",
    "facts": [
-    "ALB2025|70|21|3|2024"
+    "ALB2025|70|0|21|3|2024"
    ],
    "name": "prior-year column = last year's report",
    "ok": false,
@@ -629,15 +629,17 @@
  "summary": {
   "ALB2025": {
    "abstentions": 0,
+   "amount_and_context_ok": 166,
    "context_ok": 166,
    "errors": 8,
    "errors_by_part": {
     "mapping": 8
    },
    "errors_flagged_by_checks": 8,
-   "exact": 158,
+   "exact": 154,
    "exact_flagged_by_checks": 20,
    "expected": 166,
+   "mapping_abstained": 0,
    "mapping_not_scored": 4,
    "mapping_ok": 154,
    "mapping_scored": 162,
@@ -646,6 +648,7 @@
   },
   "CRG2025": {
    "abstentions": 0,
+   "amount_and_context_ok": 172,
    "context_ok": 172,
    "errors": 10,
    "errors_by_part": {
@@ -653,9 +656,10 @@
     "mapping": 8
    },
    "errors_flagged_by_checks": 8,
-   "exact": 164,
+   "exact": 160,
    "exact_flagged_by_checks": 42,
    "expected": 174,
+   "mapping_abstained": 0,
    "mapping_not_scored": 4,
    "mapping_ok": 162,
    "mapping_scored": 170,
@@ -664,6 +668,7 @@
   },
   "all": {
    "abstentions": 0,
+   "amount_and_context_ok": 338,
    "context_ok": 338,
    "errors": 18,
    "errors_by_part": {
@@ -671,9 +676,10 @@
     "mapping": 16
    },
    "errors_flagged_by_checks": 16,
-   "exact": 322,
+   "exact": 314,
    "exact_flagged_by_checks": 62,
    "expected": 340,
+   "mapping_abstained": 0,
    "mapping_not_scored": 8,
    "mapping_ok": 316,
    "mapping_scored": 332,
@@ -698,7 +704,7 @@
    "read_as": "38,878",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|4|2|2025",
+   "run_key": "ALB2025|70|0|4|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -718,7 +724,7 @@
    "read_as": "31,230",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|4|3|2024",
+   "run_key": "ALB2025|70|0|4|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -738,7 +744,7 @@
    "read_as": "4",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|4|4|2025",
+   "run_key": "ALB2025|70|0|4|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -758,7 +764,7 @@
    "read_as": "5",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|4|5|2024",
+   "run_key": "ALB2025|70|0|4|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -778,7 +784,7 @@
    "read_as": "39,991",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|5|2|2025",
+   "run_key": "ALB2025|70|0|5|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -798,7 +804,7 @@
    "read_as": "4,427",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|5|3|2024",
+   "run_key": "ALB2025|70|0|5|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -818,7 +824,7 @@
    "read_as": "258",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|5|4|2025",
+   "run_key": "ALB2025|70|0|5|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -838,7 +844,7 @@
    "read_as": "325",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|5|5|2024",
+   "run_key": "ALB2025|70|0|5|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -858,7 +864,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|6|2|2025",
+   "run_key": "ALB2025|70|0|6|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -878,7 +884,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|6|3|2024",
+   "run_key": "ALB2025|70|0|6|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -898,7 +904,7 @@
    "read_as": "22,474",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|6|4|2025",
+   "run_key": "ALB2025|70|0|6|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -918,7 +924,7 @@
    "read_as": "22,474",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|6|5|2024",
+   "run_key": "ALB2025|70|0|6|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -938,7 +944,7 @@
    "read_as": "1,305",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|7|2|2025",
+   "run_key": "ALB2025|70|0|7|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -958,7 +964,7 @@
    "read_as": "3,449",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|7|3|2024",
+   "run_key": "ALB2025|70|0|7|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -978,7 +984,7 @@
    "read_as": "1,305",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|7|4|2025",
+   "run_key": "ALB2025|70|0|7|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -998,7 +1004,7 @@
    "read_as": "3,449",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|7|5|2024",
+   "run_key": "ALB2025|70|0|7|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -1018,7 +1024,7 @@
    "read_as": "80,174",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|8|2|2025",
+   "run_key": "ALB2025|70|0|8|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -1038,7 +1044,7 @@
    "read_as": "39,106",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|8|3|2024",
+   "run_key": "ALB2025|70|0|8|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -1058,7 +1064,7 @@
    "read_as": "24,041",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|8|4|2025",
+   "run_key": "ALB2025|70|0|8|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -1078,7 +1084,7 @@
    "read_as": "26,253",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|8|5|2024",
+   "run_key": "ALB2025|70|0|8|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -1098,7 +1104,7 @@
    "read_as": "9,092",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|10|2|2025",
+   "run_key": "ALB2025|70|0|10|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -1118,7 +1124,7 @@
    "read_as": "8,964",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|10|3|2024",
+   "run_key": "ALB2025|70|0|10|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -1138,7 +1144,7 @@
    "read_as": "2,178",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|10|4|2025",
+   "run_key": "ALB2025|70|0|10|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -1158,7 +1164,7 @@
    "read_as": "1,045",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|10|5|2024",
+   "run_key": "ALB2025|70|0|10|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -1178,7 +1184,7 @@
    "read_as": "616",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|11|2|2025",
+   "run_key": "ALB2025|70|0|11|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -1198,7 +1204,7 @@
    "read_as": "405",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|11|3|2024",
+   "run_key": "ALB2025|70|0|11|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -1218,7 +1224,7 @@
    "read_as": "1",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|11|4|2025",
+   "run_key": "ALB2025|70|0|11|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -1238,7 +1244,7 @@
    "read_as": "4",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|11|5|2024",
+   "run_key": "ALB2025|70|0|11|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -1258,7 +1264,7 @@
    "read_as": "712",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|12|2|2025",
+   "run_key": "ALB2025|70|0|12|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -1278,7 +1284,7 @@
    "read_as": "688",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|12|3|2024",
+   "run_key": "ALB2025|70|0|12|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -1298,7 +1304,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|12|4|2025",
+   "run_key": "ALB2025|70|0|12|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -1318,7 +1324,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|12|5|2024",
+   "run_key": "ALB2025|70|0|12|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -1338,7 +1344,7 @@
    "read_as": "4,628",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|13|2|2025",
+   "run_key": "ALB2025|70|0|13|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -1358,7 +1364,7 @@
    "read_as": "4,608",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|13|3|2024",
+   "run_key": "ALB2025|70|0|13|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -1378,7 +1384,7 @@
    "read_as": "14",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|13|4|2025",
+   "run_key": "ALB2025|70|0|13|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -1398,7 +1404,7 @@
    "read_as": "8",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|13|5|2024",
+   "run_key": "ALB2025|70|0|13|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -1418,7 +1424,7 @@
    "read_as": "15,048",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|14|2|2025",
+   "run_key": "ALB2025|70|0|14|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -1438,7 +1444,7 @@
    "read_as": "14,665",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|14|3|2024",
+   "run_key": "ALB2025|70|0|14|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -1458,7 +1464,7 @@
    "read_as": "2,193",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|14|4|2025",
+   "run_key": "ALB2025|70|0|14|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -1478,7 +1484,7 @@
    "read_as": "1,057",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|14|5|2024",
+   "run_key": "ALB2025|70|0|14|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -1498,7 +1504,7 @@
    "read_as": "95,222",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|15|2|2025",
+   "run_key": "ALB2025|70|0|15|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -1518,7 +1524,7 @@
    "read_as": "53,771",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|15|3|2024",
+   "run_key": "ALB2025|70|0|15|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -1538,7 +1544,7 @@
    "read_as": "26,234",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|15|4|2025",
+   "run_key": "ALB2025|70|0|15|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -1558,7 +1564,7 @@
    "read_as": "27,310",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|15|5|2024",
+   "run_key": "ALB2025|70|0|15|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -1578,7 +1584,7 @@
    "read_as": "23,664",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|18|2|2025",
+   "run_key": "ALB2025|70|0|18|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -1598,7 +1604,7 @@
    "read_as": "23,664",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|18|3|2024",
+   "run_key": "ALB2025|70|0|18|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -1618,7 +1624,7 @@
    "read_as": "23,664",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|18|4|2025",
+   "run_key": "ALB2025|70|0|18|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -1638,7 +1644,7 @@
    "read_as": "23,664",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|18|5|2024",
+   "run_key": "ALB2025|70|0|18|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -1658,7 +1664,7 @@
    "read_as": "(15,563)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|19|2|2025",
+   "run_key": "ALB2025|70|0|19|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -1678,7 +1684,7 @@
    "read_as": "(14,563)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|19|3|2024",
+   "run_key": "ALB2025|70|0|19|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -1698,7 +1704,7 @@
    "read_as": "(8,556)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|19|4|2025",
+   "run_key": "ALB2025|70|0|19|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -1718,7 +1724,7 @@
    "read_as": "(7,818)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|19|5|2024",
+   "run_key": "ALB2025|70|0|19|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -1738,7 +1744,7 @@
    "read_as": "8,526",
    "reading": "ok",
    "result": "error",
-   "run_key": "ALB2025|70|20|2|2025",
+   "run_key": "ALB2025|70|0|20|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -1758,7 +1764,7 @@
    "read_as": "8,526",
    "reading": "ok",
    "result": "error",
-   "run_key": "ALB2025|70|20|3|2024",
+   "run_key": "ALB2025|70|0|20|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -1778,7 +1784,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "error",
-   "run_key": "ALB2025|70|20|4|2025",
+   "run_key": "ALB2025|70|0|20|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -1798,7 +1804,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "error",
-   "run_key": "ALB2025|70|20|5|2024",
+   "run_key": "ALB2025|70|0|20|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -1818,7 +1824,7 @@
    "read_as": "16,627",
    "reading": "ok",
    "result": "error",
-   "run_key": "ALB2025|70|21|2|2025",
+   "run_key": "ALB2025|70|0|21|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -1838,7 +1844,7 @@
    "read_as": "17,627",
    "reading": "ok",
    "result": "error",
-   "run_key": "ALB2025|70|21|3|2024",
+   "run_key": "ALB2025|70|0|21|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -1858,7 +1864,7 @@
    "read_as": "15,108",
    "reading": "ok",
    "result": "error",
-   "run_key": "ALB2025|70|21|4|2025",
+   "run_key": "ALB2025|70|0|21|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -1878,7 +1884,7 @@
    "read_as": "15,846",
    "reading": "ok",
    "result": "error",
-   "run_key": "ALB2025|70|21|5|2024",
+   "run_key": "ALB2025|70|0|21|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -1898,7 +1904,7 @@
    "read_as": "8,160",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|22|2|2025",
+   "run_key": "ALB2025|70|0|22|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -1918,7 +1924,7 @@
    "read_as": "7,825",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|22|3|2024",
+   "run_key": "ALB2025|70|0|22|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -1938,7 +1944,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|22|4|2025",
+   "run_key": "ALB2025|70|0|22|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -1958,7 +1964,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|22|5|2024",
+   "run_key": "ALB2025|70|0|22|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -1978,7 +1984,7 @@
    "read_as": "24,787",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|23|2|2025",
+   "run_key": "ALB2025|70|0|23|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -1998,7 +2004,7 @@
    "read_as": "25,452",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|23|3|2024",
+   "run_key": "ALB2025|70|0|23|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -2018,7 +2024,7 @@
    "read_as": "15,108",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|23|4|2025",
+   "run_key": "ALB2025|70|0|23|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -2038,7 +2044,7 @@
    "read_as": "15,846",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|23|5|2024",
+   "run_key": "ALB2025|70|0|23|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -2058,7 +2064,7 @@
    "read_as": "36,108",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|26|2|2025",
+   "run_key": "ALB2025|70|0|26|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -2078,7 +2084,7 @@
    "read_as": "1,771",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|26|3|2024",
+   "run_key": "ALB2025|70|0|26|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -2098,7 +2104,7 @@
    "read_as": "179",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|26|4|2025",
+   "run_key": "ALB2025|70|0|26|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -2118,7 +2124,7 @@
    "read_as": "236",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|26|5|2024",
+   "run_key": "ALB2025|70|0|26|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -2138,7 +2144,7 @@
    "read_as": "2,299",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|27|2|2025",
+   "run_key": "ALB2025|70|0|27|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -2158,7 +2164,7 @@
    "read_as": "2,259",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|27|3|2024",
+   "run_key": "ALB2025|70|0|27|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -2178,7 +2184,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|27|4|2025",
+   "run_key": "ALB2025|70|0|27|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -2198,7 +2204,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|27|5|2024",
+   "run_key": "ALB2025|70|0|27|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -2218,7 +2224,7 @@
    "read_as": "15,802",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|28|2|2025",
+   "run_key": "ALB2025|70|0|28|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -2238,7 +2244,7 @@
    "read_as": "11,955",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|28|3|2024",
+   "run_key": "ALB2025|70|0|28|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -2258,7 +2264,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|28|4|2025",
+   "run_key": "ALB2025|70|0|28|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -2278,7 +2284,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|28|5|2024",
+   "run_key": "ALB2025|70|0|28|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -2298,7 +2304,7 @@
    "read_as": "54,209",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|29|2|2025",
+   "run_key": "ALB2025|70|0|29|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -2318,7 +2324,7 @@
    "read_as": "15,985",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|29|3|2024",
+   "run_key": "ALB2025|70|0|29|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -2338,7 +2344,7 @@
    "read_as": "179",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|29|4|2025",
+   "run_key": "ALB2025|70|0|29|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -2358,7 +2364,7 @@
    "read_as": "236",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|29|5|2024",
+   "run_key": "ALB2025|70|0|29|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -2378,7 +2384,7 @@
    "read_as": "2,154",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|31|2|2025",
+   "run_key": "ALB2025|70|0|31|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -2398,7 +2404,7 @@
    "read_as": "1,715",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|31|3|2024",
+   "run_key": "ALB2025|70|0|31|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -2418,7 +2424,7 @@
    "read_as": "57",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|31|4|2025",
+   "run_key": "ALB2025|70|0|31|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -2438,7 +2444,7 @@
    "read_as": "54",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|31|5|2024",
+   "run_key": "ALB2025|70|0|31|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -2458,7 +2464,7 @@
    "read_as": "11,672",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|32|2|2025",
+   "run_key": "ALB2025|70|0|32|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -2478,7 +2484,7 @@
    "read_as": "10,503",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|32|3|2024",
+   "run_key": "ALB2025|70|0|32|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -2498,7 +2504,7 @@
    "read_as": "10,890",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|32|4|2025",
+   "run_key": "ALB2025|70|0|32|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -2518,7 +2524,7 @@
    "read_as": "11,174",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|32|5|2024",
+   "run_key": "ALB2025|70|0|32|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -2538,7 +2544,7 @@
    "read_as": "2,400",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|33|2|2025",
+   "run_key": "ALB2025|70|0|33|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -2558,7 +2564,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|33|3|2024",
+   "run_key": "ALB2025|70|0|33|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -2578,7 +2584,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|33|4|2025",
+   "run_key": "ALB2025|70|0|33|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -2598,7 +2604,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|33|5|2024",
+   "run_key": "ALB2025|70|0|33|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -2618,7 +2624,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|34|2|2025",
+   "run_key": "ALB2025|70|0|34|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -2638,7 +2644,7 @@
    "read_as": "116",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|34|3|2024",
+   "run_key": "ALB2025|70|0|34|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -2658,7 +2664,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|34|4|2025",
+   "run_key": "ALB2025|70|0|34|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -2678,7 +2684,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|34|5|2024",
+   "run_key": "ALB2025|70|0|34|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -2698,7 +2704,7 @@
    "read_as": "16,226",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|35|2|2025",
+   "run_key": "ALB2025|70|0|35|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -2718,7 +2724,7 @@
    "read_as": "12,334",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|35|3|2024",
+   "run_key": "ALB2025|70|0|35|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -2738,7 +2744,7 @@
    "read_as": "10,947",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|35|4|2025",
+   "run_key": "ALB2025|70|0|35|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -2758,7 +2764,7 @@
    "read_as": "11,228",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|35|5|2024",
+   "run_key": "ALB2025|70|0|35|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -2778,7 +2784,7 @@
    "read_as": "70,435",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|36|2|2025",
+   "run_key": "ALB2025|70|0|36|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -2798,7 +2804,7 @@
    "read_as": "28,319",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|36|3|2024",
+   "run_key": "ALB2025|70|0|36|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -2818,7 +2824,7 @@
    "read_as": "11,126",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|36|4|2025",
+   "run_key": "ALB2025|70|0|36|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -2838,7 +2844,7 @@
    "read_as": "11,464",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|36|5|2024",
+   "run_key": "ALB2025|70|0|36|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -2858,7 +2864,7 @@
    "read_as": "95,222",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|37|2|2025",
+   "run_key": "ALB2025|70|0|37|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -2878,7 +2884,7 @@
    "read_as": "53,771",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|37|3|2024",
+   "run_key": "ALB2025|70|0|37|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -2898,7 +2904,7 @@
    "read_as": "26,234",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|37|4|2025",
+   "run_key": "ALB2025|70|0|37|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -2918,7 +2924,7 @@
    "read_as": "27,310",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|70|37|5|2024",
+   "run_key": "ALB2025|70|0|37|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -2938,7 +2944,7 @@
    "read_as": "33,382",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|2|2|2025",
+   "run_key": "ALB2025|71|0|2|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -2958,7 +2964,7 @@
    "read_as": "31,442",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|2|3|2024",
+   "run_key": "ALB2025|71|0|2|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -2978,7 +2984,7 @@
    "read_as": "2,028",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|2|4|2025",
+   "run_key": "ALB2025|71|0|2|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -2998,7 +3004,7 @@
    "read_as": "4,655",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|2|5|2024",
+   "run_key": "ALB2025|71|0|2|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -3018,7 +3024,7 @@
    "read_as": "(22,993)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|3|2|2025",
+   "run_key": "ALB2025|71|0|3|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -3038,7 +3044,7 @@
    "read_as": "(25,292)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|3|3|2024",
+   "run_key": "ALB2025|71|0|3|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -3058,7 +3064,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|3|4|2025",
+   "run_key": "ALB2025|71|0|3|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -3078,7 +3084,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|3|5|2024",
+   "run_key": "ALB2025|71|0|3|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -3098,7 +3104,7 @@
    "read_as": "10,389",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|4|2|2025",
+   "run_key": "ALB2025|71|0|4|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -3118,7 +3124,7 @@
    "read_as": "6,150",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|4|3|2024",
+   "run_key": "ALB2025|71|0|4|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -3138,7 +3144,7 @@
    "read_as": "2,028",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|4|4|2025",
+   "run_key": "ALB2025|71|0|4|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -3158,7 +3164,7 @@
    "read_as": "4,655",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|4|5|2024",
+   "run_key": "ALB2025|71|0|4|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -3178,7 +3184,7 @@
    "read_as": "955",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|5|2|2025",
+   "run_key": "ALB2025|71|0|5|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -3198,7 +3204,7 @@
    "read_as": "985",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|5|3|2024",
+   "run_key": "ALB2025|71|0|5|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -3218,7 +3224,7 @@
    "read_as": "1",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|5|4|2025",
+   "run_key": "ALB2025|71|0|5|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -3238,7 +3244,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|5|5|2024",
+   "run_key": "ALB2025|71|0|5|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -3258,7 +3264,7 @@
    "read_as": "(7,868)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|6|2|2025",
+   "run_key": "ALB2025|71|0|6|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -3278,7 +3284,7 @@
    "read_as": "(6,688)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|6|3|2024",
+   "run_key": "ALB2025|71|0|6|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -3298,7 +3304,7 @@
    "read_as": "(2,810)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|6|4|2025",
+   "run_key": "ALB2025|71|0|6|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -3318,7 +3324,7 @@
    "read_as": "(2,474)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|6|5|2024",
+   "run_key": "ALB2025|71|0|6|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -3338,7 +3344,7 @@
    "read_as": "(1,871)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|7|2|2025",
+   "run_key": "ALB2025|71|0|7|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -3358,7 +3364,7 @@
    "read_as": "(297)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|7|3|2024",
+   "run_key": "ALB2025|71|0|7|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -3378,7 +3384,7 @@
    "read_as": "(375)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|7|4|2025",
+   "run_key": "ALB2025|71|0|7|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -3398,7 +3404,7 @@
    "read_as": "(302)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|7|5|2024",
+   "run_key": "ALB2025|71|0|7|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -3417,8 +3423,8 @@
    "printed": "443",
    "read_as": "443",
    "reading": "ok",
-   "result": "exact",
-   "run_key": "ALB2025|71|8|2|2025",
+   "result": "mapping not scored",
+   "run_key": "ALB2025|71|0|8|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -3437,8 +3443,8 @@
    "printed": "(2,006)",
    "read_as": "(2,006)",
    "reading": "ok",
-   "result": "exact",
-   "run_key": "ALB2025|71|8|3|2024",
+   "result": "mapping not scored",
+   "run_key": "ALB2025|71|0|8|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -3457,8 +3463,8 @@
    "printed": "418",
    "read_as": "418",
    "reading": "ok",
-   "result": "exact",
-   "run_key": "ALB2025|71|8|4|2025",
+   "result": "mapping not scored",
+   "run_key": "ALB2025|71|0|8|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -3477,8 +3483,8 @@
    "printed": "(1,872)",
    "read_as": "(1,872)",
    "reading": "ok",
-   "result": "exact",
-   "run_key": "ALB2025|71|8|5|2024",
+   "result": "mapping not scored",
+   "run_key": "ALB2025|71|0|8|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -3498,7 +3504,7 @@
    "read_as": "2,048",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|9|2|2025",
+   "run_key": "ALB2025|71|0|9|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -3518,7 +3524,7 @@
    "read_as": "(1,856)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|9|3|2024",
+   "run_key": "ALB2025|71|0|9|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -3538,7 +3544,7 @@
    "read_as": "(738)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|9|4|2025",
+   "run_key": "ALB2025|71|0|9|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -3558,7 +3564,7 @@
    "read_as": "7",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|9|5|2024",
+   "run_key": "ALB2025|71|0|9|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -3578,7 +3584,7 @@
    "read_as": "(1,341)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|10|2|2025",
+   "run_key": "ALB2025|71|0|10|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -3598,7 +3604,7 @@
    "read_as": "(1,086)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|10|3|2024",
+   "run_key": "ALB2025|71|0|10|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -3618,7 +3624,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|10|4|2025",
+   "run_key": "ALB2025|71|0|10|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -3638,7 +3644,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|10|5|2024",
+   "run_key": "ALB2025|71|0|10|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -3658,7 +3664,7 @@
    "read_as": "707",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|11|2|2025",
+   "run_key": "ALB2025|71|0|11|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -3678,7 +3684,7 @@
    "read_as": "(2,942)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|11|3|2024",
+   "run_key": "ALB2025|71|0|11|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -3698,7 +3704,7 @@
    "read_as": "(738)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|11|4|2025",
+   "run_key": "ALB2025|71|0|11|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -3718,7 +3724,7 @@
    "read_as": "7",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|11|5|2024",
+   "run_key": "ALB2025|71|0|11|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -3738,7 +3744,7 @@
    "read_as": "(1,000)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|13|2|2025",
+   "run_key": "ALB2025|71|0|13|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -3758,7 +3764,7 @@
    "read_as": "(3,741)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|13|3|2024",
+   "run_key": "ALB2025|71|0|13|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -3778,7 +3784,7 @@
    "read_as": "(738)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|13|4|2025",
+   "run_key": "ALB2025|71|0|13|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -3798,7 +3804,7 @@
    "read_as": "7",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|13|5|2024",
+   "run_key": "ALB2025|71|0|13|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -3818,7 +3824,7 @@
    "read_as": "1,707",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|14|2|2025",
+   "run_key": "ALB2025|71|0|14|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -3838,7 +3844,7 @@
    "read_as": "799",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|14|3|2024",
+   "run_key": "ALB2025|71|0|14|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -3858,7 +3864,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|14|4|2025",
+   "run_key": "ALB2025|71|0|14|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -3878,7 +3884,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|14|5|2024",
+   "run_key": "ALB2025|71|0|14|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -3898,7 +3904,7 @@
    "read_as": "707",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|15|2|2025",
+   "run_key": "ALB2025|71|0|15|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -3918,7 +3924,7 @@
    "read_as": "(2,942)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|15|3|2024",
+   "run_key": "ALB2025|71|0|15|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -3938,7 +3944,7 @@
    "read_as": "(738)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|15|4|2025",
+   "run_key": "ALB2025|71|0|15|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -3958,7 +3964,7 @@
    "read_as": "7",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|15|5|2024",
+   "run_key": "ALB2025|71|0|15|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -3978,7 +3984,7 @@
    "read_as": "(0.21)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|3|2|2025",
+   "run_key": "ALB2025|71|1|3|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -3998,7 +4004,7 @@
    "read_as": "(0.79)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "ALB2025|71|3|3|2024",
+   "run_key": "ALB2025|71|1|3|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -4018,7 +4024,7 @@
    "read_as": "42,343,659",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|4|2|2025",
+   "run_key": "CRG2025|88|0|4|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -4038,7 +4044,7 @@
    "read_as": "41,269,998",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|4|3|2024",
+   "run_key": "CRG2025|88|0|4|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -4058,7 +4064,7 @@
    "read_as": "89,846",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|4|4|2025",
+   "run_key": "CRG2025|88|0|4|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -4078,7 +4084,7 @@
    "read_as": "42,612",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|4|5|2024",
+   "run_key": "CRG2025|88|0|4|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -4098,7 +4104,7 @@
    "read_as": "19,074,737",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|5|2|2025",
+   "run_key": "CRG2025|88|0|5|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -4118,7 +4124,7 @@
    "read_as": "19,871,433",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|5|3|2024",
+   "run_key": "CRG2025|88|0|5|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -4138,7 +4144,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|5|4|2025",
+   "run_key": "CRG2025|88|0|5|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -4158,7 +4164,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|5|5|2024",
+   "run_key": "CRG2025|88|0|5|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -4178,7 +4184,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|6|2|2025",
+   "run_key": "CRG2025|88|0|6|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -4198,7 +4204,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|6|3|2024",
+   "run_key": "CRG2025|88|0|6|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -4218,7 +4224,7 @@
    "read_as": "21,720,000",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|6|4|2025",
+   "run_key": "CRG2025|88|0|6|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -4238,7 +4244,7 @@
    "read_as": "22,506,810",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|6|5|2024",
+   "run_key": "CRG2025|88|0|6|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -4258,7 +4264,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|7|2|2025",
+   "run_key": "CRG2025|88|0|7|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -4278,7 +4284,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|7|3|2024",
+   "run_key": "CRG2025|88|0|7|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -4298,7 +4304,7 @@
    "read_as": "84,285,788",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|7|4|2025",
+   "run_key": "CRG2025|88|0|7|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -4318,7 +4324,7 @@
    "read_as": "72,181,156",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|7|5|2024",
+   "run_key": "CRG2025|88|0|7|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -4338,7 +4344,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|8|2|2025",
+   "run_key": "CRG2025|88|0|8|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -4358,7 +4364,7 @@
    "read_as": "4,766,580",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|8|3|2024",
+   "run_key": "CRG2025|88|0|8|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -4378,7 +4384,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|8|4|2025",
+   "run_key": "CRG2025|88|0|8|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -4398,7 +4404,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|8|5|2024",
+   "run_key": "CRG2025|88|0|8|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -4418,7 +4424,7 @@
    "read_as": "1,406,000",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|9|2|2025",
+   "run_key": "CRG2025|88|0|9|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -4438,7 +4444,7 @@
    "read_as": "1,147,000",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|9|3|2024",
+   "run_key": "CRG2025|88|0|9|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -4458,7 +4464,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|9|4|2025",
+   "run_key": "CRG2025|88|0|9|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -4478,7 +4484,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|9|5|2024",
+   "run_key": "CRG2025|88|0|9|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -4498,7 +4504,7 @@
    "read_as": "62,824,396",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|10|2|2025",
+   "run_key": "CRG2025|88|0|10|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -4518,7 +4524,7 @@
    "read_as": "67,055,011",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|10|3|2024",
+   "run_key": "CRG2025|88|0|10|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -4538,7 +4544,7 @@
    "read_as": "106,095,634",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|10|4|2025",
+   "run_key": "CRG2025|88|0|10|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -4558,7 +4564,7 @@
    "read_as": "94,730,578",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|10|5|2024",
+   "run_key": "CRG2025|88|0|10|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -4578,7 +4584,7 @@
    "read_as": "21,017,370",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|12|2|2025",
+   "run_key": "CRG2025|88|0|12|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -4598,7 +4604,7 @@
    "read_as": "14,647,951",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|12|3|2024",
+   "run_key": "CRG2025|88|0|12|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -4618,7 +4624,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|12|4|2025",
+   "run_key": "CRG2025|88|0|12|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -4638,7 +4644,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|12|5|2024",
+   "run_key": "CRG2025|88|0|12|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -4658,7 +4664,7 @@
    "read_as": "10,288,436",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|13|2|2025",
+   "run_key": "CRG2025|88|0|13|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -4678,7 +4684,7 @@
    "read_as": "12,192,455",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|13|3|2024",
+   "run_key": "CRG2025|88|0|13|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -4698,7 +4704,7 @@
    "read_as": "128,866",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|13|4|2025",
+   "run_key": "CRG2025|88|0|13|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -4718,7 +4724,7 @@
    "read_as": "99,430",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|13|5|2024",
+   "run_key": "CRG2025|88|0|13|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -4738,7 +4744,7 @@
    "read_as": "1,834,889",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|14|2|2025",
+   "run_key": "CRG2025|88|0|14|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -4758,7 +4764,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|14|3|2024",
+   "run_key": "CRG2025|88|0|14|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -4778,7 +4784,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|14|4|2025",
+   "run_key": "CRG2025|88|0|14|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -4798,7 +4804,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|14|5|2024",
+   "run_key": "CRG2025|88|0|14|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -4818,7 +4824,7 @@
    "read_as": "180,854",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|15|2|2025",
+   "run_key": "CRG2025|88|0|15|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -4838,7 +4844,7 @@
    "read_as": "148,714",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|15|3|2024",
+   "run_key": "CRG2025|88|0|15|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -4858,7 +4864,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|15|4|2025",
+   "run_key": "CRG2025|88|0|15|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -4878,7 +4884,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|15|5|2024",
+   "run_key": "CRG2025|88|0|15|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -4898,7 +4904,7 @@
    "read_as": "61,633,027",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|16|2|2025",
+   "run_key": "CRG2025|88|0|16|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -4918,7 +4924,7 @@
    "read_as": "46,963,262",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|16|3|2024",
+   "run_key": "CRG2025|88|0|16|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -4938,7 +4944,7 @@
    "read_as": "24,555,953",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|16|4|2025",
+   "run_key": "CRG2025|88|0|16|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -4958,7 +4964,7 @@
    "read_as": "10,323,439",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|16|5|2024",
+   "run_key": "CRG2025|88|0|16|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -4978,7 +4984,7 @@
    "read_as": "36,608,696",
    "reading": "ok",
    "result": "error",
-   "run_key": "CRG2025|88|17|2|2025",
+   "run_key": "CRG2025|88|0|17|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -4998,7 +5004,7 @@
    "read_as": "9,090,851",
    "reading": "ok",
    "result": "error",
-   "run_key": "CRG2025|88|17|3|2024",
+   "run_key": "CRG2025|88|0|17|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -5018,7 +5024,7 @@
    "read_as": "15,536,644",
    "reading": "ok",
    "result": "error",
-   "run_key": "CRG2025|88|17|4|2025",
+   "run_key": "CRG2025|88|0|17|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -5038,7 +5044,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "error",
-   "run_key": "CRG2025|88|17|5|2024",
+   "run_key": "CRG2025|88|0|17|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -5058,7 +5064,7 @@
    "read_as": "131,563,272",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|18|2|2025",
+   "run_key": "CRG2025|88|0|18|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -5078,7 +5084,7 @@
    "read_as": "83,043,233",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|18|3|2024",
+   "run_key": "CRG2025|88|0|18|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -5098,7 +5104,7 @@
    "read_as": "40,221,463",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|18|4|2025",
+   "run_key": "CRG2025|88|0|18|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -5118,7 +5124,7 @@
    "read_as": "10,422,869",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|18|5|2024",
+   "run_key": "CRG2025|88|0|18|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -5138,7 +5144,7 @@
    "read_as": "194,387,668",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|19|2|2025",
+   "run_key": "CRG2025|88|0|19|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -5158,7 +5164,7 @@
    "read_as": "150,098,244",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|19|3|2024",
+   "run_key": "CRG2025|88|0|19|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -5178,7 +5184,7 @@
    "read_as": "146,317,097",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|19|4|2025",
+   "run_key": "CRG2025|88|0|19|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -5198,7 +5204,7 @@
    "read_as": "105,153,447",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|19|5|2024",
+   "run_key": "CRG2025|88|0|19|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -5218,7 +5224,7 @@
    "read_as": "113,441,532",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|22|2|2025",
+   "run_key": "CRG2025|88|0|22|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -5238,7 +5244,7 @@
    "read_as": "68,000,000",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|22|3|2024",
+   "run_key": "CRG2025|88|0|22|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -5258,7 +5264,7 @@
    "read_as": "113,441,532",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|22|4|2025",
+   "run_key": "CRG2025|88|0|22|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -5278,7 +5284,7 @@
    "read_as": "68,000,000",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|22|5|2024",
+   "run_key": "CRG2025|88|0|22|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -5298,7 +5304,7 @@
    "read_as": "45,661,567",
    "reading": "ok",
    "result": "error",
-   "run_key": "CRG2025|88|23|2|2025",
+   "run_key": "CRG2025|88|0|23|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -5318,7 +5324,7 @@
    "read_as": "43,677,754",
    "reading": "ok",
    "result": "error",
-   "run_key": "CRG2025|88|23|3|2024",
+   "run_key": "CRG2025|88|0|23|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -5338,7 +5344,7 @@
    "read_as": "26,332,792",
    "reading": "ok",
    "result": "error",
-   "run_key": "CRG2025|88|23|4|2025",
+   "run_key": "CRG2025|88|0|23|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -5358,7 +5364,7 @@
    "read_as": "29,495,507",
    "reading": "ok",
    "result": "error",
-   "run_key": "CRG2025|88|23|5|2024",
+   "run_key": "CRG2025|88|0|23|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -5378,7 +5384,7 @@
    "read_as": "159,103,099",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|24|2|2025",
+   "run_key": "CRG2025|88|0|24|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -5398,7 +5404,7 @@
    "read_as": "111,677,754",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|24|3|2024",
+   "run_key": "CRG2025|88|0|24|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -5418,7 +5424,7 @@
    "read_as": "139,774,324",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|24|4|2025",
+   "run_key": "CRG2025|88|0|24|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -5438,7 +5444,7 @@
    "read_as": "97,495,507",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|88|24|5|2024",
+   "run_key": "CRG2025|88|0|24|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -5458,7 +5464,7 @@
    "read_as": "5,401,063",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|4|2|2025",
+   "run_key": "CRG2025|89|0|4|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -5478,7 +5484,7 @@
    "read_as": "6,638,152",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|4|3|2024",
+   "run_key": "CRG2025|89|0|4|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -5498,7 +5504,7 @@
    "read_as": "5,401,063",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|4|4|2025",
+   "run_key": "CRG2025|89|0|4|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -5518,7 +5524,7 @@
    "read_as": "6,638,152",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|4|5|2024",
+   "run_key": "CRG2025|89|0|4|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -5538,7 +5544,7 @@
    "read_as": "14,681,959",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|5|2|2025",
+   "run_key": "CRG2025|89|0|5|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -5558,7 +5564,7 @@
    "read_as": "15,919,978",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|5|3|2024",
+   "run_key": "CRG2025|89|0|5|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -5578,7 +5584,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|5|4|2025",
+   "run_key": "CRG2025|89|0|5|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -5598,7 +5604,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|5|5|2024",
+   "run_key": "CRG2025|89|0|5|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -5618,7 +5624,7 @@
    "read_as": "8,000",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|6|2|2025",
+   "run_key": "CRG2025|89|0|6|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -5638,7 +5644,7 @@
    "read_as": "7,000",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|6|3|2024",
+   "run_key": "CRG2025|89|0|6|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -5658,7 +5664,7 @@
    "read_as": "8,000",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|6|4|2025",
+   "run_key": "CRG2025|89|0|6|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -5678,7 +5684,7 @@
    "read_as": "7,000",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|6|5|2024",
+   "run_key": "CRG2025|89|0|6|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -5698,7 +5704,7 @@
    "read_as": "1,227,889",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|7|2|2025",
+   "run_key": "CRG2025|89|0|7|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -5718,7 +5724,7 @@
    "read_as": "1,360,737",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|7|3|2024",
+   "run_key": "CRG2025|89|0|7|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -5738,7 +5744,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|7|4|2025",
+   "run_key": "CRG2025|89|0|7|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -5758,7 +5764,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|7|5|2024",
+   "run_key": "CRG2025|89|0|7|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -5778,7 +5784,7 @@
    "read_as": "21,318,911",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|8|2|2025",
+   "run_key": "CRG2025|89|0|8|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -5798,7 +5804,7 @@
    "read_as": "23,925,867",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|8|3|2024",
+   "run_key": "CRG2025|89|0|8|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -5818,7 +5824,7 @@
    "read_as": "5,409,063",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|8|4|2025",
+   "run_key": "CRG2025|89|0|8|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -5838,7 +5844,7 @@
    "read_as": "6,645,152",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|8|5|2024",
+   "run_key": "CRG2025|89|0|8|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -5858,7 +5864,7 @@
    "read_as": "4,563,542",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|10|2|2025",
+   "run_key": "CRG2025|89|0|10|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -5878,7 +5884,7 @@
    "read_as": "6,017,077",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|10|3|2024",
+   "run_key": "CRG2025|89|0|10|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -5898,7 +5904,7 @@
    "read_as": "192,103",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|10|4|2025",
+   "run_key": "CRG2025|89|0|10|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -5918,7 +5924,7 @@
    "read_as": "161,348",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|10|5|2024",
+   "run_key": "CRG2025|89|0|10|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -5938,7 +5944,7 @@
    "read_as": "914,652",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|11|2|2025",
+   "run_key": "CRG2025|89|0|11|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -5958,7 +5964,7 @@
    "read_as": "857,402",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|11|3|2024",
+   "run_key": "CRG2025|89|0|11|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -5978,7 +5984,7 @@
    "read_as": "837,157",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|11|4|2025",
+   "run_key": "CRG2025|89|0|11|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -5998,7 +6004,7 @@
    "read_as": "782,440",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|11|5|2024",
+   "run_key": "CRG2025|89|0|11|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -6018,7 +6024,7 @@
    "read_as": "7,212,993",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|12|2|2025",
+   "run_key": "CRG2025|89|0|12|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -6038,7 +6044,7 @@
    "read_as": "5,905,339",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|12|3|2024",
+   "run_key": "CRG2025|89|0|12|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -6058,7 +6064,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|12|4|2025",
+   "run_key": "CRG2025|89|0|12|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -6078,7 +6084,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|12|5|2024",
+   "run_key": "CRG2025|89|0|12|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -6098,7 +6104,7 @@
    "read_as": "285,789",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|13|2|2025",
+   "run_key": "CRG2025|89|0|13|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -6118,7 +6124,7 @@
    "read_as": "120,508",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|13|3|2024",
+   "run_key": "CRG2025|89|0|13|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -6138,7 +6144,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|13|4|2025",
+   "run_key": "CRG2025|89|0|13|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -6158,7 +6164,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|13|5|2024",
+   "run_key": "CRG2025|89|0|13|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -6178,7 +6184,7 @@
    "read_as": "988,682",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|14|2|2025",
+   "run_key": "CRG2025|89|0|14|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -6198,7 +6204,7 @@
    "read_as": "1,594,297",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|14|3|2024",
+   "run_key": "CRG2025|89|0|14|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -6218,7 +6224,7 @@
    "read_as": "104,450",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|14|4|2025",
+   "run_key": "CRG2025|89|0|14|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -6238,7 +6244,7 @@
    "read_as": "69,000",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|14|5|2024",
+   "run_key": "CRG2025|89|0|14|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -6258,7 +6264,7 @@
    "read_as": "13,965,658",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|15|2|2025",
+   "run_key": "CRG2025|89|0|15|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -6278,7 +6284,7 @@
    "read_as": "14,494,623",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|15|3|2024",
+   "run_key": "CRG2025|89|0|15|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -6298,7 +6304,7 @@
    "read_as": "1,133,710",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|15|4|2025",
+   "run_key": "CRG2025|89|0|15|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -6318,7 +6324,7 @@
    "read_as": "1,012,788",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|15|5|2024",
+   "run_key": "CRG2025|89|0|15|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -6338,7 +6344,7 @@
    "read_as": "35,284,569",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|16|2|2025",
+   "run_key": "CRG2025|89|0|16|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -6358,7 +6364,7 @@
    "read_as": "38,420,490",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|16|3|2024",
+   "run_key": "CRG2025|89|0|16|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -6378,7 +6384,7 @@
    "read_as": "6,542,773",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|16|4|2025",
+   "run_key": "CRG2025|89|0|16|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -6398,7 +6404,7 @@
    "read_as": "7,657,940",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|16|5|2024",
+   "run_key": "CRG2025|89|0|16|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -6418,7 +6424,7 @@
    "read_as": "194,387,668",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|17|2|2025",
+   "run_key": "CRG2025|89|0|17|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -6438,7 +6444,7 @@
    "read_as": "150,098,244",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|17|3|2024",
+   "run_key": "CRG2025|89|0|17|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -6458,7 +6464,7 @@
    "read_as": "146,317,097",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|17|4|2025",
+   "run_key": "CRG2025|89|0|17|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -6478,7 +6484,7 @@
    "read_as": "105,153,447",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|89|17|5|2024",
+   "run_key": "CRG2025|89|0|17|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -6498,7 +6504,7 @@
    "read_as": "98,868,707",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|3|2|2025",
+   "run_key": "CRG2025|90|0|3|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -6518,7 +6524,7 @@
    "read_as": "104,844,799",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|3|3|2024",
+   "run_key": "CRG2025|90|0|3|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -6538,7 +6544,7 @@
    "read_as": "11,113,800",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|3|4|2025",
+   "run_key": "CRG2025|90|0|3|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -6558,7 +6564,7 @@
    "read_as": "12,313,800",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|3|5|2024",
+   "run_key": "CRG2025|90|0|3|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -6578,7 +6584,7 @@
    "read_as": "(36,374,715)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|4|2|2025",
+   "run_key": "CRG2025|90|0|4|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -6598,7 +6604,7 @@
    "read_as": "(38,982,568)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|4|3|2024",
+   "run_key": "CRG2025|90|0|4|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -6618,7 +6624,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|4|4|2025",
+   "run_key": "CRG2025|90|0|4|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -6638,7 +6644,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|4|5|2024",
+   "run_key": "CRG2025|90|0|4|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -6658,7 +6664,7 @@
    "read_as": "62,493,992",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|5|2|2025",
+   "run_key": "CRG2025|90|0|5|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -6678,7 +6684,7 @@
    "read_as": "65,862,231",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|5|3|2024",
+   "run_key": "CRG2025|90|0|5|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -6698,7 +6704,7 @@
    "read_as": "11,113,800",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|5|4|2025",
+   "run_key": "CRG2025|90|0|5|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -6718,7 +6724,7 @@
    "read_as": "12,313,800",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|5|5|2024",
+   "run_key": "CRG2025|90|0|5|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -6738,7 +6744,7 @@
    "read_as": "2,343,107",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|6|2|2025",
+   "run_key": "CRG2025|90|0|6|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -6758,7 +6764,7 @@
    "read_as": "1,739,582",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|6|3|2024",
+   "run_key": "CRG2025|90|0|6|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -6778,7 +6784,7 @@
    "read_as": "710,451",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|6|4|2025",
+   "run_key": "CRG2025|90|0|6|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -6798,7 +6804,7 @@
    "read_as": "105,856",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|6|5|2024",
+   "run_key": "CRG2025|90|0|6|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -6817,8 +6823,8 @@
    "printed": "123,436",
    "read_as": "123,436",
    "reading": "ok",
-   "result": "exact",
-   "run_key": "CRG2025|90|8|2|2025",
+   "result": "mapping not scored",
+   "run_key": "CRG2025|90|0|8|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -6837,8 +6843,8 @@
    "printed": "(31,114)",
    "read_as": "(31,114)",
    "reading": "ok",
-   "result": "exact",
-   "run_key": "CRG2025|90|8|3|2024",
+   "result": "mapping not scored",
+   "run_key": "CRG2025|90|0|8|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -6857,8 +6863,8 @@
    "printed": "-",
    "read_as": "-",
    "reading": "ok",
-   "result": "exact",
-   "run_key": "CRG2025|90|8|4|2025",
+   "result": "mapping not scored",
+   "run_key": "CRG2025|90|0|8|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -6877,8 +6883,8 @@
    "printed": "-",
    "read_as": "-",
    "reading": "ok",
-   "result": "exact",
-   "run_key": "CRG2025|90|8|5|2024",
+   "result": "mapping not scored",
+   "run_key": "CRG2025|90|0|8|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -6898,7 +6904,7 @@
    "read_as": "(26,613,482)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|9|2|2025",
+   "run_key": "CRG2025|90|0|9|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -6918,7 +6924,7 @@
    "read_as": "(24,539,929)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|9|3|2024",
+   "run_key": "CRG2025|90|0|9|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -6938,7 +6944,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|9|4|2025",
+   "run_key": "CRG2025|90|0|9|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -6958,7 +6964,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|9|5|2024",
+   "run_key": "CRG2025|90|0|9|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -6978,7 +6984,7 @@
    "read_as": "(15,988,231)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|10|2|2025",
+   "run_key": "CRG2025|90|0|10|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -6998,7 +7004,7 @@
    "read_as": "(15,902,243)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|10|3|2024",
+   "run_key": "CRG2025|90|0|10|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -7018,7 +7024,7 @@
    "read_as": "(5,715,513)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|10|4|2025",
+   "run_key": "CRG2025|90|0|10|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -7038,7 +7044,7 @@
    "read_as": "(2,084,828)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|10|5|2024",
+   "run_key": "CRG2025|90|0|10|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -7058,7 +7064,7 @@
    "read_as": "(1,178,283)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|11|2|2025",
+   "run_key": "CRG2025|90|0|11|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -7078,7 +7084,7 @@
    "read_as": "(858,545)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|11|3|2024",
+   "run_key": "CRG2025|90|0|11|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -7098,7 +7104,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|11|4|2025",
+   "run_key": "CRG2025|90|0|11|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -7118,7 +7124,7 @@
    "read_as": "-",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|11|5|2024",
+   "run_key": "CRG2025|90|0|11|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -7138,7 +7144,7 @@
    "read_as": "21,180,539",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|12|2|2025",
+   "run_key": "CRG2025|90|0|12|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -7158,7 +7164,7 @@
    "read_as": "26,269,982",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|12|3|2024",
+   "run_key": "CRG2025|90|0|12|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -7178,7 +7184,7 @@
    "read_as": "6,108,738",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|12|4|2025",
+   "run_key": "CRG2025|90|0|12|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -7198,7 +7204,7 @@
    "read_as": "10,334,828",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|12|5|2024",
+   "run_key": "CRG2025|90|0|12|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -7218,7 +7224,7 @@
    "read_as": "(5,514,303)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|13|2|2025",
+   "run_key": "CRG2025|90|0|13|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -7238,7 +7244,7 @@
    "read_as": "(6,965,004)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|13|3|2024",
+   "run_key": "CRG2025|90|0|13|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -7258,7 +7264,7 @@
    "read_as": "(355,610)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|13|4|2025",
+   "run_key": "CRG2025|90|0|13|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -7278,7 +7284,7 @@
    "read_as": "(233,897)",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|13|5|2024",
+   "run_key": "CRG2025|90|0|13|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -7298,7 +7304,7 @@
    "read_as": "15,666,236",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|14|2|2025",
+   "run_key": "CRG2025|90|0|14|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -7318,7 +7324,7 @@
    "read_as": "19,304,978",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|14|3|2024",
+   "run_key": "CRG2025|90|0|14|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -7338,7 +7344,7 @@
    "read_as": "5,753,128",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|14|4|2025",
+   "run_key": "CRG2025|90|0|14|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -7358,7 +7364,7 @@
    "read_as": "10,100,931",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|14|5|2024",
+   "run_key": "CRG2025|90|0|14|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -7378,7 +7384,7 @@
    "read_as": "15,666,236",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|21|2|2025",
+   "run_key": "CRG2025|90|0|21|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -7398,7 +7404,7 @@
    "read_as": "19,304,978",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|21|3|2024",
+   "run_key": "CRG2025|90|0|21|3|2024",
    "scope": "Group",
    "year": 2024
   },
@@ -7418,7 +7424,7 @@
    "read_as": "5,753,128",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|21|4|2025",
+   "run_key": "CRG2025|90|0|21|4|2025",
    "scope": "Company",
    "year": 2025
   },
@@ -7438,7 +7444,7 @@
    "read_as": "10,100,931",
    "reading": "ok",
    "result": "exact",
-   "run_key": "CRG2025|90|21|5|2024",
+   "run_key": "CRG2025|90|0|21|5|2024",
    "scope": "Company",
    "year": 2024
   },
@@ -7458,7 +7464,7 @@
    "read_as": "1.75",
    "reading": "ok",
    "result": "error",
-   "run_key": "CRG2025|90|24|2|2025",
+   "run_key": "CRG2025|90|0|24|2|2025",
    "scope": "Group",
    "year": 2025
   },
@@ -7478,7 +7484,7 @@
    "read_as": "2.40",
    "reading": "ok",
    "result": "error",
-   "run_key": "CRG2025|90|24|3|2024",
+   "run_key": "CRG2025|90|0|24|3|2024",
    "scope": "Group",
    "year": 2024
   }

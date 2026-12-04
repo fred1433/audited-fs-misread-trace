@@ -164,5 +164,7 @@
   <ifrs-full:ProfitLossAttributableToNoncontrollingInterests contextRef="D2025_Company" unitRef="MYR" decimals="-3">0</ifrs-full:ProfitLossAttributableToNoncontrollingInterests>
   <ifrs-full:ProfitLossAttributableToNoncontrollingInterests contextRef="D2024_Company" unitRef="MYR" decimals="-3">0</ifrs-full:ProfitLossAttributableToNoncontrollingInterests>
   <ifrs-full:BasicEarningsLossPerShare contextRef="D2025_Group" unitRef="MYR_per_share" decimals="4">-0.0021</ifrs-full:BasicEarningsLossPerShare>
+  <ifrs-full:DilutedEarningsLossPerShare contextRef="D2025_Group" unitRef="MYR_per_share" decimals="4">-0.0021</ifrs-full:DilutedEarningsLossPerShare>
   <ifrs-full:BasicEarningsLossPerShare contextRef="D2024_Group" unitRef="MYR_per_share" decimals="4">-0.0079</ifrs-full:BasicEarningsLossPerShare>
+  <ifrs-full:DilutedEarningsLossPerShare contextRef="D2024_Group" unitRef="MYR_per_share" decimals="4">-0.0079</ifrs-full:DilutedEarningsLossPerShare>
 </xbrli:xbrl>

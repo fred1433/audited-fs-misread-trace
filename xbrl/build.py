@@ -5,7 +5,7 @@ Usage: python -m xbrl.build <run_name> <doc_id>   -> runs/<run>/xbrl/<doc_id>.xb
 Group facts use the default member of ConsolidatedAndSeparateFinancialStatementsAxis (no scenario);
 Company facts carry SeparateMember in the scenario, as the hypercube of roles 210000 and 310000 asks.
 Amounts: printed value x unit scale, decimals -3 for RM'000 (SSMxT_2022 Architecture Document, 3.3.1);
-EPS printed in sen -> MYR per share (3.3.3). Signs: printed parentheses on a debit-balance P&L
+EPS printed in sen -> MYR per share (3.3.3); a line printed "Basic and diluted" is written to both concepts. Signs: printed parentheses on a debit-balance P&L
 concept (an expense) give a positive fact (2.10.8.1.4: expenses are stored as positive numbers).
 Unmapped lines and lines whose concept is outside the role are left out and listed.
 """
@@ -97,8 +97,13 @@ def build(run_name, doc_id):
         if key in seen:
             continue          # the same line printed twice (e.g. profit repeated under the attribution)
         seen.add(key)
-        prefix, local = c.split("_", 1)
-        body.append(f'  <{prefix}:{local} contextRef="{ctx}" unitRef="{unit}" decimals="{dec}">{v.normalize():f}</{prefix}:{local}>')
+        written = [c]
+        if c == "ifrs-full_BasicEarningsLossPerShare" and re.search(r"\bdiluted\b", f"{f['section']} {f['label']}", re.I) \
+                and "ifrs-full_DilutedEarningsLossPerShare" in allowed:
+            written.append("ifrs-full_DilutedEarningsLossPerShare")   # one line printed "Basic and diluted"
+        for cid in written:
+            prefix, local = cid.split("_", 1)
+            body.append(f'  <{prefix}:{local} contextRef="{ctx}" unitRef="{unit}" decimals="{dec}">{v.normalize():f}</{prefix}:{local}>')
     ctx_xml = []
     for cid, (period, scope) in sorted(contexts.items()):
         p = (f"<xbrli:instant>{period[1]}</xbrli:instant>" if period[0] == "i"

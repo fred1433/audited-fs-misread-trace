@@ -26,7 +26,8 @@ def summarise(log_path):
                     calc.append({"total": c.group(1), "role": c.group(2), "reported": [int(c.group(3)), int(c.group(4))],
                                  "computed": [int(c.group(5)), int(c.group(6))]})
     out = {"instance_messages": dict(ours), "taxonomy_messages": dict(taxonomy), "calculation_inconsistencies": calc,
-           "validated": bool(re.search(r"validated in", text))}
+           # True only means Arelle ran to its end ("validated in" in its log), not that the instance passed
+           "validation_ran": bool(re.search(r"validated in", text))}
     dest = Path(log_path).with_name(Path(log_path).stem.replace("_arelle", "") + "_arelle_summary.json")
     dest.write_text(json.dumps(out, indent=1, sort_keys=True))
     print(json.dumps({k: v for k, v in out.items() if k != "calculation_inconsistencies"}),

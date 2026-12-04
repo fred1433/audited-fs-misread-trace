@@ -42,7 +42,10 @@ def read_table(tab, statement, end, model, page_pdf):
     # The column header is the run of rows whose label column is empty. A heading such as
     # "Non-current assets" printed above the first amount is a body row (a section), and a year
     # printed alone in its cell ("2025") belongs to the header even though it looks like a number.
-    first_body = next(r for r in range(tab.n_rows) if tab.text(r, 0))
+    first_body = next((r for r in range(tab.n_rows) if tab.text(r, 0)), None)
+    if first_body is None:
+        print(f"warning: {tab.page_id}: no label in the first column, table skipped", file=sys.stderr)
+        return []
     header_rows = list(range(first_body))
     note_col = next((c for c in range(1, tab.n_cols)
                      if re.search(r"\bnote\b", " ".join(tab.text(r, c) for r in header_rows), re.I)), None)
@@ -66,13 +69,16 @@ def read_table(tab, statement, end, model, page_pdf):
             cell = g[r][c]
             printed = cell.text.strip() if cell else ""
             value, kind = parse_amount(printed)
+            if kind == "unpaired":
+                print(f"warning: {tab.page_id} row {r} col {c}: unpaired parenthesis in {printed!r}, no value",
+                      file=sys.stderr)
             unit = units.get(c)
             if unit and re.search(r"\(sen\)|\bsen\b", f"{section} {shown}", re.I):
                 unit = ("sen", 1)      # EPS heading printed "(sen)" under a column headed RM
             facts.append({
                 "page": tab.page_no, "row": r, "col": c, "section": section, "label": shown,
                 "note": tab.text(r, note_col) if note_col is not None else "",
-                "printed": printed, "value": str(value) if kind else None, "kind": kind,
+                "printed": printed, "value": str(value) if value is not None else None, "kind": kind,
                 "scope": scopes.get(c), "year": years.get(c),
                 "unit": unit[0] if unit else None, "scale": unit[1] if unit else None,
                 "period_end": end.replace(year=years[c]).isoformat() if end and years.get(c) else None,

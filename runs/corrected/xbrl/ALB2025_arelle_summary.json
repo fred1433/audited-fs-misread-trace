@@ -50,36 +50,12 @@
   },
   {
    "computed": [
-    1876500,
-    1881500
-   ],
-   "reported": [
-    6500,
-    7500
-   ],
-   "role": "300100",
-   "total": "ifrs-full:ProfitLossBeforeTax"
-  },
-  {
-   "computed": [
     147500,
     152500
    ],
    "reported": [
     -1856500,
     -1855500
-   ],
-   "role": "300100",
-   "total": "ifrs-full:ProfitLossBeforeTax"
-  },
-  {
-   "computed": [
-    -1158500,
-    -1153500
-   ],
-   "reported": [
-    -738500,
-    -737500
    ],
    "role": "300100",
    "total": "ifrs-full:ProfitLossBeforeTax"
@@ -95,6 +71,30 @@
    ],
    "role": "300100",
    "total": "ifrs-full:ProfitLossBeforeTax"
+  },
+  {
+   "computed": [
+    1876500,
+    1881500
+   ],
+   "reported": [
+    6500,
+    7500
+   ],
+   "role": "300100",
+   "total": "ifrs-full:ProfitLossBeforeTax"
+  },
+  {
+   "computed": [
+    -1158500,
+    -1153500
+   ],
+   "reported": [
+    -738500,
+    -737500
+   ],
+   "role": "300100",
+   "total": "ifrs-full:ProfitLossBeforeTax"
   }
  ],
  "instance_messages": {
@@ -106,5 +106,5 @@
   "parser:unableToParse": 56,
   "xbrlte:abstractRuleNodeNoChildren": 285
  },
- "validated": true
+ "validation_ran": true
 }

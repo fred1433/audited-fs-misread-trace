@@ -17,7 +17,9 @@ SUMS_SOFP = [
 
 
 def key(f):
-    return f"{f['doc']}|{f['page']}|{f.get('row', f.get('line'))}|{f.get('col', f['scope'])}|{f['year']}"
+    """One fact's place on the page. The table index is part of it: two tables on one page (profit or loss,
+    then earnings per share) both have a row 3."""
+    return f"{f['doc']}|{f['page']}|{f.get('table', 0)}|{f.get('row', f.get('line'))}|{f.get('col', f['scope'])}|{f['year']}"
 
 
 def _members(total, after):
@@ -34,6 +36,11 @@ def run_checks(facts):
     groups = defaultdict(list)
     for f in facts:
         groups[(f["doc"], f["scope"], f["year"])].append(f)
+    # a printed amount with a parenthesis but not its partner: the sign is unknown, so the reader gives no value
+    for f in facts:
+        if f.get("kind") == "unpaired":
+            out.append({"name": "parentheses paired", "doc": f["doc"], "scope": f["scope"], "year": f["year"],
+                        "ok": False, "detail": f"{f['label']} {f['printed']}", "facts": [key(f)]})
     # every value has an entity and a year
     for f in facts:
         if f.get("value") is not None and (f["scope"] is None or f["year"] is None):

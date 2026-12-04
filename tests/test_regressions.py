@@ -58,12 +58,24 @@ def test_unlabelled_equity_subtotal_is_not_total_equity():
 
 def test_model_is_never_offered_a_total_for_a_plain_line():
     """Initial run: the local model put "Merger reserve" and "Reserves" on Equity attributable to owners,
-    and "Short term funds" on Current assets: totals offered as candidates for single lines."""
-    from reader.mapping import candidates
-    plain = {c for c, _ in candidates("sofp", total=False)}
-    for total in ("ifrs-full_EquityAttributableToOwnersOfParent", "ifrs-full_CurrentAssets", "ifrs-full_Assets"):
-        assert total not in plain
-    assert "ifrs-full_OtherReserves" in plain
+    and "Short term funds" on Current assets: totals offered as candidates for single lines.
+    Written on map_line, which already existed before the fix, so it fails on the behaviour there."""
+    from reader.mapping import map_line
+
+    class Recorder:
+        offered = []
+
+        def pick_concept(self, statement, section, label, allowed):
+            self.offered = [c for c, _ in allowed]
+            return None
+
+    for section, label in (("Equity attributable to owners of the parent", "Reserves"),
+                           ("Current assets", "Short term funds")):
+        model = Recorder()
+        map_line("sofp", section, label, model)
+        assert "ifrs-full_OtherReserves" in model.offered
+        for total in ("ifrs-full_EquityAttributableToOwnersOfParent", "ifrs-full_CurrentAssets", "ifrs-full_Assets"):
+            assert total not in model.offered, f"{label}: {total} offered"
 
 
 def test_eps_printed_in_sen_under_an_rm_header():

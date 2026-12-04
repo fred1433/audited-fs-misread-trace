@@ -4,6 +4,7 @@ Three scores per fact, kept apart:
   reading  - the printed amount was transcribed right (digits and sign), in the right row and column
   context  - entity (Group/Company), year and unit are right
   mapping  - the SSMxT concept is the one in the reference (lines marked "ambiguous" are not scored)
+A fact is exact when all three agree. A fact on a line whose mapping is not scored is never exact.
 A reference fact with no reader fact is an omission and stays in every denominator.
 A reader fact whose entity, year or concept is empty is an abstention, counted apart from errors.
 Writes runs/<run>/score.json.
@@ -103,8 +104,10 @@ def score(run_name):
                         v["concept_as"] = g["concept"]
                         v["concept_how"] = g["concept_how"]
                         parts = [v["reading"], v["context"], v["mapping"]]
-                        v["result"] = ("exact" if all(p in ("ok", "not scored") for p in parts)
-                                       else "error" if "wrong" in parts else "abstained")
+                        # exact = reading, context and mapping all agree with the reference; a fact whose
+                        # mapping is not scored can agree on amount and context, but is never counted exact
+                        v["result"] = ("error" if "wrong" in parts else "abstained" if "abstained" in parts
+                                       else "mapping not scored" if v["mapping"] == "not scored" else "exact")
                     verdicts.append(v)
     # accounting checks on the reader output alone (no reference)
     checks = []
@@ -124,6 +127,8 @@ def score(run_name):
         summary[doc] = {
             "expected": len(vs),
             "exact": sum(v["result"] == "exact" for v in vs),
+            "amount_and_context_ok": sum(v["reading"] == "ok" and v["context"] == "ok" for v in vs),
+            "mapping_abstained": sum(v["mapping"] == "abstained" for v in scored_map),
             "reading_ok": sum(v["reading"] == "ok" for v in vs),
             "context_ok": sum(v["context"] == "ok" for v in vs),
             "mapping_ok": sum(v["mapping"] == "ok" for v in scored_map), "mapping_scored": len(scored_map),

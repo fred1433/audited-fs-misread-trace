@@ -7,6 +7,8 @@ import subprocess
 from collections import Counter
 from pathlib import Path
 
+from bench.checks import key
+
 ROOT = Path(__file__).resolve().parent.parent
 RUNS = ["initial", "after_fix1", "after_fix2", "corrected"]
 
@@ -48,7 +50,7 @@ def main():
     c4 = [k for k in last if verdict["after_fix2"][k]["concept"] == "ifrs-full_EquityAttributableToOwnersOfParent"]
     c5 = [k for k in last if verdict["after_fix2"][k]["concept"] == "ifrs-full_BasicEarningsLossPerShare"]
     c3 = [k for k in last if k not in c4 and k not in c5]
-    merger = [k for k in keys if verdict["corrected"][k]["result"] != "exact"]
+    merger = [k for k in keys if verdict["corrected"][k]["result"] == "abstained"]
     t1, f1 = commit("Regression test: section heading"), commit("Fix: the column header ends")
     t2, f2 = commit("Regression test: entity of each column"), commit("Fix: entity of each column")
     t3, f3 = commit("Regression tests: equity subtotal"), commit("Fixes: printed-total rules")
@@ -82,18 +84,20 @@ def main():
     ]
     open_items = [
         {"what": "Merger reserve (ALB2025 p68, note 12)", "status": "unresolved",
-         "detail": "The model proposed ifrs-full_MergerReserve, which is not in role 210000, so the reader rejected it and "
-                   "left the line without a concept for a person to decide. Our reference uses Other reserves.",
+         "detail": "The model proposed ifrs-full_MergerReserve, outside role 210000, so our reader rejected it. "
+                   "The reference puts the line in Other reserves; our reader does not reach that mapping yet.",
          "facts": len(merger)},
         {"what": "Impairment line on both profit or loss pages", "status": "unresolved",
-         "detail": "Role 310000 has no impairment concept. The line is read and scored for reading and context, "
-                   "not for mapping; on ALB2025 it is left out of the XBRL instance."},
+         "detail": "No dedicated impairment concept in the selected role; ifrs-full_OtherIncome or "
+                   "ifrs-full_OtherExpenseByFunction by sign is a preparer's call, left to a person; "
+                   "scored for reading and context only."},
         {"what": "Label printed on two lines (CRG2025 p88)", "status": "unresolved",
-         "detail": "\"Net gain/(loss) on impairment of / financial assets and contract assets\" comes out of Docling "
-                   "as two rows; the first half is taken as a heading. The amounts are read right; not fixed."},
+         "detail": "Docling returns it as two rows; the first half is taken as a heading. Amounts read right."},
         {"what": "Comprehensive income lines (CRG2025 p88)", "status": "unresolved",
-         "detail": "Outside the scored scope. \"Total comprehensive income attributable to owners\" matches the owners rule "
-                   "and gives a second value for that concept; the one-value-per-concept check flags it."},
+         "detail": "Outside the scored scope. One of them gives a second owners figure; the one-value-per-concept check flags it."},
+        {"what": "A title inside a table", "status": "unresolved",
+         "detail": "The column header ends at the first row with a label. A table whose first row carries a title "
+                   "in the label column would lose its header. Not met on these pages; not handled."},
     ]
     detect = {r: {k: scores[r]["summary"]["all"][k] for k in ("errors", "errors_flagged_by_checks", "exact_flagged_by_checks",
                                                               "abstentions", "omissions", "exact", "expected")}
@@ -107,8 +111,8 @@ def main():
     py = prior_year(facts["ALB2025"], facts["ALB2024"])
     # the focal fact
     focal_key = ("ALB2025", 70, "Trade and other receivables (non-current)", "Group", 2025)
-    init_f = {f"{f['doc']}|{f['page']}|{f['row']}|{f['col']}|{f['year']}": f for f in load("initial", "facts.json")["documents"]["ALB2025"]}
-    corr_f = {f"{f['doc']}|{f['page']}|{f['row']}|{f['col']}|{f['year']}": f for f in load("corrected", "facts.json")["documents"]["ALB2025"]}
+    init_f = {key(f): f for f in load("initial", "facts.json")["documents"]["ALB2025"]}
+    corr_f = {key(f): f for f in load("corrected", "facts.json")["documents"]["ALB2025"]}
     fi = init_f[verdict["initial"][focal_key]["run_key"]]
     fc = corr_f[verdict["corrected"][focal_key]["run_key"]]
     init_checks = [c for c in scores["initial"]["checks_failing"] if verdict["initial"][focal_key]["run_key"] in c["facts"]]

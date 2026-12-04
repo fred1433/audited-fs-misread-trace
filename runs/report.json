@@ -2051,7 +2051,7 @@
    "printed": "443",
    "read_as": "443",
    "reading": "ok",
-   "result": "exact",
+   "result": "mapping not scored",
    "scope": "Group",
    "year": 2025
   },
@@ -2066,7 +2066,7 @@
    "printed": "(2,006)",
    "read_as": "(2,006)",
    "reading": "ok",
-   "result": "exact",
+   "result": "mapping not scored",
    "scope": "Group",
    "year": 2024
   },
@@ -2081,7 +2081,7 @@
    "printed": "418",
    "read_as": "418",
    "reading": "ok",
-   "result": "exact",
+   "result": "mapping not scored",
    "scope": "Company",
    "year": 2025
   },
@@ -2096,7 +2096,7 @@
    "printed": "(1,872)",
    "read_as": "(1,872)",
    "reading": "ok",
-   "result": "exact",
+   "result": "mapping not scored",
    "scope": "Company",
    "year": 2024
   },
@@ -4008,15 +4008,15 @@
  "causes": [
   {
    "cause": "The column header was taken to end at the first amount, so the headings above it (\"Non-current assets\") were swallowed into the header; on a page whose years sit alone in their cells, the year row became a data row and the note column was read as amounts.",
-   "facts": 50,
+   "facts": 48,
    "fix": "The header ends at the first row with a label in the label column.",
    "fix_commit": "a7a603b",
    "found": {
-    "flagged_by_checks": 33,
-    "of": 50,
+    "flagged_by_checks": 31,
+    "of": 48,
     "results_before": {
      "abstained": 10,
-     "error": 33,
+     "error": 31,
      "omission": 7
     }
    },
@@ -4042,22 +4042,22 @@
     },
     {
      "doc": "CRG2025",
-     "facts": 24,
+     "facts": 22,
      "page": 90
     }
    ]
   },
   {
    "cause": "Docling's grid placed \"Group\" in one cell only (p86-87) or spread it over all five columns (p88); reading the entity from each column's grid text left a column without an entity, or put the Company 2025 column under Group.",
-   "facts": 53,
+   "facts": 51,
    "fix": "Each column takes the nearest \"Group\" or \"Company\" printed above it (PDF text layer).",
    "fix_commit": "1d4bcb2",
    "found": {
-    "flagged_by_checks": 53,
-    "of": 53,
+    "flagged_by_checks": 51,
+    "of": 51,
     "results_before": {
-     "abstained": 41,
-     "error": 12
+     "abstained": 40,
+     "error": 11
     }
    },
    "id": 2,
@@ -4077,7 +4077,7 @@
     },
     {
      "doc": "CRG2025",
-     "facts": 24,
+     "facts": 22,
      "page": 90
     }
    ]
@@ -4170,8 +4170,8 @@
    "abstentions": 41,
    "errors": 30,
    "errors_flagged_by_checks": 28,
-   "exact": 269,
-   "exact_flagged_by_checks": 63,
+   "exact": 263,
+   "exact_flagged_by_checks": 62,
    "expected": 340,
    "omissions": 0
   },
@@ -4179,7 +4179,7 @@
    "abstentions": 0,
    "errors": 18,
    "errors_flagged_by_checks": 16,
-   "exact": 322,
+   "exact": 314,
    "exact_flagged_by_checks": 62,
    "expected": 340,
    "omissions": 0
@@ -4188,7 +4188,7 @@
    "abstentions": 4,
    "errors": 0,
    "errors_flagged_by_checks": 0,
-   "exact": 336,
+   "exact": 328,
    "exact_flagged_by_checks": 8,
    "expected": 340,
    "omissions": 0
@@ -4197,7 +4197,7 @@
    "abstentions": 39,
    "errors": 75,
    "errors_flagged_by_checks": 75,
-   "exact": 219,
+   "exact": 215,
    "exact_flagged_by_checks": 92,
    "expected": 340,
    "omissions": 7
@@ -4312,8 +4312,8 @@
     "detail": "ifrs-full_TradeAndOtherCurrentReceivables: ['1305', '9092']",
     "doc": "ALB2025",
     "facts": [
-     "ALB2025|70|7|2|2025",
-     "ALB2025|70|10|2|2025"
+     "ALB2025|70|0|7|2|2025",
+     "ALB2025|70|0|10|2|2025"
     ],
     "name": "one value per concept",
     "ok": false,
@@ -4324,12 +4324,12 @@
     "detail": "printed 15048, lines add to 7261",
     "doc": "ALB2025",
     "facts": [
-     "ALB2025|70|14|2|2025",
-     "ALB2025|70|12|2|2025",
-     "ALB2025|70|11|2|2025",
-     "ALB2025|70|7|2|2025",
-     "ALB2025|70|10|2|2025",
-     "ALB2025|70|13|2|2025"
+     "ALB2025|70|0|14|2|2025",
+     "ALB2025|70|0|12|2|2025",
+     "ALB2025|70|0|11|2|2025",
+     "ALB2025|70|0|7|2|2025",
+     "ALB2025|70|0|10|2|2025",
+     "ALB2025|70|0|13|2|2025"
     ],
     "name": "CurrentAssets = sum of its lines",
     "ok": false,
@@ -4581,25 +4581,30 @@
  },
  "open": [
   {
-   "detail": "The model proposed ifrs-full_MergerReserve, which is not in role 210000, so the reader rejected it and left the line without a concept for a person to decide. Our reference uses Other reserves.",
+   "detail": "The model proposed ifrs-full_MergerReserve, outside role 210000, so our reader rejected it. The reference puts the line in Other reserves; our reader does not reach that mapping yet.",
    "facts": 4,
    "status": "unresolved",
    "what": "Merger reserve (ALB2025 p68, note 12)"
   },
   {
-   "detail": "Role 310000 has no impairment concept. The line is read and scored for reading and context, not for mapping; on ALB2025 it is left out of the XBRL instance.",
+   "detail": "No dedicated impairment concept in the selected role; ifrs-full_OtherIncome or ifrs-full_OtherExpenseByFunction by sign is a preparer's call, left to a person; scored for reading and context only.",
    "status": "unresolved",
    "what": "Impairment line on both profit or loss pages"
   },
   {
-   "detail": "\"Net gain/(loss) on impairment of / financial assets and contract assets\" comes out of Docling as two rows; the first half is taken as a heading. The amounts are read right; not fixed.",
+   "detail": "Docling returns it as two rows; the first half is taken as a heading. Amounts read right.",
    "status": "unresolved",
    "what": "Label printed on two lines (CRG2025 p88)"
   },
   {
-   "detail": "Outside the scored scope. \"Total comprehensive income attributable to owners\" matches the owners rule and gives a second value for that concept; the one-value-per-concept check flags it.",
+   "detail": "Outside the scored scope. One of them gives a second owners figure; the one-value-per-concept check flags it.",
    "status": "unresolved",
    "what": "Comprehensive income lines (CRG2025 p88)"
+  },
+  {
+   "detail": "The column header ends at the first row with a label. A table whose first row carries a title in the label column would lose its header. Not met on these pages; not handled.",
+   "status": "unresolved",
+   "what": "A title inside a table"
   }
  ],
  "prior_year": {
@@ -4611,15 +4616,17 @@
   "after_fix1": {
    "ALB2025": {
     "abstentions": 0,
+    "amount_and_context_ok": 166,
     "context_ok": 166,
     "errors": 8,
     "errors_by_part": {
      "mapping": 8
     },
     "errors_flagged_by_checks": 8,
-    "exact": 158,
+    "exact": 154,
     "exact_flagged_by_checks": 20,
     "expected": 166,
+    "mapping_abstained": 0,
     "mapping_not_scored": 4,
     "mapping_ok": 154,
     "mapping_scored": 162,
@@ -4628,6 +4635,7 @@
    },
    "CRG2025": {
     "abstentions": 41,
+    "amount_and_context_ok": 117,
     "context_ok": 117,
     "errors": 22,
     "errors_by_part": {
@@ -4635,9 +4643,10 @@
      "mapping": 8
     },
     "errors_flagged_by_checks": 20,
-    "exact": 111,
-    "exact_flagged_by_checks": 43,
+    "exact": 109,
+    "exact_flagged_by_checks": 42,
     "expected": 174,
+    "mapping_abstained": 0,
     "mapping_not_scored": 4,
     "mapping_ok": 162,
     "mapping_scored": 170,
@@ -4646,6 +4655,7 @@
    },
    "all": {
     "abstentions": 41,
+    "amount_and_context_ok": 283,
     "context_ok": 283,
     "errors": 30,
     "errors_by_part": {
@@ -4653,9 +4663,10 @@
      "mapping": 16
     },
     "errors_flagged_by_checks": 28,
-    "exact": 269,
-    "exact_flagged_by_checks": 63,
+    "exact": 263,
+    "exact_flagged_by_checks": 62,
     "expected": 340,
+    "mapping_abstained": 0,
     "mapping_not_scored": 8,
     "mapping_ok": 316,
     "mapping_scored": 332,
@@ -4666,15 +4677,17 @@
   "after_fix2": {
    "ALB2025": {
     "abstentions": 0,
+    "amount_and_context_ok": 166,
     "context_ok": 166,
     "errors": 8,
     "errors_by_part": {
      "mapping": 8
     },
     "errors_flagged_by_checks": 8,
-    "exact": 158,
+    "exact": 154,
     "exact_flagged_by_checks": 20,
     "expected": 166,
+    "mapping_abstained": 0,
     "mapping_not_scored": 4,
     "mapping_ok": 154,
     "mapping_scored": 162,
@@ -4683,6 +4696,7 @@
    },
    "CRG2025": {
     "abstentions": 0,
+    "amount_and_context_ok": 172,
     "context_ok": 172,
     "errors": 10,
     "errors_by_part": {
@@ -4690,9 +4704,10 @@
      "mapping": 8
     },
     "errors_flagged_by_checks": 8,
-    "exact": 164,
+    "exact": 160,
     "exact_flagged_by_checks": 42,
     "expected": 174,
+    "mapping_abstained": 0,
     "mapping_not_scored": 4,
     "mapping_ok": 162,
     "mapping_scored": 170,
@@ -4701,6 +4716,7 @@
    },
    "all": {
     "abstentions": 0,
+    "amount_and_context_ok": 338,
     "context_ok": 338,
     "errors": 18,
     "errors_by_part": {
@@ -4708,9 +4724,10 @@
      "mapping": 16
     },
     "errors_flagged_by_checks": 16,
-    "exact": 322,
+    "exact": 314,
     "exact_flagged_by_checks": 62,
     "expected": 340,
+    "mapping_abstained": 0,
     "mapping_not_scored": 8,
     "mapping_ok": 316,
     "mapping_scored": 332,
@@ -4721,13 +4738,15 @@
   "corrected": {
    "ALB2025": {
     "abstentions": 4,
+    "amount_and_context_ok": 166,
     "context_ok": 166,
     "errors": 0,
     "errors_by_part": {},
     "errors_flagged_by_checks": 0,
-    "exact": 162,
+    "exact": 158,
     "exact_flagged_by_checks": 6,
     "expected": 166,
+    "mapping_abstained": 4,
     "mapping_not_scored": 4,
     "mapping_ok": 158,
     "mapping_scored": 162,
@@ -4736,13 +4755,15 @@
    },
    "CRG2025": {
     "abstentions": 0,
+    "amount_and_context_ok": 174,
     "context_ok": 174,
     "errors": 0,
     "errors_by_part": {},
     "errors_flagged_by_checks": 0,
-    "exact": 174,
+    "exact": 170,
     "exact_flagged_by_checks": 2,
     "expected": 174,
+    "mapping_abstained": 0,
     "mapping_not_scored": 4,
     "mapping_ok": 170,
     "mapping_scored": 170,
@@ -4751,13 +4772,15 @@
    },
    "all": {
     "abstentions": 4,
+    "amount_and_context_ok": 340,
     "context_ok": 340,
     "errors": 0,
     "errors_by_part": {},
     "errors_flagged_by_checks": 0,
-    "exact": 336,
+    "exact": 328,
     "exact_flagged_by_checks": 8,
     "expected": 340,
+    "mapping_abstained": 4,
     "mapping_not_scored": 8,
     "mapping_ok": 328,
     "mapping_scored": 332,
@@ -4768,15 +4791,17 @@
   "initial": {
    "ALB2025": {
     "abstentions": 4,
+    "amount_and_context_ok": 166,
     "context_ok": 166,
     "errors": 12,
     "errors_by_part": {
      "mapping": 12
     },
     "errors_flagged_by_checks": 12,
-    "exact": 150,
+    "exact": 146,
     "exact_flagged_by_checks": 44,
     "expected": 166,
+    "mapping_abstained": 4,
     "mapping_not_scored": 4,
     "mapping_ok": 146,
     "mapping_scored": 162,
@@ -4785,6 +4810,7 @@
    },
    "CRG2025": {
     "abstentions": 35,
+    "amount_and_context_ok": 93,
     "context_ok": 93,
     "errors": 63,
     "errors_by_part": {
@@ -4795,6 +4821,7 @@
     "exact": 69,
     "exact_flagged_by_checks": 48,
     "expected": 174,
+    "mapping_abstained": 8,
     "mapping_not_scored": 4,
     "mapping_ok": 131,
     "mapping_scored": 170,
@@ -4803,6 +4830,7 @@
    },
    "all": {
     "abstentions": 39,
+    "amount_and_context_ok": 259,
     "context_ok": 259,
     "errors": 75,
     "errors_by_part": {
@@ -4810,9 +4838,10 @@
      "reading": 39
     },
     "errors_flagged_by_checks": 75,
-    "exact": 219,
+    "exact": 215,
     "exact_flagged_by_checks": 92,
     "expected": 340,
+    "mapping_abstained": 12,
     "mapping_not_scored": 8,
     "mapping_ok": 277,
     "mapping_scored": 332,
@@ -4873,36 +4902,12 @@
    },
    {
     "computed": [
-     1876500,
-     1881500
-    ],
-    "reported": [
-     6500,
-     7500
-    ],
-    "role": "300100",
-    "total": "ifrs-full:ProfitLossBeforeTax"
-   },
-   {
-    "computed": [
      147500,
      152500
     ],
     "reported": [
      -1856500,
      -1855500
-    ],
-    "role": "300100",
-    "total": "ifrs-full:ProfitLossBeforeTax"
-   },
-   {
-    "computed": [
-     -1158500,
-     -1153500
-    ],
-    "reported": [
-     -738500,
-     -737500
     ],
     "role": "300100",
     "total": "ifrs-full:ProfitLossBeforeTax"
@@ -4918,9 +4923,33 @@
     ],
     "role": "300100",
     "total": "ifrs-full:ProfitLossBeforeTax"
+   },
+   {
+    "computed": [
+     1876500,
+     1881500
+    ],
+    "reported": [
+     6500,
+     7500
+    ],
+    "role": "300100",
+    "total": "ifrs-full:ProfitLossBeforeTax"
+   },
+   {
+    "computed": [
+     -1158500,
+     -1153500
+    ],
+    "reported": [
+     -738500,
+     -737500
+    ],
+    "role": "300100",
+    "total": "ifrs-full:ProfitLossBeforeTax"
    }
   ],
-  "facts_written": 154,
+  "facts_written": 156,
   "instance_messages": {
    "calc11e:inconsistentCalculationUsingRounding": 8
   },
@@ -4996,6 +5025,6 @@
    "parser:unableToParse": 56,
    "xbrlte:abstractRuleNodeNoChildren": 285
   },
-  "validated": true
+  "validation_ran": true
  }
 }

@@ -10,5 +10,7 @@ if [ -z "$inst" ] || [ ! -f "$inst" ]; then echo "usage: xbrl/validate.sh runs/<
 log="${inst%.xbrl}_arelle.txt"
 rm -f -- "$log"
 .venv/bin/arelleCmdLine --file "$inst" --packages work/SSMxT_2022v1.zip --internetConnectivity offline \
-  --validate --calc c11r --formula none --uiLang en --logFile "$log" > /dev/null 2>&1 || true
+  --validate --calc c11r --formula none --uiLang en --logFile "$log" > /dev/null 2>&1
+# Arelle exits 0 when it runs to the end, whatever it finds: a non-zero code (a crash) stops here.
+# What it found is read from its log by xbrl/summary.py.
 .venv/bin/python -m xbrl.summary "$log"

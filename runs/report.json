@@ -4587,7 +4587,7 @@
    "what": "Merger reserve (ALB2025 p68, note 12)"
   },
   {
-   "detail": "Role 310000 has no impairment concept. The line is read and scored for reading and context, not for mapping, and is left out of the XBRL instance.",
+   "detail": "Role 310000 has no impairment concept. The line is read and scored for reading and context, not for mapping; on ALB2025 it is left out of the XBRL instance.",
    "status": "unresolved",
    "what": "Impairment line on both profit or loss pages"
   },

@@ -87,7 +87,7 @@ def main():
          "facts": len(merger)},
         {"what": "Impairment line on both profit or loss pages", "status": "unresolved",
          "detail": "Role 310000 has no impairment concept. The line is read and scored for reading and context, "
-                   "not for mapping, and is left out of the XBRL instance."},
+                   "not for mapping; on ALB2025 it is left out of the XBRL instance."},
         {"what": "Label printed on two lines (CRG2025 p88)", "status": "unresolved",
          "detail": "\"Net gain/(loss) on impairment of / financial assets and contract assets\" comes out of Docling "
                    "as two rows; the first half is taken as a heading. The amounts are read right; not fixed."},

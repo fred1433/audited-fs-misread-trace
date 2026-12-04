@@ -31,3 +31,17 @@ def test_heading_above_first_amount_stays_a_section():
     assert rows[0]["section"] == "Non-current assets"
     assert rows[0]["concept"] == "ifrs-full_NoncurrentReceivables"
     assert rows[1]["concept"] == "ifrs-full_TradeAndOtherCurrentReceivables"
+
+
+def test_entity_comes_from_where_the_word_is_printed():
+    """CRG2025 p90: Docling's grid spreads "Group" over all five columns and puts "Company" in the
+    last cell only; v1 then read the Company 2025 column (revenue RM 11,113,800) as Group 2025.
+    CRG2025 p88: "Group" lands in the 2024 cell only; v1 left the Group 2025 column without an entity."""
+    pl = facts("CRG2025_p90")
+    rev = [f for f in pl if f["label"] == "Revenue"]
+    assert [(f["printed"], f["scope"], f["year"]) for f in rev] == [
+        ("98,868,707", "Group", 2025), ("104,844,799", "Group", 2024),
+        ("11,113,800", "Company", 2025), ("12,313,800", "Company", 2024)]
+    sofp = facts("CRG2025_p88")
+    ppe = find(sofp, "Property, plant and equipment", "Group", 2025)
+    assert ppe["printed"] == "42,343,659"

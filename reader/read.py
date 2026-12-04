@@ -66,12 +66,15 @@ def read_table(tab, statement, end, model, page_pdf):
             cell = g[r][c]
             printed = cell.text.strip() if cell else ""
             value, kind = parse_amount(printed)
+            unit = units.get(c)
+            if unit and re.search(r"\(sen\)|\bsen\b", f"{section} {shown}", re.I):
+                unit = ("sen", 1)      # EPS heading printed "(sen)" under a column headed RM
             facts.append({
                 "page": tab.page_no, "row": r, "col": c, "section": section, "label": shown,
                 "note": tab.text(r, note_col) if note_col is not None else "",
                 "printed": printed, "value": str(value) if kind else None, "kind": kind,
                 "scope": scopes.get(c), "year": years.get(c),
-                "unit": units[c][0] if units.get(c) else None, "scale": units[c][1] if units.get(c) else None,
+                "unit": unit[0] if unit else None, "scale": unit[1] if unit else None,
                 "period_end": end.replace(year=years[c]).isoformat() if end and years.get(c) else None,
                 "concept": concept, "concept_how": how,
                 "bbox": [round(v, 1) for v in cell.bbox] if cell and cell.bbox else None,

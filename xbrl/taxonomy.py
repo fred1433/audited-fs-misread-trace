@@ -70,3 +70,18 @@ def all_element_ids() -> frozenset:
             if name.endswith(".xsd"):
                 ids.update(re.findall(r'<(?:xsd?:)?element[^>]*\bid="([^"]+)"', z.read(name).decode("utf-8", "ignore")))
     return frozenset(ids)
+
+
+@lru_cache
+def calc_totals() -> frozenset:
+    """Concepts that are the total of a summation in the face-statement calculation linkbases
+    (role 200100 statement of financial position, 300100 profit or loss by function)."""
+    out = set()
+    with _zip() as z:
+        for name in z.namelist():
+            if name.startswith(BASE + "cal_") and ("role-200100" in name or "role-300100" in name):
+                xml = z.read(name).decode()
+                locs = dict(re.findall(r'xlink:href="[^"]+#([^"]+)" xlink:label="([^"]+)"', xml))
+                locs = {lab: cid for cid, lab in locs.items()}
+                out.update(locs[f] for f in re.findall(r'<link:calculationArc[^>]*xlink:from="([^"]+)"', xml) if f in locs)
+    return frozenset(out)

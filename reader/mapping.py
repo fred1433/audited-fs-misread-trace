@@ -6,15 +6,15 @@ anything else it answers is discarded and the line stays unmapped.
 """
 import re
 
-from xbrl.taxonomy import labels, role_concepts
+from xbrl.taxonomy import calc_totals, labels, role_concepts
 
 # (statement, pattern on "section | label", section must say non-current?, concept)
 # None in the third field means the section does not matter.
 RULES = [
-    ("sofp", r"total equity and liabilities", None, "ifrs-full_EquityAndLiabilities"),
-    ("sofp", r"total assets", None, "ifrs-full_Assets"),
-    ("sofp", r"total liabilities", None, "ifrs-full_Liabilities"),
-    ("sofp", r"total equity", None, "ifrs-full_Equity"),
+    ("sofp", r"^total equity and liabilities$", None, "ifrs-full_EquityAndLiabilities"),
+    ("sofp", r"^total assets$", None, "ifrs-full_Assets"),
+    ("sofp", r"^total liabilities$", None, "ifrs-full_Liabilities"),
+    ("sofp", r"^total equity$", None, "ifrs-full_Equity"),
     ("sofp", r"\[total non-current assets\]", None, "ifrs-full_NoncurrentAssets"),
     ("sofp", r"\[total current assets\]", None, "ifrs-full_CurrentAssets"),
     ("sofp", r"\[total non-current liabilities\]", None, "ifrs-full_NoncurrentLiabilities"),
@@ -77,9 +77,15 @@ def by_rule(statement: str, section: str, label: str):
     return None
 
 
-def candidates(statement: str) -> list:
+def is_total(label: str) -> bool:
+    return label.startswith("[") or label.lower().startswith("total")
+
+
+def candidates(statement: str, total: bool = True) -> list:
+    """Concepts of the role. For a line that is not a total, the taxonomy's calculation totals are left out."""
     lab = labels()
-    return [(c, lab.get(c, c)) for c in role_concepts(statement)]
+    totals = set() if total else calc_totals()
+    return [(c, lab.get(c, c)) for c in role_concepts(statement) if c not in totals]
 
 
 def map_line(statement, section, label, model=None):
@@ -89,7 +95,7 @@ def map_line(statement, section, label, model=None):
         return c, "rule"
     if model is None:
         return None, "none"
-    allowed = candidates(statement)
+    allowed = candidates(statement, total=is_total(label))
     pick = model.pick_concept(statement, section, label, allowed)
     if pick in {a for a, _ in allowed}:
         return pick, "model"

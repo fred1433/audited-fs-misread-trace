@@ -1,0 +1,7 @@
+{
+ "family": "qwen2",
+ "name": "qwen2.5:3b",
+ "num_ctx": 4096,
+ "parameter_size": "3.1B",
+ "quantization": "Q4_K_M"
+}

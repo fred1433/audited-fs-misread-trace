@@ -1,0 +1,114 @@
+[
+ {
+  "answer": "{\"concept\": null}",
+  "label": "[Total ]",
+  "pick": null,
+  "section": "",
+  "statement": "sofp"
+ },
+ {
+  "answer": "{\"concept\": \"ifrs-full_EquityAttributableToOwnersOfParent\"}",
+  "label": "Merger reserve",
+  "pick": "ifrs-full_EquityAttributableToOwnersOfParent",
+  "section": "Equity attributable to owners of the parent",
+  "statement": "sofp"
+ },
+ {
+  "answer": "{\"concept\": \"ifrs-full_OtherExpenseByFunction: Other expense, by function\"}",
+  "label": "Net gains/(losses) on impairment of financial assets",
+  "pick": "ifrs-full_OtherExpenseByFunction: Other expense, by function",
+  "section": "",
+  "statement": "pl"
+ },
+ {
+  "answer": "{\"concept\": null}",
+  "label": "[Total ]",
+  "pick": null,
+  "section": "",
+  "statement": "sofp"
+ },
+ {
+  "answer": "{\"concept\": \"ifrs-full_EquityAttributableToOwnersOfParent\"}",
+  "label": "Merger reserve",
+  "pick": "ifrs-full_EquityAttributableToOwnersOfParent",
+  "section": "Equity attributable to owners of the parent",
+  "statement": "sofp"
+ },
+ {
+  "answer": "{\"concept\": \"ifrs-full_OtherExpenseByFunction: Net losses on impairment of financial assets\"}",
+  "label": "Net losses on impairment of financial assets",
+  "pick": "ifrs-full_OtherExpenseByFunction: Net losses on impairment of financial assets",
+  "section": "",
+  "statement": "pl"
+ },
+ {
+  "answer": "{\"concept\": null}",
+  "label": "[Total ]",
+  "pick": null,
+  "section": "",
+  "statement": "sofp"
+ },
+ {
+  "answer": "{\"concept\": \"ifrs-full_CurrentAssets\"}",
+  "label": "Short term funds",
+  "pick": "ifrs-full_CurrentAssets",
+  "section": "Current assets",
+  "statement": "sofp"
+ },
+ {
+  "answer": "{\"concept\": \"ifrs-full_EquityAttributableToOwnersOfParent\"}",
+  "label": "Reserves",
+  "pick": "ifrs-full_EquityAttributableToOwnersOfParent",
+  "section": "Equity attributable to owners of the parent",
+  "statement": "sofp"
+ },
+ {
+  "answer": "{\"concept\": null}",
+  "label": "[Total ]",
+  "pick": null,
+  "section": "",
+  "statement": "sofp"
+ },
+ {
+  "answer": "{\"concept\": \"ifrs-full_ProfitLoss\"}",
+  "label": "[Total ]",
+  "pick": "ifrs-full_ProfitLoss",
+  "section": "",
+  "statement": "pl"
+ },
+ {
+  "answer": "{\"concept\": null}",
+  "label": "financial assets and contract assets",
+  "pick": null,
+  "section": "Net gain/(loss) on impairment of",
+  "statement": "pl"
+ },
+ {
+  "answer": "{\"concept\": null}",
+  "label": "Derecognition of foreign subsidiaries",
+  "pick": null,
+  "section": "Other comprehensive income, net of tax Item that has reclassified to profit or loss",
+  "statement": "pl"
+ },
+ {
+  "answer": "{\"concept\": \"ssmt-mfrs_FairValuationGainLossArisingFromDistributionOfNoncashAssetsToOwners\"}",
+  "label": "Fair value adjustment on other investment",
+  "pick": "ssmt-mfrs_FairValuationGainLossArisingFromDistributionOfNoncashAssetsToOwners",
+  "section": "Items that will not be reclassified subsequently to profit or loss",
+  "statement": "pl"
+ },
+ {
+  "answer": "{\"concept\": null}",
+  "label": "Total other comprehensive (loss)/ income, net of tax",
+  "pick": null,
+  "section": "Items that will not be reclassified subsequently to profit or loss",
+  "statement": "pl"
+ },
+ {
+  "answer": "{\"concept\": null}",
+  "label": "Total comprehensive income",
+  "pick": null,
+  "section": "Items that will not be reclassified subsequently to profit or loss",
+  "statement": "pl"
+ }
+]

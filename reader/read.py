@@ -113,7 +113,13 @@ def main(run_name, use_model=True, docling_dir="runs/docling"):
     print(f"{run_name}: {n} facts, {len(calls)} model call(s)")
 
 
+KEPT = {"initial", "after_fix1", "after_fix2", "corrected"}
+
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    main(args[0] if args else "initial", use_model="--no-model" not in sys.argv,
+    if not args:
+        sys.exit("usage: python -m reader.read <run_name> [docling_dir] [--no-model]   (e.g. scratch)")
+    if args[0] in KEPT and (ROOT / "runs" / args[0]).exists() and "--overwrite" not in sys.argv:
+        sys.exit(f"runs/{args[0]} is a kept run; choose another name (or pass --overwrite on purpose)")
+    main(args[0], use_model="--no-model" not in sys.argv,
          docling_dir=args[1] if len(args) > 1 else "runs/docling")

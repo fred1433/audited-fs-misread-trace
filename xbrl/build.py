@@ -131,4 +131,10 @@ def build(run_name, doc_id):
 
 
 if __name__ == "__main__":
-    build(*(sys.argv[1:] or ["corrected", "ALB2025"]))
+    a = sys.argv[1:]
+    run, doc = (a + ["corrected", "ALB2025"][len(a):])[:2] if len(a) < 2 else a[:2]
+    if doc not in ENTITY:
+        sys.exit(f"no entity data for {doc}; choose one of {sorted(ENTITY)}")
+    if not (ROOT / "runs" / run / "facts.json").exists():
+        sys.exit(f"no runs/{run}/facts.json")
+    build(run, doc)

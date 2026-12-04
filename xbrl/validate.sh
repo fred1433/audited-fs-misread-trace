@@ -5,7 +5,8 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 export LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8
-inst="$1"
+inst="${1:-}"
+if [ -z "$inst" ] || [ ! -f "$inst" ]; then echo "usage: xbrl/validate.sh runs/<run>/xbrl/<doc>.xbrl" >&2; exit 2; fi
 log="${inst%.xbrl}_arelle.txt"
 rm -f -- "$log"
 .venv/bin/arelleCmdLine --file "$inst" --packages work/SSMxT_2022v1.zip --internetConnectivity offline \

@@ -7,6 +7,9 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def main(ref="corrected", new="repro"):
+    for r in (ref, new):
+        if not (ROOT / "runs" / r / "facts.json").exists():
+            sys.exit(f"no runs/{r}/facts.json (run ./reproduce.sh {new} first)")
     same = True
     for f in sorted((ROOT / "runs" / "docling").glob("*.json")):
         if f.name.startswith("_"):

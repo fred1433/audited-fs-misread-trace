@@ -142,6 +142,9 @@ def score(run_name):
 
 
 def main(run_name="initial"):
+    if not (ROOT / "runs" / run_name / "facts.json").exists():
+        sys.exit(f"no runs/{run_name}/facts.json; runs available: "
+                 + ", ".join(sorted(d.name for d in (ROOT / "runs").iterdir() if (d / "facts.json").exists())))
     out = score(run_name)
     for doc, s in out["summary"].items():
         print(f"{run_name} {doc:8} exact {s['exact']}/{s['expected']}  reading {s['reading_ok']}/{s['expected']}  "

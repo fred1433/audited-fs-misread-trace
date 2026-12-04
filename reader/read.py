@@ -39,8 +39,10 @@ def period_end(texts):
 
 def read_table(tab, statement, end, model, page_pdf):
     g = tab.grid()
-    first_body = next(r for r in range(tab.n_rows)
-                      if any(g[r][c] and is_amount(g[r][c].text) for c in range(1, tab.n_cols)))
+    # The column header is the run of rows whose label column is empty. A heading such as
+    # "Non-current assets" printed above the first amount is a body row (a section), and a year
+    # printed alone in its cell ("2025") belongs to the header even though it looks like a number.
+    first_body = next(r for r in range(tab.n_rows) if tab.text(r, 0))
     header_rows = list(range(first_body))
     note_col = next((c for c in range(1, tab.n_cols)
                      if re.search(r"\bnote\b", " ".join(tab.text(r, c) for r in header_rows), re.I)), None)

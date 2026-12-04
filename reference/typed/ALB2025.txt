@@ -1,0 +1,48 @@
+# Typed from the rendered page images of ALB-AR2025.pdf (pages 70 and 71, printed 68 and 69).
+# Columns: statement | pdf_page | line label as printed | note | Group 2025 | Group 2024 | Company 2025 | Company 2024 | concept | mapping
+# Values in the printed unit (RM'000; EPS in sen). A printed dash is written "-". Negatives as printed, in parentheses.
+# mapping: direct = label and section give one concept; judgement = a choice we explain in reference/mapping_notes.json
+unit=RM'000
+sofp|70|Property, plant and equipment|5|38,878|31,230|4|5|ifrs-full_PropertyPlantAndEquipment|direct
+sofp|70|Right-of-use assets|6|39,991|4,427|258|325|ifrs-full_RightofuseAssets|direct
+sofp|70|Investments in subsidiaries|7|-|-|22,474|22,474|ifrs-full_InvestmentsInSubsidiaries|direct
+sofp|70|Trade and other receivables (non-current)|8|1,305|3,449|1,305|3,449|ifrs-full_NoncurrentReceivables|direct
+sofp|70|[Total non-current assets]||80,174|39,106|24,041|26,253|ifrs-full_NoncurrentAssets|direct
+sofp|70|Trade and other receivables (current)|8|9,092|8,964|2,178|1,045|ifrs-full_TradeAndOtherCurrentReceivables|direct
+sofp|70|Current tax assets||616|405|1|4|ifrs-full_CurrentTaxAssetsCurrent|direct
+sofp|70|Other investments|9|712|688|-|-|ifrs-full_CurrentInvestments|judgement
+sofp|70|Cash and bank balances|10|4,628|4,608|14|8|ssmt_CashAndBankBalances|direct
+sofp|70|[Total current assets]||15,048|14,665|2,193|1,057|ifrs-full_CurrentAssets|direct
+sofp|70|TOTAL ASSETS||95,222|53,771|26,234|27,310|ifrs-full_Assets|direct
+sofp|70|Share capital|11|23,664|23,664|23,664|23,664|ifrs-full_IssuedCapital|direct
+sofp|70|Accumulated losses||(15,563)|(14,563)|(8,556)|(7,818)|ifrs-full_RetainedEarnings|direct
+sofp|70|Merger reserve|12|8,526|8,526|-|-|ifrs-full_OtherReserves|judgement
+sofp|70|[Equity attributable to owners of the parent]||16,627|17,627|15,108|15,846|ifrs-full_EquityAttributableToOwnersOfParent|direct
+sofp|70|Non-controlling interests|7(c)|8,160|7,825|-|-|ifrs-full_NoncontrollingInterests|direct
+sofp|70|TOTAL EQUITY||24,787|25,452|15,108|15,846|ifrs-full_Equity|direct
+sofp|70|Lease liabilities (non-current)|6|36,108|1,771|179|236|ssmt-mfrs_NoncurrentFinanceLeaseLiabilities|judgement
+sofp|70|Deferred tax liabilities|13|2,299|2,259|-|-|ifrs-full_DeferredTaxLiabilities|direct
+sofp|70|Borrowing (non-current)|14|15,802|11,955|-|-|ifrs-full_LongtermBorrowings|direct
+sofp|70|[Total non-current liabilities]||54,209|15,985|179|236|ifrs-full_NoncurrentLiabilities|direct
+sofp|70|Lease liabilities (current)|6|2,154|1,715|57|54|ssmt-mfrs_CurrentFinanceLeaseLiabilities|judgement
+sofp|70|Trade and other payables|15|11,672|10,503|10,890|11,174|ifrs-full_TradeAndOtherCurrentPayables|direct
+sofp|70|Borrowing (current)|14|2,400|-|-|-|ifrs-full_CurrentPortionOfLongtermBorrowings|judgement
+sofp|70|Current tax liabilities||-|116|-|-|ifrs-full_CurrentTaxLiabilitiesCurrent|direct
+sofp|70|[Total current liabilities]||16,226|12,334|10,947|11,228|ifrs-full_CurrentLiabilities|direct
+sofp|70|TOTAL LIABILITIES||70,435|28,319|11,126|11,464|ifrs-full_Liabilities|direct
+sofp|70|TOTAL EQUITY AND LIABILITIES||95,222|53,771|26,234|27,310|ifrs-full_EquityAndLiabilities|direct
+pl|71|Revenue|16|33,382|31,442|2,028|4,655|ifrs-full_Revenue|direct
+pl|71|Cost of sales||(22,993)|(25,292)|-|-|ifrs-full_CostOfSales|direct
+pl|71|Gross profit||10,389|6,150|2,028|4,655|ifrs-full_GrossProfit|direct
+pl|71|Other operating income||955|985|1|-|ifrs-full_OtherIncome|direct
+pl|71|Administrative and other operating expenses||(7,868)|(6,688)|(2,810)|(2,474)|ifrs-full_AdministrativeExpense|judgement
+pl|71|Finance costs|17|(1,871)|(297)|(375)|(302)|ifrs-full_FinanceCosts|direct
+pl|71|Net gains/(losses) on impairment of financial assets||443|(2,006)|418|(1,872)|ifrs-full_ImpairmentLossImpairmentGainAndReversalOfImpairmentLossDeterminedInAccordanceWithIFRS9|ambiguous
+pl|71|Profit/(Loss) before tax||2,048|(1,856)|(738)|7|ifrs-full_ProfitLossBeforeTax|direct
+pl|71|Tax expense|18|(1,341)|(1,086)|-|-|ifrs-full_IncomeTaxExpenseContinuingOperations|direct
+pl|71|Profit/(Loss) for the financial year||707|(2,942)|(738)|7|ifrs-full_ProfitLoss|direct
+pl|71|Owners of the parent||(1,000)|(3,741)|(738)|7|ifrs-full_ProfitLossAttributableToOwnersOfParent|direct
+pl|71|Non-controlling interests|7(c)|1,707|799|-|-|ifrs-full_ProfitLossAttributableToNoncontrollingInterests|direct
+pl|71|[Total attributable]||707|(2,942)|(738)|7|ifrs-full_ProfitLoss|direct
+unit=sen
+pl|71|Loss per ordinary share, basic and diluted|19|(0.21)|(0.79)|||ifrs-full_BasicEarningsLossPerShare|direct

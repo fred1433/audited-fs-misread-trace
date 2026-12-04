@@ -1,0 +1,3811 @@
+{
+ "body": {
+  "children": [
+   {
+    "$ref": "#/texts/0"
+   },
+   {
+    "$ref": "#/texts/1"
+   },
+   {
+    "$ref": "#/tables/0"
+   },
+   {
+    "$ref": "#/texts/2"
+   },
+   {
+    "$ref": "#/texts/3"
+   }
+  ],
+  "content_layer": "body",
+  "label": "unspecified",
+  "name": "_root_",
+  "self_ref": "#/body"
+ },
+ "form_items": [],
+ "furniture": {
+  "children": [],
+  "content_layer": "furniture",
+  "label": "unspecified",
+  "name": "_root_",
+  "self_ref": "#/furniture"
+ },
+ "groups": [],
+ "key_value_items": [],
+ "name": "CRG2025_p89",
+ "origin": {
+  "binary_hash": 6196528093135428592,
+  "filename": "CRG2025_p89.pdf",
+  "mimetype": "application/pdf"
+ },
+ "pages": {
+  "1": {
+   "page_no": 1,
+   "size": {
+    "height": 841.89,
+    "width": 595.276
+   }
+  }
+ },
+ "pictures": [],
+ "schema_name": "DoclingDocument",
+ "tables": [
+  {
+   "annotations": [],
+   "captions": [],
+   "children": [],
+   "content_layer": "body",
+   "data": {
+    "grid": [
+     [
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 1,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 0,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 1,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 0,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 1,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 0,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 1,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 0,
+       "text": ""
+      },
+      {
+       "bbox": {
+        "b": 167.47141580432742,
+        "coord_origin": "TOPLEFT",
+        "l": 464.8969,
+        "r": 504.5491,
+        "t": 158.13
+       },
+       "col_span": 2,
+       "column_header": true,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 1,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 0,
+       "text": "Company"
+      },
+      {
+       "bbox": {
+        "b": 167.47141580432742,
+        "coord_origin": "TOPLEFT",
+        "l": 464.8969,
+        "r": 504.5491,
+        "t": 158.13
+       },
+       "col_span": 2,
+       "column_header": true,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 1,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 0,
+       "text": "Company"
+      }
+     ],
+     [
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 2,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 1,
+       "text": ""
+      },
+      {
+       "bbox": {
+        "b": 189.46741580432752,
+        "coord_origin": "TOPLEFT",
+        "l": 231.07690000000005,
+        "r": 250.78960000000004,
+        "t": 180.1260000000001
+       },
+       "col_span": 1,
+       "column_header": true,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 2,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 1,
+       "text": "Note"
+      },
+      {
+       "bbox": {
+        "b": 189.46741580432752,
+        "coord_origin": "TOPLEFT",
+        "l": 298.03690000000006,
+        "r": 320.3083000000001,
+        "t": 169.12800000000004
+       },
+       "col_span": 1,
+       "column_header": true,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 2,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 1,
+       "text": "2025 RM"
+      },
+      {
+       "bbox": {
+        "b": 189.46741580432752,
+        "coord_origin": "TOPLEFT",
+        "l": 330.3199,
+        "r": 391.1779000000001,
+        "t": 158.13
+       },
+       "col_span": 1,
+       "column_header": true,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 2,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 1,
+       "text": "Group 2024 RM"
+      },
+      {
+       "bbox": {
+        "b": 189.46741580432752,
+        "coord_origin": "TOPLEFT",
+        "l": 439.76890000000003,
+        "r": 462.04030000000006,
+        "t": 169.12800000000004
+       },
+       "col_span": 1,
+       "column_header": true,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 2,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 1,
+       "text": "2025 RM"
+      },
+      {
+       "bbox": {
+        "b": 189.46741580432752,
+        "coord_origin": "TOPLEFT",
+        "l": 510.54130000000004,
+        "r": 532.9099000000001,
+        "t": 169.12800000000004
+       },
+       "col_span": 1,
+       "column_header": true,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 2,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 1,
+       "text": "2024 RM"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 212.47141580432753,
+        "coord_origin": "TOPLEFT",
+        "l": 56.68390000000011,
+        "r": 104.22190000000013,
+        "t": 203.1300000000001
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 3,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 2,
+       "text": "LIABILITIES"
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 3,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 2,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 3,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 2,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 3,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 2,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 3,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 2,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 3,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 2,
+       "text": ""
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 234.46741580432763,
+        "coord_origin": "TOPLEFT",
+        "l": 56.68390000000011,
+        "r": 145.18720000000008,
+        "t": 225.1260000000002
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 4,
+       "fillable": false,
+       "row_header": false,
+       "row_section": true,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 3,
+       "text": "Non-current liabilities"
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 4,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 3,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 4,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 3,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 4,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 3,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 4,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 3,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 4,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 3,
+       "text": ""
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 255.84357243816282,
+        "coord_origin": "TOPLEFT",
+        "l": 56.68390000000011,
+        "r": 99.14680000000011,
+        "t": 247.1220000000003
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 5,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 4,
+       "text": "Borrowings"
+      },
+      {
+       "bbox": {
+        "b": 255.84357243816282,
+        "coord_origin": "TOPLEFT",
+        "l": 236.2429000000001,
+        "r": 245.6209000000001,
+        "t": 247.1220000000003
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 5,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 4,
+       "text": "18"
+      },
+      {
+       "bbox": {
+        "b": 255.84357243816282,
+        "coord_origin": "TOPLEFT",
+        "l": 279.7129000000001,
+        "r": 320.3074000000001,
+        "t": 247.1220000000003
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 5,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 4,
+       "text": "5,401,063"
+      },
+      {
+       "bbox": {
+        "b": 255.84357243816282,
+        "coord_origin": "TOPLEFT",
+        "l": 351.4159000000001,
+        "r": 391.1662000000001,
+        "t": 247.1220000000003
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 5,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 4,
+       "text": "6,638,152"
+      },
+      {
+       "bbox": {
+        "b": 255.84357243816282,
+        "coord_origin": "TOPLEFT",
+        "l": 421.4449000000001,
+        "r": 462.03940000000006,
+        "t": 247.1220000000003
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 5,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 4,
+       "text": "5,401,063"
+      },
+      {
+       "bbox": {
+        "b": 255.84357243816282,
+        "coord_origin": "TOPLEFT",
+        "l": 493.14790000000005,
+        "r": 532.8982000000001,
+        "t": 247.1220000000003
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 5,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 4,
+       "text": "6,638,152"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 266.84157243816287,
+        "coord_origin": "TOPLEFT",
+        "l": 56.68390000000005,
+        "r": 113.05810000000007,
+        "t": 258.12000000000035
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 6,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 5,
+       "text": "Lease liabilities"
+      },
+      {
+       "bbox": {
+        "b": 266.84157243816287,
+        "coord_origin": "TOPLEFT",
+        "l": 238.24090000000004,
+        "r": 243.63190000000003,
+        "t": 258.12000000000035
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 6,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 5,
+       "text": "6"
+      },
+      {
+       "bbox": {
+        "b": 266.84157243816287,
+        "coord_origin": "TOPLEFT",
+        "l": 275.6179,
+        "r": 320.30830000000014,
+        "t": 258.12000000000035
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 6,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 5,
+       "text": "14,681,959"
+      },
+      {
+       "bbox": {
+        "b": 266.84157243816287,
+        "coord_origin": "TOPLEFT",
+        "l": 347.1409,
+        "r": 391.1698000000001,
+        "t": 258.12000000000035
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 6,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 5,
+       "text": "15,919,978"
+      },
+      {
+       "bbox": {
+        "b": 266.84157243816287,
+        "coord_origin": "TOPLEFT",
+        "l": 458.1739,
+        "r": 462.0349,
+        "t": 258.12000000000035
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 6,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 5,
+       "text": "-"
+      },
+      {
+       "bbox": {
+        "b": 266.84157243816287,
+        "coord_origin": "TOPLEFT",
+        "l": 529.0399,
+        "r": 532.9009,
+        "t": 258.12000000000035
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 6,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 5,
+       "text": "-"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 277.8395724381629,
+        "coord_origin": "TOPLEFT",
+        "l": 56.67489999999998,
+        "r": 136.50670000000002,
+        "t": 269.1180000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 7,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 6,
+       "text": "Deferred tax liabilities"
+      },
+      {
+       "bbox": {
+        "b": 277.8395724381629,
+        "coord_origin": "TOPLEFT",
+        "l": 236.2069,
+        "r": 245.6479,
+        "t": 269.1180000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 7,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 6,
+       "text": "10"
+      },
+      {
+       "bbox": {
+        "b": 277.8395724381629,
+        "coord_origin": "TOPLEFT",
+        "l": 296.3809,
+        "r": 320.28940000000006,
+        "t": 269.1180000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 7,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 6,
+       "text": "8,000"
+      },
+      {
+       "bbox": {
+        "b": 277.8395724381629,
+        "coord_origin": "TOPLEFT",
+        "l": 368.5519,
+        "r": 391.15450000000004,
+        "t": 269.1180000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 7,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 6,
+       "text": "7,000"
+      },
+      {
+       "bbox": {
+        "b": 277.8395724381629,
+        "coord_origin": "TOPLEFT",
+        "l": 438.11289999999997,
+        "r": 462.0214,
+        "t": 269.1180000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 7,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 6,
+       "text": "8,000"
+      },
+      {
+       "bbox": {
+        "b": 277.8395724381629,
+        "coord_origin": "TOPLEFT",
+        "l": 510.28389999999996,
+        "r": 532.8864999999997,
+        "t": 269.1180000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 7,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 6,
+       "text": "7,000"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 288.83757243816297,
+        "coord_origin": "TOPLEFT",
+        "l": 56.67489999999992,
+        "r": 166.7430999999999,
+        "t": 280.11600000000044
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 8,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 7,
+       "text": "Provision for restoration costs"
+      },
+      {
+       "bbox": {
+        "b": 288.83757243816297,
+        "coord_origin": "TOPLEFT",
+        "l": 235.6488999999999,
+        "r": 246.1968999999999,
+        "t": 280.11600000000044
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 8,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 7,
+       "text": "20"
+      },
+      {
+       "bbox": {
+        "b": 288.83757243816297,
+        "coord_origin": "TOPLEFT",
+        "l": 281.6388999999999,
+        "r": 320.2948,
+        "t": 280.11600000000044
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 8,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 7,
+       "text": "1,227,889"
+      },
+      {
+       "bbox": {
+        "b": 288.83757243816297,
+        "coord_origin": "TOPLEFT",
+        "l": 351.99189999999993,
+        "r": 391.15989999999994,
+        "t": 280.11600000000044
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 8,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 7,
+       "text": "1,360,737"
+      },
+      {
+       "bbox": {
+        "b": 288.83757243816297,
+        "coord_origin": "TOPLEFT",
+        "l": 458.16489999999993,
+        "r": 462.0258999999999,
+        "t": 280.11600000000044
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 8,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 7,
+       "text": "-"
+      },
+      {
+       "bbox": {
+        "b": 288.83757243816297,
+        "coord_origin": "TOPLEFT",
+        "l": 529.0309,
+        "r": 532.8919,
+        "t": 280.11600000000044
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 8,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 7,
+       "text": "-"
+      }
+     ],
+     [
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 9,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 8,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 9,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 8,
+       "text": ""
+      },
+      {
+       "bbox": {
+        "b": 310.83357243816306,
+        "coord_origin": "TOPLEFT",
+        "l": 278.9389,
+        "r": 320.27590000000015,
+        "t": 302.11200000000053
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 9,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 8,
+       "text": "21,318,911"
+      },
+      {
+       "bbox": {
+        "b": 310.83357243816306,
+        "coord_origin": "TOPLEFT",
+        "l": 344.84590000000003,
+        "r": 391.1563000000001,
+        "t": 302.11200000000053
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 9,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 8,
+       "text": "23,925,867"
+      },
+      {
+       "bbox": {
+        "b": 310.83357243816306,
+        "coord_origin": "TOPLEFT",
+        "l": 419.8969,
+        "r": 462.0205,
+        "t": 302.11200000000053
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 9,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 8,
+       "text": "5,409,063"
+      },
+      {
+       "bbox": {
+        "b": 310.83357243816306,
+        "coord_origin": "TOPLEFT",
+        "l": 493.0129,
+        "r": 532.8865000000001,
+        "t": 302.11200000000053
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 9,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 8,
+       "text": "6,645,152"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 333.449415804328,
+        "coord_origin": "TOPLEFT",
+        "l": 56.66590000000002,
+        "r": 125.92989999999999,
+        "t": 324.10800000000063
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 10,
+       "fillable": false,
+       "row_header": false,
+       "row_section": true,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 9,
+       "text": "Current liabilities"
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 10,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 9,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 10,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 9,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 10,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 9,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 10,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 9,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 10,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 9,
+       "text": ""
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 354.82557243816314,
+        "coord_origin": "TOPLEFT",
+        "l": 56.66590000000002,
+        "r": 151.06240000000005,
+        "t": 346.10400000000055
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 11,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 10,
+       "text": "Trade and other payables"
+      },
+      {
+       "bbox": {
+        "b": 354.82557243816314,
+        "coord_origin": "TOPLEFT",
+        "l": 236.3779,
+        "r": 245.4589,
+        "t": 346.10400000000055
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 11,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 10,
+       "text": "21"
+      },
+      {
+       "bbox": {
+        "b": 354.82557243816314,
+        "coord_origin": "TOPLEFT",
+        "l": 278.4529,
+        "r": 320.2948,
+        "t": 346.10400000000055
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 11,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 10,
+       "text": "4,563,542"
+      },
+      {
+       "bbox": {
+        "b": 354.82557243816314,
+        "coord_origin": "TOPLEFT",
+        "l": 352.7569,
+        "r": 391.15810000000005,
+        "t": 346.10400000000055
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 11,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 10,
+       "text": "6,017,077"
+      },
+      {
+       "bbox": {
+        "b": 354.82557243816314,
+        "coord_origin": "TOPLEFT",
+        "l": 431.11089999999996,
+        "r": 462.0214,
+        "t": 346.10400000000055
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 11,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 10,
+       "text": "192,103"
+      },
+      {
+       "bbox": {
+        "b": 354.82557243816314,
+        "coord_origin": "TOPLEFT",
+        "l": 501.3289,
+        "r": 532.891,
+        "t": 346.10400000000055
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 11,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 10,
+       "text": "161,348"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 365.8235724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 56.66590000000002,
+        "r": 99.12880000000003,
+        "t": 357.10200000000054
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 12,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 11,
+       "text": "Borrowings"
+      },
+      {
+       "bbox": {
+        "b": 365.8235724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 236.22490000000002,
+        "r": 245.6029,
+        "t": 357.10200000000054
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 12,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 11,
+       "text": "18"
+      },
+      {
+       "bbox": {
+        "b": 365.8235724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 287.5249,
+        "r": 320.29300000000006,
+        "t": 357.10200000000054
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 12,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 11,
+       "text": "914,652"
+      },
+      {
+       "bbox": {
+        "b": 365.8235724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 358.3549,
+        "r": 391.1608,
+        "t": 357.10200000000054
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 12,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 11,
+       "text": "857,402"
+      },
+      {
+       "bbox": {
+        "b": 365.8235724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 431.4169,
+        "r": 462.02320000000003,
+        "t": 357.10200000000054
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 12,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 11,
+       "text": "837,157"
+      },
+      {
+       "bbox": {
+        "b": 365.8235724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 498.8539,
+        "r": 532.8919000000001,
+        "t": 357.10200000000054
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 12,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 11,
+       "text": "782,440"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 376.8215724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 56.67490000000004,
+        "r": 113.04910000000005,
+        "t": 368.10000000000053
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 13,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 12,
+       "text": "Lease liabilities"
+      },
+      {
+       "bbox": {
+        "b": 376.8215724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 238.23190000000002,
+        "r": 243.62290000000002,
+        "t": 368.10000000000053
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 13,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 12,
+       "text": "6"
+      },
+      {
+       "bbox": {
+        "b": 376.8215724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 281.4049,
+        "r": 320.3047,
+        "t": 368.10000000000053
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 13,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 12,
+       "text": "7,212,993"
+      },
+      {
+       "bbox": {
+        "b": 376.8215724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 349.1209,
+        "r": 391.1662,
+        "t": 368.10000000000053
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 13,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 12,
+       "text": "5,905,339"
+      },
+      {
+       "bbox": {
+        "b": 376.8215724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 458.1649,
+        "r": 462.0259,
+        "t": 368.10000000000053
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 13,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 12,
+       "text": "-"
+      },
+      {
+       "bbox": {
+        "b": 376.8215724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 529.0309,
+        "r": 532.8919,
+        "t": 368.10000000000053
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 13,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 12,
+       "text": "-"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 387.8195724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 56.665899999999965,
+        "r": 166.73409999999996,
+        "t": 379.0980000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 14,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 13,
+       "text": "Provision for restoration costs"
+      },
+      {
+       "bbox": {
+        "b": 387.8195724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 235.63989999999995,
+        "r": 246.18789999999996,
+        "t": 379.0980000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 14,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 13,
+       "text": "20"
+      },
+      {
+       "bbox": {
+        "b": 387.8195724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 286.85889999999995,
+        "r": 320.2912,
+        "t": 379.0980000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 14,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 13,
+       "text": "285,789"
+      },
+      {
+       "bbox": {
+        "b": 387.8195724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 358.30089999999996,
+        "r": 391.15000000000003,
+        "t": 379.0980000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 14,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 13,
+       "text": "120,508"
+      },
+      {
+       "bbox": {
+        "b": 387.8195724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 458.1649,
+        "r": 462.0259,
+        "t": 379.0980000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 14,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 13,
+       "text": "-"
+      },
+      {
+       "bbox": {
+        "b": 387.8195724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 529.0309,
+        "r": 532.8919,
+        "t": 379.0980000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 14,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 13,
+       "text": "-"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 398.8175724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 56.665899999999965,
+        "r": 132.04629999999997,
+        "t": 390.0960000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 15,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 14,
+       "text": "Current tax liabilities"
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 15,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 14,
+       "text": ""
+      },
+      {
+       "bbox": {
+        "b": 398.8175724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 286.0849,
+        "r": 320.2867000000001,
+        "t": 390.0960000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 15,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 14,
+       "text": "988,682"
+      },
+      {
+       "bbox": {
+        "b": 398.8175724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 351.3979,
+        "r": 391.15180000000004,
+        "t": 390.0960000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 15,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 14,
+       "text": "1,594,297"
+      },
+      {
+       "bbox": {
+        "b": 398.8175724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 428.6719,
+        "r": 462.0079,
+        "t": 390.0960000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 15,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 14,
+       "text": "104,450"
+      },
+      {
+       "bbox": {
+        "b": 398.8175724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 503.6239,
+        "r": 532.8711999999998,
+        "t": 390.0960000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 15,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 14,
+       "text": "69,000"
+      }
+     ],
+     [
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 16,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 15,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 16,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 15,
+       "text": ""
+      },
+      {
+       "bbox": {
+        "b": 420.8135724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 274.35790000000003,
+        "r": 320.2957000000001,
+        "t": 412.0920000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 16,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 15,
+       "text": "13,965,658"
+      },
+      {
+       "bbox": {
+        "b": 420.8135724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 345.06190000000004,
+        "r": 391.15990000000005,
+        "t": 412.0920000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 16,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 15,
+       "text": "14,494,623"
+      },
+      {
+       "bbox": {
+        "b": 420.8135724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 425.6299,
+        "r": 462.01060000000007,
+        "t": 412.0920000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 16,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 15,
+       "text": "1,133,710"
+      },
+      {
+       "bbox": {
+        "b": 420.8135724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 494.68690000000004,
+        "r": 532.8783999999999,
+        "t": 412.0920000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 16,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 15,
+       "text": "1,012,788"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 444.43741580432794,
+        "coord_origin": "TOPLEFT",
+        "l": 56.65690000000001,
+        "r": 133.11370000000002,
+        "t": 435.0960000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 17,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 16,
+       "text": "TOTAL LIABILITIES"
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 17,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 16,
+       "text": ""
+      },
+      {
+       "bbox": {
+        "b": 443.8175724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 273.0529,
+        "r": 320.27950000000004,
+        "t": 435.0960000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 17,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 16,
+       "text": "35,284,569"
+      },
+      {
+       "bbox": {
+        "b": 443.8175724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 343.87390000000005,
+        "r": 391.1419000000001,
+        "t": 435.0960000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 17,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 16,
+       "text": "38,420,490"
+      },
+      {
+       "bbox": {
+        "b": 443.8175724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 421.30090000000007,
+        "r": 462.0160000000001,
+        "t": 435.0960000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 17,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 16,
+       "text": "6,542,773"
+      },
+      {
+       "bbox": {
+        "b": 443.8175724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 493.36390000000006,
+        "r": 532.8748,
+        "t": 435.0960000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 17,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 16,
+       "text": "7,657,940"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 478.43941580432795,
+        "coord_origin": "TOPLEFT",
+        "l": 56.65690000000001,
+        "r": 187.6987,
+        "t": 469.0980000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 18,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 17,
+       "text": "TOTAL EQUITY AND LIABILITIES"
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 18,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 17,
+       "text": ""
+      },
+      {
+       "bbox": {
+        "b": 477.8195724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 270.0829,
+        "r": 320.2876000000001,
+        "t": 469.0980000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 18,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 17,
+       "text": "194,387,668"
+      },
+      {
+       "bbox": {
+        "b": 477.8195724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 340.1749,
+        "r": 391.15180000000004,
+        "t": 469.0980000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 18,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 17,
+       "text": "150,098,244"
+      },
+      {
+       "bbox": {
+        "b": 477.8195724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 413.7949,
+        "r": 462.0169,
+        "t": 469.0980000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 18,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 17,
+       "text": "146,317,097"
+      },
+      {
+       "bbox": {
+        "b": 477.8195724381631,
+        "coord_origin": "TOPLEFT",
+        "l": 483.94989999999996,
+        "r": 532.8793000000001,
+        "t": 469.0980000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 18,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 17,
+       "text": "105,153,447"
+      }
+     ]
+    ],
+    "num_cols": 6,
+    "num_rows": 18,
+    "orientation": "rot_0",
+    "table_cells": [
+     {
+      "bbox": {
+       "b": 189.46741580432752,
+       "coord_origin": "TOPLEFT",
+       "l": 330.3199,
+       "r": 391.1779000000001,
+       "t": 158.13
+      },
+      "col_span": 1,
+      "column_header": true,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 2,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 1,
+      "text": "Group 2024 RM"
+     },
+     {
+      "bbox": {
+       "b": 167.47141580432742,
+       "coord_origin": "TOPLEFT",
+       "l": 464.8969,
+       "r": 504.5491,
+       "t": 158.13
+      },
+      "col_span": 2,
+      "column_header": true,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 1,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 0,
+      "text": "Company"
+     },
+     {
+      "bbox": {
+       "b": 189.46741580432752,
+       "coord_origin": "TOPLEFT",
+       "l": 298.03690000000006,
+       "r": 320.3083000000001,
+       "t": 169.12800000000004
+      },
+      "col_span": 1,
+      "column_header": true,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 2,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 1,
+      "text": "2025 RM"
+     },
+     {
+      "bbox": {
+       "b": 189.46741580432752,
+       "coord_origin": "TOPLEFT",
+       "l": 439.76890000000003,
+       "r": 462.04030000000006,
+       "t": 169.12800000000004
+      },
+      "col_span": 1,
+      "column_header": true,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 2,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 1,
+      "text": "2025 RM"
+     },
+     {
+      "bbox": {
+       "b": 189.46741580432752,
+       "coord_origin": "TOPLEFT",
+       "l": 510.54130000000004,
+       "r": 532.9099000000001,
+       "t": 169.12800000000004
+      },
+      "col_span": 1,
+      "column_header": true,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 2,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 1,
+      "text": "2024 RM"
+     },
+     {
+      "bbox": {
+       "b": 189.46741580432752,
+       "coord_origin": "TOPLEFT",
+       "l": 231.07690000000005,
+       "r": 250.78960000000004,
+       "t": 180.1260000000001
+      },
+      "col_span": 1,
+      "column_header": true,
+      "end_col_offset_idx": 2,
+      "end_row_offset_idx": 2,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 1,
+      "start_row_offset_idx": 1,
+      "text": "Note"
+     },
+     {
+      "bbox": {
+       "b": 212.47141580432753,
+       "coord_origin": "TOPLEFT",
+       "l": 56.68390000000011,
+       "r": 104.22190000000013,
+       "t": 203.1300000000001
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 3,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 2,
+      "text": "LIABILITIES"
+     },
+     {
+      "bbox": {
+       "b": 234.46741580432763,
+       "coord_origin": "TOPLEFT",
+       "l": 56.68390000000011,
+       "r": 145.18720000000008,
+       "t": 225.1260000000002
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 4,
+      "fillable": false,
+      "row_header": false,
+      "row_section": true,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 3,
+      "text": "Non-current liabilities"
+     },
+     {
+      "bbox": {
+       "b": 255.84357243816282,
+       "coord_origin": "TOPLEFT",
+       "l": 56.68390000000011,
+       "r": 99.14680000000011,
+       "t": 247.1220000000003
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 5,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 4,
+      "text": "Borrowings"
+     },
+     {
+      "bbox": {
+       "b": 255.84357243816282,
+       "coord_origin": "TOPLEFT",
+       "l": 236.2429000000001,
+       "r": 245.6209000000001,
+       "t": 247.1220000000003
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 2,
+      "end_row_offset_idx": 5,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 1,
+      "start_row_offset_idx": 4,
+      "text": "18"
+     },
+     {
+      "bbox": {
+       "b": 255.84357243816282,
+       "coord_origin": "TOPLEFT",
+       "l": 279.7129000000001,
+       "r": 320.3074000000001,
+       "t": 247.1220000000003
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 5,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 4,
+      "text": "5,401,063"
+     },
+     {
+      "bbox": {
+       "b": 255.84357243816282,
+       "coord_origin": "TOPLEFT",
+       "l": 351.4159000000001,
+       "r": 391.1662000000001,
+       "t": 247.1220000000003
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 5,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 4,
+      "text": "6,638,152"
+     },
+     {
+      "bbox": {
+       "b": 255.84357243816282,
+       "coord_origin": "TOPLEFT",
+       "l": 421.4449000000001,
+       "r": 462.03940000000006,
+       "t": 247.1220000000003
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 5,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 4,
+      "text": "5,401,063"
+     },
+     {
+      "bbox": {
+       "b": 255.84357243816282,
+       "coord_origin": "TOPLEFT",
+       "l": 493.14790000000005,
+       "r": 532.8982000000001,
+       "t": 247.1220000000003
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 5,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 4,
+      "text": "6,638,152"
+     },
+     {
+      "bbox": {
+       "b": 266.84157243816287,
+       "coord_origin": "TOPLEFT",
+       "l": 56.68390000000005,
+       "r": 113.05810000000007,
+       "t": 258.12000000000035
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 6,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 5,
+      "text": "Lease liabilities"
+     },
+     {
+      "bbox": {
+       "b": 266.84157243816287,
+       "coord_origin": "TOPLEFT",
+       "l": 238.24090000000004,
+       "r": 243.63190000000003,
+       "t": 258.12000000000035
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 2,
+      "end_row_offset_idx": 6,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 1,
+      "start_row_offset_idx": 5,
+      "text": "6"
+     },
+     {
+      "bbox": {
+       "b": 266.84157243816287,
+       "coord_origin": "TOPLEFT",
+       "l": 275.6179,
+       "r": 320.30830000000014,
+       "t": 258.12000000000035
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 6,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 5,
+      "text": "14,681,959"
+     },
+     {
+      "bbox": {
+       "b": 266.84157243816287,
+       "coord_origin": "TOPLEFT",
+       "l": 347.1409,
+       "r": 391.1698000000001,
+       "t": 258.12000000000035
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 6,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 5,
+      "text": "15,919,978"
+     },
+     {
+      "bbox": {
+       "b": 266.84157243816287,
+       "coord_origin": "TOPLEFT",
+       "l": 458.1739,
+       "r": 462.0349,
+       "t": 258.12000000000035
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 6,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 5,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 266.84157243816287,
+       "coord_origin": "TOPLEFT",
+       "l": 529.0399,
+       "r": 532.9009,
+       "t": 258.12000000000035
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 6,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 5,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 277.8395724381629,
+       "coord_origin": "TOPLEFT",
+       "l": 56.67489999999998,
+       "r": 136.50670000000002,
+       "t": 269.1180000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 7,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 6,
+      "text": "Deferred tax liabilities"
+     },
+     {
+      "bbox": {
+       "b": 277.8395724381629,
+       "coord_origin": "TOPLEFT",
+       "l": 236.2069,
+       "r": 245.6479,
+       "t": 269.1180000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 2,
+      "end_row_offset_idx": 7,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 1,
+      "start_row_offset_idx": 6,
+      "text": "10"
+     },
+     {
+      "bbox": {
+       "b": 277.8395724381629,
+       "coord_origin": "TOPLEFT",
+       "l": 296.3809,
+       "r": 320.28940000000006,
+       "t": 269.1180000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 7,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 6,
+      "text": "8,000"
+     },
+     {
+      "bbox": {
+       "b": 277.8395724381629,
+       "coord_origin": "TOPLEFT",
+       "l": 368.5519,
+       "r": 391.15450000000004,
+       "t": 269.1180000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 7,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 6,
+      "text": "7,000"
+     },
+     {
+      "bbox": {
+       "b": 277.8395724381629,
+       "coord_origin": "TOPLEFT",
+       "l": 438.11289999999997,
+       "r": 462.0214,
+       "t": 269.1180000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 7,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 6,
+      "text": "8,000"
+     },
+     {
+      "bbox": {
+       "b": 277.8395724381629,
+       "coord_origin": "TOPLEFT",
+       "l": 510.28389999999996,
+       "r": 532.8864999999997,
+       "t": 269.1180000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 7,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 6,
+      "text": "7,000"
+     },
+     {
+      "bbox": {
+       "b": 288.83757243816297,
+       "coord_origin": "TOPLEFT",
+       "l": 56.67489999999992,
+       "r": 166.7430999999999,
+       "t": 280.11600000000044
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 8,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 7,
+      "text": "Provision for restoration costs"
+     },
+     {
+      "bbox": {
+       "b": 288.83757243816297,
+       "coord_origin": "TOPLEFT",
+       "l": 235.6488999999999,
+       "r": 246.1968999999999,
+       "t": 280.11600000000044
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 2,
+      "end_row_offset_idx": 8,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 1,
+      "start_row_offset_idx": 7,
+      "text": "20"
+     },
+     {
+      "bbox": {
+       "b": 288.83757243816297,
+       "coord_origin": "TOPLEFT",
+       "l": 281.6388999999999,
+       "r": 320.2948,
+       "t": 280.11600000000044
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 8,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 7,
+      "text": "1,227,889"
+     },
+     {
+      "bbox": {
+       "b": 288.83757243816297,
+       "coord_origin": "TOPLEFT",
+       "l": 351.99189999999993,
+       "r": 391.15989999999994,
+       "t": 280.11600000000044
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 8,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 7,
+      "text": "1,360,737"
+     },
+     {
+      "bbox": {
+       "b": 288.83757243816297,
+       "coord_origin": "TOPLEFT",
+       "l": 458.16489999999993,
+       "r": 462.0258999999999,
+       "t": 280.11600000000044
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 8,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 7,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 288.83757243816297,
+       "coord_origin": "TOPLEFT",
+       "l": 529.0309,
+       "r": 532.8919,
+       "t": 280.11600000000044
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 8,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 7,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 310.83357243816306,
+       "coord_origin": "TOPLEFT",
+       "l": 278.9389,
+       "r": 320.27590000000015,
+       "t": 302.11200000000053
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 9,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 8,
+      "text": "21,318,911"
+     },
+     {
+      "bbox": {
+       "b": 310.83357243816306,
+       "coord_origin": "TOPLEFT",
+       "l": 344.84590000000003,
+       "r": 391.1563000000001,
+       "t": 302.11200000000053
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 9,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 8,
+      "text": "23,925,867"
+     },
+     {
+      "bbox": {
+       "b": 310.83357243816306,
+       "coord_origin": "TOPLEFT",
+       "l": 419.8969,
+       "r": 462.0205,
+       "t": 302.11200000000053
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 9,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 8,
+      "text": "5,409,063"
+     },
+     {
+      "bbox": {
+       "b": 310.83357243816306,
+       "coord_origin": "TOPLEFT",
+       "l": 493.0129,
+       "r": 532.8865000000001,
+       "t": 302.11200000000053
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 9,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 8,
+      "text": "6,645,152"
+     },
+     {
+      "bbox": {
+       "b": 333.449415804328,
+       "coord_origin": "TOPLEFT",
+       "l": 56.66590000000002,
+       "r": 125.92989999999999,
+       "t": 324.10800000000063
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 10,
+      "fillable": false,
+      "row_header": false,
+      "row_section": true,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 9,
+      "text": "Current liabilities"
+     },
+     {
+      "bbox": {
+       "b": 354.82557243816314,
+       "coord_origin": "TOPLEFT",
+       "l": 56.66590000000002,
+       "r": 151.06240000000005,
+       "t": 346.10400000000055
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 11,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 10,
+      "text": "Trade and other payables"
+     },
+     {
+      "bbox": {
+       "b": 354.82557243816314,
+       "coord_origin": "TOPLEFT",
+       "l": 236.3779,
+       "r": 245.4589,
+       "t": 346.10400000000055
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 2,
+      "end_row_offset_idx": 11,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 1,
+      "start_row_offset_idx": 10,
+      "text": "21"
+     },
+     {
+      "bbox": {
+       "b": 354.82557243816314,
+       "coord_origin": "TOPLEFT",
+       "l": 278.4529,
+       "r": 320.2948,
+       "t": 346.10400000000055
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 11,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 10,
+      "text": "4,563,542"
+     },
+     {
+      "bbox": {
+       "b": 354.82557243816314,
+       "coord_origin": "TOPLEFT",
+       "l": 352.7569,
+       "r": 391.15810000000005,
+       "t": 346.10400000000055
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 11,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 10,
+      "text": "6,017,077"
+     },
+     {
+      "bbox": {
+       "b": 354.82557243816314,
+       "coord_origin": "TOPLEFT",
+       "l": 431.11089999999996,
+       "r": 462.0214,
+       "t": 346.10400000000055
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 11,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 10,
+      "text": "192,103"
+     },
+     {
+      "bbox": {
+       "b": 354.82557243816314,
+       "coord_origin": "TOPLEFT",
+       "l": 501.3289,
+       "r": 532.891,
+       "t": 346.10400000000055
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 11,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 10,
+      "text": "161,348"
+     },
+     {
+      "bbox": {
+       "b": 365.8235724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 56.66590000000002,
+       "r": 99.12880000000003,
+       "t": 357.10200000000054
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 12,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 11,
+      "text": "Borrowings"
+     },
+     {
+      "bbox": {
+       "b": 365.8235724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 236.22490000000002,
+       "r": 245.6029,
+       "t": 357.10200000000054
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 2,
+      "end_row_offset_idx": 12,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 1,
+      "start_row_offset_idx": 11,
+      "text": "18"
+     },
+     {
+      "bbox": {
+       "b": 365.8235724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 287.5249,
+       "r": 320.29300000000006,
+       "t": 357.10200000000054
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 12,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 11,
+      "text": "914,652"
+     },
+     {
+      "bbox": {
+       "b": 365.8235724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 358.3549,
+       "r": 391.1608,
+       "t": 357.10200000000054
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 12,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 11,
+      "text": "857,402"
+     },
+     {
+      "bbox": {
+       "b": 365.8235724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 431.4169,
+       "r": 462.02320000000003,
+       "t": 357.10200000000054
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 12,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 11,
+      "text": "837,157"
+     },
+     {
+      "bbox": {
+       "b": 365.8235724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 498.8539,
+       "r": 532.8919000000001,
+       "t": 357.10200000000054
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 12,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 11,
+      "text": "782,440"
+     },
+     {
+      "bbox": {
+       "b": 376.8215724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 56.67490000000004,
+       "r": 113.04910000000005,
+       "t": 368.10000000000053
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 13,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 12,
+      "text": "Lease liabilities"
+     },
+     {
+      "bbox": {
+       "b": 376.8215724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 238.23190000000002,
+       "r": 243.62290000000002,
+       "t": 368.10000000000053
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 2,
+      "end_row_offset_idx": 13,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 1,
+      "start_row_offset_idx": 12,
+      "text": "6"
+     },
+     {
+      "bbox": {
+       "b": 376.8215724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 281.4049,
+       "r": 320.3047,
+       "t": 368.10000000000053
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 13,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 12,
+      "text": "7,212,993"
+     },
+     {
+      "bbox": {
+       "b": 376.8215724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 349.1209,
+       "r": 391.1662,
+       "t": 368.10000000000053
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 13,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 12,
+      "text": "5,905,339"
+     },
+     {
+      "bbox": {
+       "b": 376.8215724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 458.1649,
+       "r": 462.0259,
+       "t": 368.10000000000053
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 13,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 12,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 376.8215724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 529.0309,
+       "r": 532.8919,
+       "t": 368.10000000000053
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 13,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 12,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 387.8195724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 56.665899999999965,
+       "r": 166.73409999999996,
+       "t": 379.0980000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 14,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 13,
+      "text": "Provision for restoration costs"
+     },
+     {
+      "bbox": {
+       "b": 387.8195724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 235.63989999999995,
+       "r": 246.18789999999996,
+       "t": 379.0980000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 2,
+      "end_row_offset_idx": 14,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 1,
+      "start_row_offset_idx": 13,
+      "text": "20"
+     },
+     {
+      "bbox": {
+       "b": 387.8195724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 286.85889999999995,
+       "r": 320.2912,
+       "t": 379.0980000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 14,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 13,
+      "text": "285,789"
+     },
+     {
+      "bbox": {
+       "b": 387.8195724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 358.30089999999996,
+       "r": 391.15000000000003,
+       "t": 379.0980000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 14,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 13,
+      "text": "120,508"
+     },
+     {
+      "bbox": {
+       "b": 387.8195724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 458.1649,
+       "r": 462.0259,
+       "t": 379.0980000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 14,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 13,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 387.8195724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 529.0309,
+       "r": 532.8919,
+       "t": 379.0980000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 14,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 13,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 398.8175724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 56.665899999999965,
+       "r": 132.04629999999997,
+       "t": 390.0960000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 15,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 14,
+      "text": "Current tax liabilities"
+     },
+     {
+      "bbox": {
+       "b": 398.8175724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 286.0849,
+       "r": 320.2867000000001,
+       "t": 390.0960000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 15,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 14,
+      "text": "988,682"
+     },
+     {
+      "bbox": {
+       "b": 398.8175724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 351.3979,
+       "r": 391.15180000000004,
+       "t": 390.0960000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 15,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 14,
+      "text": "1,594,297"
+     },
+     {
+      "bbox": {
+       "b": 398.8175724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 428.6719,
+       "r": 462.0079,
+       "t": 390.0960000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 15,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 14,
+      "text": "104,450"
+     },
+     {
+      "bbox": {
+       "b": 398.8175724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 503.6239,
+       "r": 532.8711999999998,
+       "t": 390.0960000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 15,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 14,
+      "text": "69,000"
+     },
+     {
+      "bbox": {
+       "b": 420.8135724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 274.35790000000003,
+       "r": 320.2957000000001,
+       "t": 412.0920000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 16,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 15,
+      "text": "13,965,658"
+     },
+     {
+      "bbox": {
+       "b": 420.8135724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 345.06190000000004,
+       "r": 391.15990000000005,
+       "t": 412.0920000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 16,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 15,
+      "text": "14,494,623"
+     },
+     {
+      "bbox": {
+       "b": 420.8135724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 425.6299,
+       "r": 462.01060000000007,
+       "t": 412.0920000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 16,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 15,
+      "text": "1,133,710"
+     },
+     {
+      "bbox": {
+       "b": 420.8135724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 494.68690000000004,
+       "r": 532.8783999999999,
+       "t": 412.0920000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 16,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 15,
+      "text": "1,012,788"
+     },
+     {
+      "bbox": {
+       "b": 444.43741580432794,
+       "coord_origin": "TOPLEFT",
+       "l": 56.65690000000001,
+       "r": 133.11370000000002,
+       "t": 435.0960000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 17,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 16,
+      "text": "TOTAL LIABILITIES"
+     },
+     {
+      "bbox": {
+       "b": 443.8175724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 273.0529,
+       "r": 320.27950000000004,
+       "t": 435.0960000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 17,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 16,
+      "text": "35,284,569"
+     },
+     {
+      "bbox": {
+       "b": 443.8175724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 343.87390000000005,
+       "r": 391.1419000000001,
+       "t": 435.0960000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 17,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 16,
+      "text": "38,420,490"
+     },
+     {
+      "bbox": {
+       "b": 443.8175724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 421.30090000000007,
+       "r": 462.0160000000001,
+       "t": 435.0960000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 17,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 16,
+      "text": "6,542,773"
+     },
+     {
+      "bbox": {
+       "b": 443.8175724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 493.36390000000006,
+       "r": 532.8748,
+       "t": 435.0960000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 17,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 16,
+      "text": "7,657,940"
+     },
+     {
+      "bbox": {
+       "b": 478.43941580432795,
+       "coord_origin": "TOPLEFT",
+       "l": 56.65690000000001,
+       "r": 187.6987,
+       "t": 469.0980000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 18,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 17,
+      "text": "TOTAL EQUITY AND LIABILITIES"
+     },
+     {
+      "bbox": {
+       "b": 477.8195724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 270.0829,
+       "r": 320.2876000000001,
+       "t": 469.0980000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 18,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 17,
+      "text": "194,387,668"
+     },
+     {
+      "bbox": {
+       "b": 477.8195724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 340.1749,
+       "r": 391.15180000000004,
+       "t": 469.0980000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 18,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 17,
+      "text": "150,098,244"
+     },
+     {
+      "bbox": {
+       "b": 477.8195724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 413.7949,
+       "r": 462.0169,
+       "t": 469.0980000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 18,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 17,
+      "text": "146,317,097"
+     },
+     {
+      "bbox": {
+       "b": 477.8195724381631,
+       "coord_origin": "TOPLEFT",
+       "l": 483.94989999999996,
+       "r": 532.8793000000001,
+       "t": 469.0980000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 18,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 17,
+      "text": "105,153,447"
+     }
+    ]
+   },
+   "footnotes": [],
+   "label": "table",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "prov": [
+    {
+     "bbox": {
+      "b": 357.09476102706657,
+      "coord_origin": "BOTTOMLEFT",
+      "l": 55.41223860892993,
+      "r": 539.769107988396,
+      "t": 687.2522457371075
+     },
+     "charspan": [
+      0,
+      0
+     ],
+     "page_no": 1
+    }
+   ],
+   "references": [],
+   "self_ref": "#/tables/0"
+  }
+ ],
+ "texts": [
+  {
+   "children": [],
+   "content_layer": "furniture",
+   "label": "page_header",
+   "orig": "FINANCIAL STATEMENTS",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "prov": [
+    {
+     "bbox": {
+      "b": 817.11816334283,
+      "coord_origin": "BOTTOMLEFT",
+      "l": 253.251,
+      "r": 342.0243000000001,
+      "t": 823.242
+     },
+     "charspan": [
+      0,
+      20
+     ],
+     "page_no": 1
+    }
+   ],
+   "self_ref": "#/texts/0",
+   "text": "FINANCIAL STATEMENTS"
+  },
+  {
+   "children": [],
+   "content_layer": "body",
+   "label": "section_header",
+   "level": 1,
+   "orig": "STATEMENTS OF FINANCIAL POSITION AS AT 30 JUNE 2025",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "prov": [
+    {
+     "bbox": {
+      "b": 753.8212105263159,
+      "coord_origin": "BOTTOMLEFT",
+      "l": 158.017,
+      "r": 437.2609999999999,
+      "t": 782.862
+     },
+     "charspan": [
+      0,
+      51
+     ],
+     "page_no": 1
+    }
+   ],
+   "self_ref": "#/texts/1",
+   "text": "STATEMENTS OF FINANCIAL POSITION AS AT 30 JUNE 2025"
+  },
+  {
+   "children": [],
+   "content_layer": "body",
+   "label": "text",
+   "orig": "The accompanying notes form an integral part of the financial statements.",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "prov": [
+    {
+     "bbox": {
+      "b": 52.74294564459933,
+      "coord_origin": "BOTTOMLEFT",
+      "l": 56.6929,
+      "r": 335.9584,
+      "t": 61.55520000000001
+     },
+     "charspan": [
+      0,
+      73
+     ],
+     "page_no": 1
+    }
+   ],
+   "self_ref": "#/texts/2",
+   "text": "The accompanying notes form an integral part of the financial statements."
+  },
+  {
+   "children": [],
+   "content_layer": "furniture",
+   "label": "page_footer",
+   "orig": "87 ANNUAL REPORT 2025",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "prov": [
+    {
+     "bbox": {
+      "b": 27.003063157894758,
+      "coord_origin": "BOTTOMLEFT",
+      "l": 450.815,
+      "r": 554.899,
+      "t": 33.997799999999984
+     },
+     "charspan": [
+      0,
+      21
+     ],
+     "page_no": 1
+    }
+   ],
+   "self_ref": "#/texts/3",
+   "text": "87 ANNUAL REPORT 2025"
+  }
+ ],
+ "version": "1.12.0"
+}

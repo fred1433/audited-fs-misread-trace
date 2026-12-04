@@ -1,0 +1,49 @@
+# Typed from the rendered page images of CRG-Annual-Report-2025.pdf (pages 88, 89, 90, printed 86, 87, 88).
+# Same columns as ALB2025.txt. Values in RM (whole ringgit); EPS in sen.
+# Out of scope, not typed: the other comprehensive income block of page 90 and the comprehensive-income attribution lines.
+unit=RM
+sofp|88|Property, plant and equipment|5|42,343,659|41,269,998|89,846|42,612|ifrs-full_PropertyPlantAndEquipment|direct
+sofp|88|Right-of-use assets|6|19,074,737|19,871,433|-|-|ifrs-full_RightofuseAssets|direct
+sofp|88|Investment properties|7|-|-|21,720,000|22,506,810|ifrs-full_InvestmentProperty|direct
+sofp|88|Investments in subsidiaries|8|-|-|84,285,788|72,181,156|ifrs-full_InvestmentsInSubsidiaries|direct
+sofp|88|Other investments (non-current)|9|-|4,766,580|-|-|ifrs-full_NoncurrentInvestmentsOtherThanInvestmentsAccountedForUsingEquityMethod|judgement
+sofp|88|Deferred tax assets|10|1,406,000|1,147,000|-|-|ifrs-full_DeferredTaxAssets|direct
+sofp|88|[Total non-current assets]||62,824,396|67,055,011|106,095,634|94,730,578|ifrs-full_NoncurrentAssets|direct
+sofp|88|Inventories|11|21,017,370|14,647,951|-|-|ifrs-full_InventoriesTotal|direct
+sofp|88|Trade and other receivables|12|10,288,436|12,192,455|128,866|99,430|ifrs-full_TradeAndOtherCurrentReceivables|direct
+sofp|88|Contract assets|13|1,834,889|-|-|-|ifrs-full_CurrentContractAssets|direct
+sofp|88|Current tax assets||180,854|148,714|-|-|ifrs-full_CurrentTaxAssetsCurrent|direct
+sofp|88|Cash and bank balances|14|61,633,027|46,963,262|24,555,953|10,323,439|ssmt_CashAndBankBalances|direct
+sofp|88|Short term funds|15|36,608,696|9,090,851|15,536,644|-|ifrs-full_CurrentInvestments|judgement
+sofp|88|[Total current assets]||131,563,272|83,043,233|40,221,463|10,422,869|ifrs-full_CurrentAssets|direct
+sofp|88|TOTAL ASSETS||194,387,668|150,098,244|146,317,097|105,153,447|ifrs-full_Assets|direct
+sofp|88|Share capital|16|113,441,532|68,000,000|113,441,532|68,000,000|ifrs-full_IssuedCapital|direct
+sofp|88|Reserves|17|45,661,567|43,677,754|26,332,792|29,495,507|ifrs-full_OtherReserves|judgement
+sofp|88|TOTAL EQUITY||159,103,099|111,677,754|139,774,324|97,495,507|ifrs-full_Equity|direct
+sofp|89|Borrowings (non-current)|18|5,401,063|6,638,152|5,401,063|6,638,152|ifrs-full_LongtermBorrowings|direct
+sofp|89|Lease liabilities (non-current)|6|14,681,959|15,919,978|-|-|ssmt-mfrs_NoncurrentFinanceLeaseLiabilities|judgement
+sofp|89|Deferred tax liabilities|10|8,000|7,000|8,000|7,000|ifrs-full_DeferredTaxLiabilities|direct
+sofp|89|Provision for restoration costs (non-current)|20|1,227,889|1,360,737|-|-|ifrs-full_NoncurrentProvisions|direct
+sofp|89|[Total non-current liabilities]||21,318,911|23,925,867|5,409,063|6,645,152|ifrs-full_NoncurrentLiabilities|direct
+sofp|89|Trade and other payables|21|4,563,542|6,017,077|192,103|161,348|ifrs-full_TradeAndOtherCurrentPayables|direct
+sofp|89|Borrowings (current)|18|914,652|857,402|837,157|782,440|ifrs-full_CurrentPortionOfLongtermBorrowings|judgement
+sofp|89|Lease liabilities (current)|6|7,212,993|5,905,339|-|-|ssmt-mfrs_CurrentFinanceLeaseLiabilities|judgement
+sofp|89|Provision for restoration costs (current)|20|285,789|120,508|-|-|ifrs-full_CurrentProvisions|direct
+sofp|89|Current tax liabilities||988,682|1,594,297|104,450|69,000|ifrs-full_CurrentTaxLiabilitiesCurrent|direct
+sofp|89|[Total current liabilities]||13,965,658|14,494,623|1,133,710|1,012,788|ifrs-full_CurrentLiabilities|direct
+sofp|89|TOTAL LIABILITIES||35,284,569|38,420,490|6,542,773|7,657,940|ifrs-full_Liabilities|direct
+sofp|89|TOTAL EQUITY AND LIABILITIES||194,387,668|150,098,244|146,317,097|105,153,447|ifrs-full_EquityAndLiabilities|direct
+pl|90|Revenue|23|98,868,707|104,844,799|11,113,800|12,313,800|ifrs-full_Revenue|direct
+pl|90|Cost of sales|24|(36,374,715)|(38,982,568)|-|-|ifrs-full_CostOfSales|direct
+pl|90|Gross profit||62,493,992|65,862,231|11,113,800|12,313,800|ifrs-full_GrossProfit|direct
+pl|90|Other operating income||2,343,107|1,739,582|710,451|105,856|ifrs-full_OtherIncome|direct
+pl|90|Net gain/(loss) on impairment of financial assets and contract assets|25|123,436|(31,114)|-|-|ifrs-full_ImpairmentLossImpairmentGainAndReversalOfImpairmentLossDeterminedInAccordanceWithIFRS9|ambiguous
+pl|90|Selling and distribution expenses||(26,613,482)|(24,539,929)|-|-|ssmt-mfrs_SellingAndDistributionExpenses|direct
+pl|90|General and administrative expenses||(15,988,231)|(15,902,243)|(5,715,513)|(2,084,828)|ifrs-full_AdministrativeExpense|direct
+pl|90|Finance costs||(1,178,283)|(858,545)|-|-|ifrs-full_FinanceCosts|direct
+pl|90|Profit before tax|25|21,180,539|26,269,982|6,108,738|10,334,828|ifrs-full_ProfitLossBeforeTax|direct
+pl|90|Tax expense|26|(5,514,303)|(6,965,004)|(355,610)|(233,897)|ifrs-full_IncomeTaxExpenseContinuingOperations|direct
+pl|90|Profit for the financial year||15,666,236|19,304,978|5,753,128|10,100,931|ifrs-full_ProfitLoss|direct
+pl|90|Profit attributable to owners of parent||15,666,236|19,304,978|5,753,128|10,100,931|ifrs-full_ProfitLossAttributableToOwnersOfParent|direct
+unit=sen
+pl|90|Earnings per ordinary share, basic and diluted|27|1.75|2.40|||ifrs-full_BasicEarningsLossPerShare|direct

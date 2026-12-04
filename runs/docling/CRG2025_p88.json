@@ -1,0 +1,5205 @@
+{
+ "body": {
+  "children": [
+   {
+    "$ref": "#/texts/0"
+   },
+   {
+    "$ref": "#/texts/1"
+   },
+   {
+    "$ref": "#/tables/0"
+   },
+   {
+    "$ref": "#/texts/2"
+   }
+  ],
+  "content_layer": "body",
+  "label": "unspecified",
+  "name": "_root_",
+  "self_ref": "#/body"
+ },
+ "form_items": [],
+ "furniture": {
+  "children": [],
+  "content_layer": "furniture",
+  "label": "unspecified",
+  "name": "_root_",
+  "self_ref": "#/furniture"
+ },
+ "groups": [],
+ "key_value_items": [],
+ "name": "CRG2025_p88",
+ "origin": {
+  "binary_hash": 14522010759444950991,
+  "filename": "CRG2025_p88.pdf",
+  "mimetype": "application/pdf"
+ },
+ "pages": {
+  "1": {
+   "page_no": 1,
+   "size": {
+    "height": 841.89,
+    "width": 595.276
+   }
+  }
+ },
+ "pictures": [],
+ "schema_name": "DoclingDocument",
+ "tables": [
+  {
+   "annotations": [],
+   "captions": [],
+   "children": [],
+   "content_layer": "body",
+   "data": {
+    "grid": [
+     [
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 1,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 0,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 1,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 0,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 1,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 0,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 1,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 0,
+       "text": ""
+      },
+      {
+       "bbox": {
+        "b": 167.47141580432742,
+        "coord_origin": "TOPLEFT",
+        "l": 464.8969,
+        "r": 504.5491,
+        "t": 158.13
+       },
+       "col_span": 2,
+       "column_header": true,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 1,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 0,
+       "text": "Company"
+      },
+      {
+       "bbox": {
+        "b": 167.47141580432742,
+        "coord_origin": "TOPLEFT",
+        "l": 464.8969,
+        "r": 504.5491,
+        "t": 158.13
+       },
+       "col_span": 2,
+       "column_header": true,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 1,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 0,
+       "text": "Company"
+      }
+     ],
+     [
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 2,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 1,
+       "text": ""
+      },
+      {
+       "bbox": {
+        "b": 189.46741580432752,
+        "coord_origin": "TOPLEFT",
+        "l": 231.07690000000005,
+        "r": 250.78960000000004,
+        "t": 180.1260000000001
+       },
+       "col_span": 1,
+       "column_header": true,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 2,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 1,
+       "text": "Note"
+      },
+      {
+       "bbox": {
+        "b": 189.46741580432752,
+        "coord_origin": "TOPLEFT",
+        "l": 298.03690000000006,
+        "r": 320.3083000000001,
+        "t": 169.12800000000004
+       },
+       "col_span": 1,
+       "column_header": true,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 2,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 1,
+       "text": "2025 RM"
+      },
+      {
+       "bbox": {
+        "b": 189.46741580432752,
+        "coord_origin": "TOPLEFT",
+        "l": 330.3199,
+        "r": 391.1779000000001,
+        "t": 158.13
+       },
+       "col_span": 1,
+       "column_header": true,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 2,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 1,
+       "text": "Group 2024 RM"
+      },
+      {
+       "bbox": {
+        "b": 189.46741580432752,
+        "coord_origin": "TOPLEFT",
+        "l": 439.76890000000003,
+        "r": 462.04030000000006,
+        "t": 169.12800000000004
+       },
+       "col_span": 1,
+       "column_header": true,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 2,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 1,
+       "text": "2025 RM"
+      },
+      {
+       "bbox": {
+        "b": 189.46741580432752,
+        "coord_origin": "TOPLEFT",
+        "l": 510.54130000000004,
+        "r": 532.9099000000001,
+        "t": 169.12800000000004
+       },
+       "col_span": 1,
+       "column_header": true,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 2,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 1,
+       "text": "2024 RM"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 212.47141580432753,
+        "coord_origin": "TOPLEFT",
+        "l": 56.68390000000011,
+        "r": 90.37360000000011,
+        "t": 203.1300000000001
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 3,
+       "fillable": false,
+       "row_header": false,
+       "row_section": true,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 2,
+       "text": "ASSETS"
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 3,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 2,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 3,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 2,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 3,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 2,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 3,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 2,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 3,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 2,
+       "text": ""
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 234.46741580432752,
+        "coord_origin": "TOPLEFT",
+        "l": 56.68390000000011,
+        "r": 136.08820000000009,
+        "t": 225.1260000000001
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 4,
+       "fillable": false,
+       "row_header": false,
+       "row_section": true,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 3,
+       "text": "Non-current assets"
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 4,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 3,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 4,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 3,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 4,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 3,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 4,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 3,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 4,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 3,
+       "text": ""
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 255.8435724381627,
+        "coord_origin": "TOPLEFT",
+        "l": 56.68390000000011,
+        "r": 168.69520000000014,
+        "t": 247.12200000000018
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 5,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 4,
+       "text": "Property, plant and equipment"
+      },
+      {
+       "bbox": {
+        "b": 255.8435724381627,
+        "coord_origin": "TOPLEFT",
+        "l": 238.3039000000001,
+        "r": 243.5689000000001,
+        "t": 247.12200000000018
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 5,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 4,
+       "text": "5"
+      },
+      {
+       "bbox": {
+        "b": 255.8435724381627,
+        "coord_origin": "TOPLEFT",
+        "l": 273.2239000000001,
+        "r": 320.3101000000001,
+        "t": 247.12200000000018
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 5,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 4,
+       "text": "42,343,659"
+      },
+      {
+       "bbox": {
+        "b": 255.8435724381627,
+        "coord_origin": "TOPLEFT",
+        "l": 345.4309000000001,
+        "r": 391.17070000000024,
+        "t": 247.12200000000018
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 5,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 4,
+       "text": "41,269,998"
+      },
+      {
+       "bbox": {
+        "b": 255.8435724381627,
+        "coord_origin": "TOPLEFT",
+        "l": 432.9199000000001,
+        "r": 462.03670000000017,
+        "t": 247.12200000000018
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 5,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 4,
+       "text": "89,846"
+      },
+      {
+       "bbox": {
+        "b": 255.8435724381627,
+        "coord_origin": "TOPLEFT",
+        "l": 505.60390000000007,
+        "r": 532.9009,
+        "t": 247.12200000000018
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 5,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 4,
+       "text": "42,612"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 266.84157243816276,
+        "coord_origin": "TOPLEFT",
+        "l": 56.67490000000009,
+        "r": 131.2354000000001,
+        "t": 258.12000000000023
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 6,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 5,
+       "text": "Right-of-use assets"
+      },
+      {
+       "bbox": {
+        "b": 266.84157243816276,
+        "coord_origin": "TOPLEFT",
+        "l": 238.23190000000008,
+        "r": 243.62290000000007,
+        "t": 258.12000000000023
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 6,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 5,
+       "text": "6"
+      },
+      {
+       "bbox": {
+        "b": 266.84157243816276,
+        "coord_origin": "TOPLEFT",
+        "l": 276.62590000000006,
+        "r": 320.29840000000013,
+        "t": 258.12000000000023
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 6,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 5,
+       "text": "19,074,737"
+      },
+      {
+       "bbox": {
+        "b": 266.84157243816276,
+        "coord_origin": "TOPLEFT",
+        "l": 347.2039000000001,
+        "r": 391.1626000000001,
+        "t": 258.12000000000023
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 6,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 5,
+       "text": "19,871,433"
+      },
+      {
+       "bbox": {
+        "b": 266.84157243816276,
+        "coord_origin": "TOPLEFT",
+        "l": 458.1649000000001,
+        "r": 462.0259000000001,
+        "t": 258.12000000000023
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 6,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 5,
+       "text": "-"
+      },
+      {
+       "bbox": {
+        "b": 266.84157243816276,
+        "coord_origin": "TOPLEFT",
+        "l": 529.0309000000001,
+        "r": 532.8919000000001,
+        "t": 258.12000000000023
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 6,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 5,
+       "text": "-"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 277.8395724381628,
+        "coord_origin": "TOPLEFT",
+        "l": 56.66590000000008,
+        "r": 138.22570000000013,
+        "t": 269.1180000000003
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 7,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 6,
+       "text": "Investment properties"
+      },
+      {
+       "bbox": {
+        "b": 277.8395724381628,
+        "coord_origin": "TOPLEFT",
+        "l": 238.4569000000001,
+        "r": 243.3799000000001,
+        "t": 269.1180000000003
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 7,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 6,
+       "text": "7"
+      },
+      {
+       "bbox": {
+        "b": 277.8395724381628,
+        "coord_origin": "TOPLEFT",
+        "l": 316.43290000000013,
+        "r": 320.2939000000001,
+        "t": 269.1180000000003
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 7,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 6,
+       "text": "-"
+      },
+      {
+       "bbox": {
+        "b": 277.8395724381628,
+        "coord_origin": "TOPLEFT",
+        "l": 387.2989000000001,
+        "r": 391.1599000000001,
+        "t": 269.1180000000003
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 7,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 6,
+       "text": "-"
+      },
+      {
+       "bbox": {
+        "b": 277.8395724381628,
+        "coord_origin": "TOPLEFT",
+        "l": 417.2239000000001,
+        "r": 462.0106000000002,
+        "t": 269.1180000000003
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 7,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 6,
+       "text": "21,720,000"
+      },
+      {
+       "bbox": {
+        "b": 277.8395724381628,
+        "coord_origin": "TOPLEFT",
+        "l": 487.09090000000015,
+        "r": 532.8783999999999,
+        "t": 269.1180000000003
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 7,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 6,
+       "text": "22,506,810"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 288.83757243816285,
+        "coord_origin": "TOPLEFT",
+        "l": 56.665900000000136,
+        "r": 157.56220000000016,
+        "t": 280.1160000000003
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 8,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 7,
+       "text": "Investments in subsidiaries"
+      },
+      {
+       "bbox": {
+        "b": 288.83757243816285,
+        "coord_origin": "TOPLEFT",
+        "l": 238.22290000000012,
+        "r": 243.61390000000011,
+        "t": 280.1160000000003
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 8,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 7,
+       "text": "8"
+      },
+      {
+       "bbox": {
+        "b": 288.83757243816285,
+        "coord_origin": "TOPLEFT",
+        "l": 316.43290000000013,
+        "r": 320.2939000000001,
+        "t": 280.1160000000003
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 8,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 7,
+       "text": "-"
+      },
+      {
+       "bbox": {
+        "b": 288.83757243816285,
+        "coord_origin": "TOPLEFT",
+        "l": 387.2989000000001,
+        "r": 391.1599000000001,
+        "t": 280.1160000000003
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 8,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 7,
+       "text": "-"
+      },
+      {
+       "bbox": {
+        "b": 288.83757243816285,
+        "coord_origin": "TOPLEFT",
+        "l": 415.46890000000013,
+        "r": 462.0232000000002,
+        "t": 280.1160000000003
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 8,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 7,
+       "text": "84,285,788"
+      },
+      {
+       "bbox": {
+        "b": 288.83757243816285,
+        "coord_origin": "TOPLEFT",
+        "l": 491.5639000000001,
+        "r": 532.8901,
+        "t": 280.1160000000003
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 8,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 7,
+       "text": "72,181,156"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 299.8355724381629,
+        "coord_origin": "TOPLEFT",
+        "l": 56.66590000000008,
+        "r": 125.80750000000009,
+        "t": 291.1140000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 9,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 8,
+       "text": "Other investments"
+      },
+      {
+       "bbox": {
+        "b": 299.8355724381629,
+        "coord_origin": "TOPLEFT",
+        "l": 238.22290000000007,
+        "r": 243.61390000000006,
+        "t": 291.1140000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 9,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 8,
+       "text": "9"
+      },
+      {
+       "bbox": {
+        "b": 299.8355724381629,
+        "coord_origin": "TOPLEFT",
+        "l": 316.4329000000001,
+        "r": 320.29390000000006,
+        "t": 291.1140000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 9,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 8,
+       "text": "-"
+      },
+      {
+       "bbox": {
+        "b": 299.8355724381629,
+        "coord_origin": "TOPLEFT",
+        "l": 349.6339000000001,
+        "r": 391.1491000000002,
+        "t": 291.1140000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 9,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 8,
+       "text": "4,766,580"
+      },
+      {
+       "bbox": {
+        "b": 299.8355724381629,
+        "coord_origin": "TOPLEFT",
+        "l": 458.1649000000001,
+        "r": 462.0259000000001,
+        "t": 291.1140000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 9,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 8,
+       "text": "-"
+      },
+      {
+       "bbox": {
+        "b": 299.8355724381629,
+        "coord_origin": "TOPLEFT",
+        "l": 529.0309000000001,
+        "r": 532.8919000000001,
+        "t": 291.1140000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 9,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 8,
+       "text": "-"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 310.83357243816295,
+        "coord_origin": "TOPLEFT",
+        "l": 56.66590000000008,
+        "r": 128.86570000000015,
+        "t": 302.1120000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 10,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 9,
+       "text": "Deferred tax assets"
+      },
+      {
+       "bbox": {
+        "b": 310.83357243816295,
+        "coord_origin": "TOPLEFT",
+        "l": 236.1979000000001,
+        "r": 245.6389000000001,
+        "t": 302.1120000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 10,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 9,
+       "text": "10"
+      },
+      {
+       "bbox": {
+        "b": 310.83357243816295,
+        "coord_origin": "TOPLEFT",
+        "l": 279.2899000000001,
+        "r": 320.28400000000016,
+        "t": 302.1120000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 10,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 9,
+       "text": "1,406,000"
+      },
+      {
+       "bbox": {
+        "b": 310.83357243816295,
+        "coord_origin": "TOPLEFT",
+        "l": 353.6749000000001,
+        "r": 391.15360000000015,
+        "t": 302.1120000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 10,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 9,
+       "text": "1,147,000"
+      },
+      {
+       "bbox": {
+        "b": 310.83357243816295,
+        "coord_origin": "TOPLEFT",
+        "l": 458.1739000000001,
+        "r": 462.0349000000001,
+        "t": 302.1120000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 10,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 9,
+       "text": "-"
+      },
+      {
+       "bbox": {
+        "b": 310.83357243816295,
+        "coord_origin": "TOPLEFT",
+        "l": 529.0399000000001,
+        "r": 532.9009000000001,
+        "t": 302.1120000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 10,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 9,
+       "text": "-"
+      }
+     ],
+     [
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 11,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 10,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 11,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 10,
+       "text": ""
+      },
+      {
+       "bbox": {
+        "b": 332.82957243816304,
+        "coord_origin": "TOPLEFT",
+        "l": 273.4669000000001,
+        "r": 320.30380000000014,
+        "t": 324.1080000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 11,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 10,
+       "text": "62,824,396"
+      },
+      {
+       "bbox": {
+        "b": 332.82957243816304,
+        "coord_origin": "TOPLEFT",
+        "l": 347.90590000000014,
+        "r": 391.1509000000002,
+        "t": 324.1080000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 11,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 10,
+       "text": "67,055,011"
+      },
+      {
+       "bbox": {
+        "b": 332.82957243816304,
+        "coord_origin": "TOPLEFT",
+        "l": 410.34790000000015,
+        "r": 462.0259000000002,
+        "t": 324.1080000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 11,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 10,
+       "text": "106,095,634"
+      },
+      {
+       "bbox": {
+        "b": 332.82957243816304,
+        "coord_origin": "TOPLEFT",
+        "l": 486.59590000000014,
+        "r": 532.8883,
+        "t": 324.1080000000005
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 11,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 10,
+       "text": "94,730,578"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 355.44541580432787,
+        "coord_origin": "TOPLEFT",
+        "l": 56.665900000000136,
+        "r": 116.83090000000013,
+        "t": 346.10400000000044
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 12,
+       "fillable": false,
+       "row_header": false,
+       "row_section": true,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 11,
+       "text": "Current assets"
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 12,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 11,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 12,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 11,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 12,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 11,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 12,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 11,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 12,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 11,
+       "text": ""
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 376.821572438163,
+        "coord_origin": "TOPLEFT",
+        "l": 56.66590000000008,
+        "r": 97.75450000000009,
+        "t": 368.1000000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 13,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 12,
+       "text": "Inventories"
+      },
+      {
+       "bbox": {
+        "b": 376.821572438163,
+        "coord_origin": "TOPLEFT",
+        "l": 236.92690000000007,
+        "r": 244.90090000000006,
+        "t": 368.1000000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 13,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 12,
+       "text": "11"
+      },
+      {
+       "bbox": {
+        "b": 376.821572438163,
+        "coord_origin": "TOPLEFT",
+        "l": 277.95790000000005,
+        "r": 320.28670000000005,
+        "t": 368.1000000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 13,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 12,
+       "text": "21,017,370"
+      },
+      {
+       "bbox": {
+        "b": 376.821572438163,
+        "coord_origin": "TOPLEFT",
+        "l": 347.71690000000007,
+        "r": 391.1527000000002,
+        "t": 368.1000000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 13,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 12,
+       "text": "14,647,951"
+      },
+      {
+       "bbox": {
+        "b": 376.821572438163,
+        "coord_origin": "TOPLEFT",
+        "l": 458.1559000000001,
+        "r": 462.0169000000001,
+        "t": 368.1000000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 13,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 12,
+       "text": "-"
+      },
+      {
+       "bbox": {
+        "b": 376.821572438163,
+        "coord_origin": "TOPLEFT",
+        "l": 529.0219000000001,
+        "r": 532.8829000000001,
+        "t": 368.1000000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 13,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 12,
+       "text": "-"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 387.819572438163,
+        "coord_origin": "TOPLEFT",
+        "l": 56.656900000000064,
+        "r": 159.68440000000012,
+        "t": 379.0980000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 14,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 13,
+       "text": "Trade and other receivables"
+      },
+      {
+       "bbox": {
+        "b": 387.819572438163,
+        "coord_origin": "TOPLEFT",
+        "l": 236.36890000000005,
+        "r": 245.44990000000004,
+        "t": 379.0980000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 14,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 13,
+       "text": "12"
+      },
+      {
+       "bbox": {
+        "b": 387.819572438163,
+        "coord_origin": "TOPLEFT",
+        "l": 274.53790000000004,
+        "r": 320.2912000000001,
+        "t": 379.0980000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 14,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 13,
+       "text": "10,288,436"
+      },
+      {
+       "bbox": {
+        "b": 387.819572438163,
+        "coord_origin": "TOPLEFT",
+        "l": 347.66290000000004,
+        "r": 391.1491000000001,
+        "t": 379.0980000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 14,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 13,
+       "text": "12,192,455"
+      },
+      {
+       "bbox": {
+        "b": 387.819572438163,
+        "coord_origin": "TOPLEFT",
+        "l": 429.22090000000003,
+        "r": 462.02320000000014,
+        "t": 379.0980000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 14,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 13,
+       "text": "128,866"
+      },
+      {
+       "bbox": {
+        "b": 387.819572438163,
+        "coord_origin": "TOPLEFT",
+        "l": 503.76790000000005,
+        "r": 532.8802000000001,
+        "t": 379.0980000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 14,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 13,
+       "text": "99,430"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 398.817572438163,
+        "coord_origin": "TOPLEFT",
+        "l": 56.656900000000064,
+        "r": 115.71760000000009,
+        "t": 390.0960000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 15,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 14,
+       "text": "Contract assets"
+      },
+      {
+       "bbox": {
+        "b": 398.817572438163,
+        "coord_origin": "TOPLEFT",
+        "l": 236.25190000000003,
+        "r": 245.56690000000003,
+        "t": 390.0960000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 15,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 14,
+       "text": "13"
+      },
+      {
+       "bbox": {
+        "b": 398.817572438163,
+        "coord_origin": "TOPLEFT",
+        "l": 279.60490000000004,
+        "r": 320.2840000000001,
+        "t": 390.0960000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 15,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 14,
+       "text": "1,834,889"
+      },
+      {
+       "bbox": {
+        "b": 398.817572438163,
+        "coord_origin": "TOPLEFT",
+        "l": 387.28990000000005,
+        "r": 391.15090000000004,
+        "t": 390.0960000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 15,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 14,
+       "text": "-"
+      },
+      {
+       "bbox": {
+        "b": 398.817572438163,
+        "coord_origin": "TOPLEFT",
+        "l": 458.15590000000003,
+        "r": 462.0169,
+        "t": 390.0960000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 15,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 14,
+       "text": "-"
+      },
+      {
+       "bbox": {
+        "b": 398.817572438163,
+        "coord_origin": "TOPLEFT",
+        "l": 529.0219000000001,
+        "r": 532.8829000000001,
+        "t": 390.0960000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 15,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 14,
+       "text": "-"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 409.815572438163,
+        "coord_origin": "TOPLEFT",
+        "l": 56.656900000000064,
+        "r": 124.4053000000001,
+        "t": 401.0940000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 16,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 15,
+       "text": "Current tax assets"
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 16,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 15,
+       "text": ""
+      },
+      {
+       "bbox": {
+        "b": 409.815572438163,
+        "coord_origin": "TOPLEFT",
+        "l": 287.2279000000001,
+        "r": 320.27950000000016,
+        "t": 401.0940000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 16,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 15,
+       "text": "180,854"
+      },
+      {
+       "bbox": {
+        "b": 409.815572438163,
+        "coord_origin": "TOPLEFT",
+        "l": 360.1189000000001,
+        "r": 391.1464000000002,
+        "t": 401.0940000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 16,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 15,
+       "text": "148,714"
+      },
+      {
+       "bbox": {
+        "b": 409.815572438163,
+        "coord_origin": "TOPLEFT",
+        "l": 458.1559000000001,
+        "r": 462.0169000000001,
+        "t": 401.0940000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 16,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 15,
+       "text": "-"
+      },
+      {
+       "bbox": {
+        "b": 409.815572438163,
+        "coord_origin": "TOPLEFT",
+        "l": 529.0219000000001,
+        "r": 532.8829000000001,
+        "t": 401.0940000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 16,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 15,
+       "text": "-"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 420.81357243816296,
+        "coord_origin": "TOPLEFT",
+        "l": 56.656900000000064,
+        "r": 148.68190000000004,
+        "t": 412.0920000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 17,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 16,
+       "text": "Cash and bank balances"
+      },
+      {
+       "bbox": {
+        "b": 420.81357243816296,
+        "coord_origin": "TOPLEFT",
+        "l": 236.18890000000007,
+        "r": 245.62090000000006,
+        "t": 412.0920000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 17,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 16,
+       "text": "14"
+      },
+      {
+       "bbox": {
+        "b": 420.81357243816296,
+        "coord_origin": "TOPLEFT",
+        "l": 275.25790000000006,
+        "r": 320.28130000000004,
+        "t": 412.0920000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 17,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 16,
+       "text": "61,633,027"
+      },
+      {
+       "bbox": {
+        "b": 420.81357243816296,
+        "coord_origin": "TOPLEFT",
+        "l": 344.1079000000001,
+        "r": 391.14820000000014,
+        "t": 412.0920000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 17,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 16,
+       "text": "46,963,262"
+      },
+      {
+       "bbox": {
+        "b": 420.81357243816296,
+        "coord_origin": "TOPLEFT",
+        "l": 415.17190000000005,
+        "r": 462.0142,
+        "t": 412.0920000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 17,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 16,
+       "text": "24,555,953"
+      },
+      {
+       "bbox": {
+        "b": 420.81357243816296,
+        "coord_origin": "TOPLEFT",
+        "l": 487.2979,
+        "r": 532.8838,
+        "t": 412.0920000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 17,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 16,
+       "text": "10,323,439"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 431.81157243816295,
+        "coord_origin": "TOPLEFT",
+        "l": 56.656900000000064,
+        "r": 119.38960000000009,
+        "t": 423.0900000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 18,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 17,
+       "text": "Short term funds"
+      },
+      {
+       "bbox": {
+        "b": 431.81157243816295,
+        "coord_origin": "TOPLEFT",
+        "l": 236.27890000000005,
+        "r": 245.53090000000003,
+        "t": 423.0900000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 18,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 17,
+       "text": "15"
+      },
+      {
+       "bbox": {
+        "b": 431.81157243816295,
+        "coord_origin": "TOPLEFT",
+        "l": 272.71990000000005,
+        "r": 320.28400000000016,
+        "t": 423.0900000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 18,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 17,
+       "text": "36,608,696"
+      },
+      {
+       "bbox": {
+        "b": 431.81157243816295,
+        "coord_origin": "TOPLEFT",
+        "l": 350.57890000000003,
+        "r": 391.1329000000001,
+        "t": 423.0900000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 18,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 17,
+       "text": "9,090,851"
+      },
+      {
+       "bbox": {
+        "b": 431.81157243816295,
+        "coord_origin": "TOPLEFT",
+        "l": 415.82890000000003,
+        "r": 462.0079,
+        "t": 423.0900000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 18,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 17,
+       "text": "15,536,644"
+      },
+      {
+       "bbox": {
+        "b": 431.81157243816295,
+        "coord_origin": "TOPLEFT",
+        "l": 529.0039,
+        "r": 532.8649,
+        "t": 423.0900000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 18,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 17,
+       "text": "-"
+      }
+     ],
+     [
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 19,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 18,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 19,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 18,
+       "text": ""
+      },
+      {
+       "bbox": {
+        "b": 453.80757243816294,
+        "coord_origin": "TOPLEFT",
+        "l": 271.55890000000005,
+        "r": 320.26240000000007,
+        "t": 445.08600000000035
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 19,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 18,
+       "text": "131,563,272"
+      },
+      {
+       "bbox": {
+        "b": 453.80757243816294,
+        "coord_origin": "TOPLEFT",
+        "l": 344.12590000000006,
+        "r": 391.1311,
+        "t": 445.08600000000035
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 19,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 18,
+       "text": "83,043,233"
+      },
+      {
+       "bbox": {
+        "b": 453.80757243816294,
+        "coord_origin": "TOPLEFT",
+        "l": 416.57590000000005,
+        "r": 461.99530000000004,
+        "t": 445.08600000000035
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 19,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 18,
+       "text": "40,221,463"
+      },
+      {
+       "bbox": {
+        "b": 453.80757243816294,
+        "coord_origin": "TOPLEFT",
+        "l": 487.21690000000007,
+        "r": 532.8675999999999,
+        "t": 445.08600000000035
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 19,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 18,
+       "text": "10,422,869"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 477.4314158043278,
+        "coord_origin": "TOPLEFT",
+        "l": 56.63890000000009,
+        "r": 119.2447000000001,
+        "t": 468.0900000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 20,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 19,
+       "text": "TOTAL ASSETS"
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 20,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 19,
+       "text": ""
+      },
+      {
+       "bbox": {
+        "b": 476.81157243816295,
+        "coord_origin": "TOPLEFT",
+        "l": 270.05590000000007,
+        "r": 320.2606000000002,
+        "t": 468.0900000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 20,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 19,
+       "text": "194,387,668"
+      },
+      {
+       "bbox": {
+        "b": 476.81157243816295,
+        "coord_origin": "TOPLEFT",
+        "l": 340.14790000000005,
+        "r": 391.1248000000001,
+        "t": 468.0900000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 20,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 19,
+       "text": "150,098,244"
+      },
+      {
+       "bbox": {
+        "b": 476.81157243816295,
+        "coord_origin": "TOPLEFT",
+        "l": 413.76790000000005,
+        "r": 461.9899000000001,
+        "t": 468.0900000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 20,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 19,
+       "text": "146,317,097"
+      },
+      {
+       "bbox": {
+        "b": 476.81157243816295,
+        "coord_origin": "TOPLEFT",
+        "l": 483.9229,
+        "r": 532.8523000000001,
+        "t": 468.0900000000004
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 20,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 19,
+       "text": "105,153,447"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 511.46941580432735,
+        "coord_origin": "TOPLEFT",
+        "l": 56.69290000000001,
+        "r": 158.8159,
+        "t": 502.12799999999993
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 21,
+       "fillable": false,
+       "row_header": false,
+       "row_section": true,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 20,
+       "text": "EQUITY AND LIABILITIES"
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 21,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 20,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 21,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 20,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 21,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 20,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 21,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 20,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 21,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 20,
+       "text": ""
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 533.4654158043273,
+        "coord_origin": "TOPLEFT",
+        "l": 56.69290000000001,
+        "r": 228.42370000000005,
+        "t": 524.1239999999999
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 22,
+       "fillable": false,
+       "row_header": false,
+       "row_section": true,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 21,
+       "text": "Equity attributable to owners of the parent"
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 22,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 21,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 22,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 21,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 22,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 21,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 22,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 21,
+       "text": ""
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 22,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 21,
+       "text": ""
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 554.8495724381626,
+        "coord_origin": "TOPLEFT",
+        "l": 56.6929,
+        "r": 105.19930000000002,
+        "t": 546.1279999999999
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 23,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 22,
+       "text": "Share capital"
+      },
+      {
+       "bbox": {
+        "b": 554.8495724381626,
+        "coord_origin": "TOPLEFT",
+        "l": 236.2519,
+        "r": 245.6299,
+        "t": 546.1279999999999
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 23,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 22,
+       "text": "16"
+      },
+      {
+       "bbox": {
+        "b": 554.8495724381626,
+        "coord_origin": "TOPLEFT",
+        "l": 272.1349,
+        "r": 320.31550000000004,
+        "t": 546.1279999999999
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 23,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 22,
+       "text": "113,441,532"
+      },
+      {
+       "bbox": {
+        "b": 554.8495724381626,
+        "coord_origin": "TOPLEFT",
+        "l": 343.39150000000006,
+        "r": 391.1707000000002,
+        "t": 546.1279999999999
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 23,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 22,
+       "text": "68,000,000"
+      },
+      {
+       "bbox": {
+        "b": 554.8495724381626,
+        "coord_origin": "TOPLEFT",
+        "l": 413.8669,
+        "r": 462.0475,
+        "t": 546.1279999999999
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 23,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 22,
+       "text": "113,441,532"
+      },
+      {
+       "bbox": {
+        "b": 554.8495724381626,
+        "coord_origin": "TOPLEFT",
+        "l": 485.12350000000004,
+        "r": 532.9026999999999,
+        "t": 546.1279999999999
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 23,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 22,
+       "text": "68,000,000"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 565.8475724381625,
+        "coord_origin": "TOPLEFT",
+        "l": 56.69290000000001,
+        "r": 91.27270000000001,
+        "t": 557.126
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 24,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 23,
+       "text": "Reserves"
+      },
+      {
+       "bbox": {
+        "b": 565.8475724381625,
+        "coord_origin": "TOPLEFT",
+        "l": 236.48590000000002,
+        "r": 245.3959,
+        "t": 557.126
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 24,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 23,
+       "text": "17"
+      },
+      {
+       "bbox": {
+        "b": 565.8475724381625,
+        "coord_origin": "TOPLEFT",
+        "l": 274.8259,
+        "r": 320.31820000000005,
+        "t": 557.126
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 24,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 23,
+       "text": "45,661,567"
+      },
+      {
+       "bbox": {
+        "b": 565.8475724381625,
+        "coord_origin": "TOPLEFT",
+        "l": 346.3849,
+        "r": 391.18420000000003,
+        "t": 557.126
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 24,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 23,
+       "text": "43,677,754"
+      },
+      {
+       "bbox": {
+        "b": 565.8475724381625,
+        "coord_origin": "TOPLEFT",
+        "l": 416.2789,
+        "r": 462.0484,
+        "t": 557.126
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 24,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 23,
+       "text": "26,332,792"
+      },
+      {
+       "bbox": {
+        "b": 565.8475724381625,
+        "coord_origin": "TOPLEFT",
+        "l": 486.38890000000004,
+        "r": 532.9197999999999,
+        "t": 557.126
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 24,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 23,
+       "text": "29,495,507"
+      }
+     ],
+     [
+      {
+       "bbox": {
+        "b": 589.4714158043273,
+        "coord_origin": "TOPLEFT",
+        "l": 56.70190000000002,
+        "r": 117.70570000000004,
+        "t": 580.1299999999999
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 1,
+       "end_row_offset_idx": 25,
+       "fillable": false,
+       "row_header": true,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 0,
+       "start_row_offset_idx": 24,
+       "text": "TOTAL EQUITY"
+      },
+      {
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 2,
+       "end_row_offset_idx": 25,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 1,
+       "start_row_offset_idx": 24,
+       "text": ""
+      },
+      {
+       "bbox": {
+        "b": 588.8515724381625,
+        "coord_origin": "TOPLEFT",
+        "l": 270.9379,
+        "r": 320.3272000000001,
+        "t": 580.1299999999999
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 3,
+       "end_row_offset_idx": 25,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 2,
+       "start_row_offset_idx": 24,
+       "text": "159,103,099"
+      },
+      {
+       "bbox": {
+        "b": 588.8515724381625,
+        "coord_origin": "TOPLEFT",
+        "l": 345.27790000000005,
+        "r": 391.18960000000015,
+        "t": 580.1299999999999
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 4,
+       "end_row_offset_idx": 25,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 3,
+       "start_row_offset_idx": 24,
+       "text": "111,677,754"
+      },
+      {
+       "bbox": {
+        "b": 588.8515724381625,
+        "coord_origin": "TOPLEFT",
+        "l": 412.9759,
+        "r": 462.0502,
+        "t": 580.1299999999999
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 5,
+       "end_row_offset_idx": 25,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 4,
+       "start_row_offset_idx": 24,
+       "text": "139,774,324"
+      },
+      {
+       "bbox": {
+        "b": 588.8515724381625,
+        "coord_origin": "TOPLEFT",
+        "l": 487.52290000000005,
+        "r": 532.9153,
+        "t": 580.1299999999999
+       },
+       "col_span": 1,
+       "column_header": false,
+       "end_col_offset_idx": 6,
+       "end_row_offset_idx": 25,
+       "fillable": false,
+       "row_header": false,
+       "row_section": false,
+       "row_span": 1,
+       "start_col_offset_idx": 5,
+       "start_row_offset_idx": 24,
+       "text": "97,495,507"
+      }
+     ]
+    ],
+    "num_cols": 6,
+    "num_rows": 25,
+    "orientation": "rot_0",
+    "table_cells": [
+     {
+      "bbox": {
+       "b": 189.46741580432752,
+       "coord_origin": "TOPLEFT",
+       "l": 330.3199,
+       "r": 391.1779000000001,
+       "t": 158.13
+      },
+      "col_span": 1,
+      "column_header": true,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 2,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 1,
+      "text": "Group 2024 RM"
+     },
+     {
+      "bbox": {
+       "b": 167.47141580432742,
+       "coord_origin": "TOPLEFT",
+       "l": 464.8969,
+       "r": 504.5491,
+       "t": 158.13
+      },
+      "col_span": 2,
+      "column_header": true,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 1,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 0,
+      "text": "Company"
+     },
+     {
+      "bbox": {
+       "b": 189.46741580432752,
+       "coord_origin": "TOPLEFT",
+       "l": 298.03690000000006,
+       "r": 320.3083000000001,
+       "t": 169.12800000000004
+      },
+      "col_span": 1,
+      "column_header": true,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 2,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 1,
+      "text": "2025 RM"
+     },
+     {
+      "bbox": {
+       "b": 189.46741580432752,
+       "coord_origin": "TOPLEFT",
+       "l": 439.76890000000003,
+       "r": 462.04030000000006,
+       "t": 169.12800000000004
+      },
+      "col_span": 1,
+      "column_header": true,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 2,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 1,
+      "text": "2025 RM"
+     },
+     {
+      "bbox": {
+       "b": 189.46741580432752,
+       "coord_origin": "TOPLEFT",
+       "l": 510.54130000000004,
+       "r": 532.9099000000001,
+       "t": 169.12800000000004
+      },
+      "col_span": 1,
+      "column_header": true,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 2,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 1,
+      "text": "2024 RM"
+     },
+     {
+      "bbox": {
+       "b": 189.46741580432752,
+       "coord_origin": "TOPLEFT",
+       "l": 231.07690000000005,
+       "r": 250.78960000000004,
+       "t": 180.1260000000001
+      },
+      "col_span": 1,
+      "column_header": true,
+      "end_col_offset_idx": 2,
+      "end_row_offset_idx": 2,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 1,
+      "start_row_offset_idx": 1,
+      "text": "Note"
+     },
+     {
+      "bbox": {
+       "b": 212.47141580432753,
+       "coord_origin": "TOPLEFT",
+       "l": 56.68390000000011,
+       "r": 90.37360000000011,
+       "t": 203.1300000000001
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 3,
+      "fillable": false,
+      "row_header": false,
+      "row_section": true,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 2,
+      "text": "ASSETS"
+     },
+     {
+      "bbox": {
+       "b": 234.46741580432752,
+       "coord_origin": "TOPLEFT",
+       "l": 56.68390000000011,
+       "r": 136.08820000000009,
+       "t": 225.1260000000001
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 4,
+      "fillable": false,
+      "row_header": false,
+      "row_section": true,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 3,
+      "text": "Non-current assets"
+     },
+     {
+      "bbox": {
+       "b": 255.8435724381627,
+       "coord_origin": "TOPLEFT",
+       "l": 56.68390000000011,
+       "r": 168.69520000000014,
+       "t": 247.12200000000018
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 5,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 4,
+      "text": "Property, plant and equipment"
+     },
+     {
+      "bbox": {
+       "b": 255.8435724381627,
+       "coord_origin": "TOPLEFT",
+       "l": 238.3039000000001,
+       "r": 243.5689000000001,
+       "t": 247.12200000000018
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 2,
+      "end_row_offset_idx": 5,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 1,
+      "start_row_offset_idx": 4,
+      "text": "5"
+     },
+     {
+      "bbox": {
+       "b": 255.8435724381627,
+       "coord_origin": "TOPLEFT",
+       "l": 273.2239000000001,
+       "r": 320.3101000000001,
+       "t": 247.12200000000018
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 5,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 4,
+      "text": "42,343,659"
+     },
+     {
+      "bbox": {
+       "b": 255.8435724381627,
+       "coord_origin": "TOPLEFT",
+       "l": 345.4309000000001,
+       "r": 391.17070000000024,
+       "t": 247.12200000000018
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 5,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 4,
+      "text": "41,269,998"
+     },
+     {
+      "bbox": {
+       "b": 255.8435724381627,
+       "coord_origin": "TOPLEFT",
+       "l": 432.9199000000001,
+       "r": 462.03670000000017,
+       "t": 247.12200000000018
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 5,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 4,
+      "text": "89,846"
+     },
+     {
+      "bbox": {
+       "b": 255.8435724381627,
+       "coord_origin": "TOPLEFT",
+       "l": 505.60390000000007,
+       "r": 532.9009,
+       "t": 247.12200000000018
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 5,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 4,
+      "text": "42,612"
+     },
+     {
+      "bbox": {
+       "b": 266.84157243816276,
+       "coord_origin": "TOPLEFT",
+       "l": 56.67490000000009,
+       "r": 131.2354000000001,
+       "t": 258.12000000000023
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 6,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 5,
+      "text": "Right-of-use assets"
+     },
+     {
+      "bbox": {
+       "b": 266.84157243816276,
+       "coord_origin": "TOPLEFT",
+       "l": 238.23190000000008,
+       "r": 243.62290000000007,
+       "t": 258.12000000000023
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 2,
+      "end_row_offset_idx": 6,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 1,
+      "start_row_offset_idx": 5,
+      "text": "6"
+     },
+     {
+      "bbox": {
+       "b": 266.84157243816276,
+       "coord_origin": "TOPLEFT",
+       "l": 276.62590000000006,
+       "r": 320.29840000000013,
+       "t": 258.12000000000023
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 6,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 5,
+      "text": "19,074,737"
+     },
+     {
+      "bbox": {
+       "b": 266.84157243816276,
+       "coord_origin": "TOPLEFT",
+       "l": 347.2039000000001,
+       "r": 391.1626000000001,
+       "t": 258.12000000000023
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 6,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 5,
+      "text": "19,871,433"
+     },
+     {
+      "bbox": {
+       "b": 266.84157243816276,
+       "coord_origin": "TOPLEFT",
+       "l": 458.1649000000001,
+       "r": 462.0259000000001,
+       "t": 258.12000000000023
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 6,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 5,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 266.84157243816276,
+       "coord_origin": "TOPLEFT",
+       "l": 529.0309000000001,
+       "r": 532.8919000000001,
+       "t": 258.12000000000023
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 6,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 5,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 277.8395724381628,
+       "coord_origin": "TOPLEFT",
+       "l": 56.66590000000008,
+       "r": 138.22570000000013,
+       "t": 269.1180000000003
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 7,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 6,
+      "text": "Investment properties"
+     },
+     {
+      "bbox": {
+       "b": 277.8395724381628,
+       "coord_origin": "TOPLEFT",
+       "l": 238.4569000000001,
+       "r": 243.3799000000001,
+       "t": 269.1180000000003
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 2,
+      "end_row_offset_idx": 7,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 1,
+      "start_row_offset_idx": 6,
+      "text": "7"
+     },
+     {
+      "bbox": {
+       "b": 277.8395724381628,
+       "coord_origin": "TOPLEFT",
+       "l": 316.43290000000013,
+       "r": 320.2939000000001,
+       "t": 269.1180000000003
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 7,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 6,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 277.8395724381628,
+       "coord_origin": "TOPLEFT",
+       "l": 387.2989000000001,
+       "r": 391.1599000000001,
+       "t": 269.1180000000003
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 7,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 6,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 277.8395724381628,
+       "coord_origin": "TOPLEFT",
+       "l": 417.2239000000001,
+       "r": 462.0106000000002,
+       "t": 269.1180000000003
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 7,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 6,
+      "text": "21,720,000"
+     },
+     {
+      "bbox": {
+       "b": 277.8395724381628,
+       "coord_origin": "TOPLEFT",
+       "l": 487.09090000000015,
+       "r": 532.8783999999999,
+       "t": 269.1180000000003
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 7,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 6,
+      "text": "22,506,810"
+     },
+     {
+      "bbox": {
+       "b": 288.83757243816285,
+       "coord_origin": "TOPLEFT",
+       "l": 56.665900000000136,
+       "r": 157.56220000000016,
+       "t": 280.1160000000003
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 8,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 7,
+      "text": "Investments in subsidiaries"
+     },
+     {
+      "bbox": {
+       "b": 288.83757243816285,
+       "coord_origin": "TOPLEFT",
+       "l": 238.22290000000012,
+       "r": 243.61390000000011,
+       "t": 280.1160000000003
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 2,
+      "end_row_offset_idx": 8,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 1,
+      "start_row_offset_idx": 7,
+      "text": "8"
+     },
+     {
+      "bbox": {
+       "b": 288.83757243816285,
+       "coord_origin": "TOPLEFT",
+       "l": 316.43290000000013,
+       "r": 320.2939000000001,
+       "t": 280.1160000000003
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 8,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 7,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 288.83757243816285,
+       "coord_origin": "TOPLEFT",
+       "l": 387.2989000000001,
+       "r": 391.1599000000001,
+       "t": 280.1160000000003
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 8,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 7,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 288.83757243816285,
+       "coord_origin": "TOPLEFT",
+       "l": 415.46890000000013,
+       "r": 462.0232000000002,
+       "t": 280.1160000000003
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 8,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 7,
+      "text": "84,285,788"
+     },
+     {
+      "bbox": {
+       "b": 288.83757243816285,
+       "coord_origin": "TOPLEFT",
+       "l": 491.5639000000001,
+       "r": 532.8901,
+       "t": 280.1160000000003
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 8,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 7,
+      "text": "72,181,156"
+     },
+     {
+      "bbox": {
+       "b": 299.8355724381629,
+       "coord_origin": "TOPLEFT",
+       "l": 56.66590000000008,
+       "r": 125.80750000000009,
+       "t": 291.1140000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 9,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 8,
+      "text": "Other investments"
+     },
+     {
+      "bbox": {
+       "b": 299.8355724381629,
+       "coord_origin": "TOPLEFT",
+       "l": 238.22290000000007,
+       "r": 243.61390000000006,
+       "t": 291.1140000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 2,
+      "end_row_offset_idx": 9,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 1,
+      "start_row_offset_idx": 8,
+      "text": "9"
+     },
+     {
+      "bbox": {
+       "b": 299.8355724381629,
+       "coord_origin": "TOPLEFT",
+       "l": 316.4329000000001,
+       "r": 320.29390000000006,
+       "t": 291.1140000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 9,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 8,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 299.8355724381629,
+       "coord_origin": "TOPLEFT",
+       "l": 349.6339000000001,
+       "r": 391.1491000000002,
+       "t": 291.1140000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 9,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 8,
+      "text": "4,766,580"
+     },
+     {
+      "bbox": {
+       "b": 299.8355724381629,
+       "coord_origin": "TOPLEFT",
+       "l": 458.1649000000001,
+       "r": 462.0259000000001,
+       "t": 291.1140000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 9,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 8,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 299.8355724381629,
+       "coord_origin": "TOPLEFT",
+       "l": 529.0309000000001,
+       "r": 532.8919000000001,
+       "t": 291.1140000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 9,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 8,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 310.83357243816295,
+       "coord_origin": "TOPLEFT",
+       "l": 56.66590000000008,
+       "r": 128.86570000000015,
+       "t": 302.1120000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 10,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 9,
+      "text": "Deferred tax assets"
+     },
+     {
+      "bbox": {
+       "b": 310.83357243816295,
+       "coord_origin": "TOPLEFT",
+       "l": 236.1979000000001,
+       "r": 245.6389000000001,
+       "t": 302.1120000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 2,
+      "end_row_offset_idx": 10,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 1,
+      "start_row_offset_idx": 9,
+      "text": "10"
+     },
+     {
+      "bbox": {
+       "b": 310.83357243816295,
+       "coord_origin": "TOPLEFT",
+       "l": 279.2899000000001,
+       "r": 320.28400000000016,
+       "t": 302.1120000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 10,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 9,
+      "text": "1,406,000"
+     },
+     {
+      "bbox": {
+       "b": 310.83357243816295,
+       "coord_origin": "TOPLEFT",
+       "l": 353.6749000000001,
+       "r": 391.15360000000015,
+       "t": 302.1120000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 10,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 9,
+      "text": "1,147,000"
+     },
+     {
+      "bbox": {
+       "b": 310.83357243816295,
+       "coord_origin": "TOPLEFT",
+       "l": 458.1739000000001,
+       "r": 462.0349000000001,
+       "t": 302.1120000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 10,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 9,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 310.83357243816295,
+       "coord_origin": "TOPLEFT",
+       "l": 529.0399000000001,
+       "r": 532.9009000000001,
+       "t": 302.1120000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 10,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 9,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 332.82957243816304,
+       "coord_origin": "TOPLEFT",
+       "l": 273.4669000000001,
+       "r": 320.30380000000014,
+       "t": 324.1080000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 11,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 10,
+      "text": "62,824,396"
+     },
+     {
+      "bbox": {
+       "b": 332.82957243816304,
+       "coord_origin": "TOPLEFT",
+       "l": 347.90590000000014,
+       "r": 391.1509000000002,
+       "t": 324.1080000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 11,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 10,
+      "text": "67,055,011"
+     },
+     {
+      "bbox": {
+       "b": 332.82957243816304,
+       "coord_origin": "TOPLEFT",
+       "l": 410.34790000000015,
+       "r": 462.0259000000002,
+       "t": 324.1080000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 11,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 10,
+      "text": "106,095,634"
+     },
+     {
+      "bbox": {
+       "b": 332.82957243816304,
+       "coord_origin": "TOPLEFT",
+       "l": 486.59590000000014,
+       "r": 532.8883,
+       "t": 324.1080000000005
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 11,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 10,
+      "text": "94,730,578"
+     },
+     {
+      "bbox": {
+       "b": 355.44541580432787,
+       "coord_origin": "TOPLEFT",
+       "l": 56.665900000000136,
+       "r": 116.83090000000013,
+       "t": 346.10400000000044
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 12,
+      "fillable": false,
+      "row_header": false,
+      "row_section": true,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 11,
+      "text": "Current assets"
+     },
+     {
+      "bbox": {
+       "b": 376.821572438163,
+       "coord_origin": "TOPLEFT",
+       "l": 56.66590000000008,
+       "r": 97.75450000000009,
+       "t": 368.1000000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 13,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 12,
+      "text": "Inventories"
+     },
+     {
+      "bbox": {
+       "b": 376.821572438163,
+       "coord_origin": "TOPLEFT",
+       "l": 236.92690000000007,
+       "r": 244.90090000000006,
+       "t": 368.1000000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 2,
+      "end_row_offset_idx": 13,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 1,
+      "start_row_offset_idx": 12,
+      "text": "11"
+     },
+     {
+      "bbox": {
+       "b": 376.821572438163,
+       "coord_origin": "TOPLEFT",
+       "l": 277.95790000000005,
+       "r": 320.28670000000005,
+       "t": 368.1000000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 13,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 12,
+      "text": "21,017,370"
+     },
+     {
+      "bbox": {
+       "b": 376.821572438163,
+       "coord_origin": "TOPLEFT",
+       "l": 347.71690000000007,
+       "r": 391.1527000000002,
+       "t": 368.1000000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 13,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 12,
+      "text": "14,647,951"
+     },
+     {
+      "bbox": {
+       "b": 376.821572438163,
+       "coord_origin": "TOPLEFT",
+       "l": 458.1559000000001,
+       "r": 462.0169000000001,
+       "t": 368.1000000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 13,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 12,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 376.821572438163,
+       "coord_origin": "TOPLEFT",
+       "l": 529.0219000000001,
+       "r": 532.8829000000001,
+       "t": 368.1000000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 13,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 12,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 387.819572438163,
+       "coord_origin": "TOPLEFT",
+       "l": 56.656900000000064,
+       "r": 159.68440000000012,
+       "t": 379.0980000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 14,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 13,
+      "text": "Trade and other receivables"
+     },
+     {
+      "bbox": {
+       "b": 387.819572438163,
+       "coord_origin": "TOPLEFT",
+       "l": 236.36890000000005,
+       "r": 245.44990000000004,
+       "t": 379.0980000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 2,
+      "end_row_offset_idx": 14,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 1,
+      "start_row_offset_idx": 13,
+      "text": "12"
+     },
+     {
+      "bbox": {
+       "b": 387.819572438163,
+       "coord_origin": "TOPLEFT",
+       "l": 274.53790000000004,
+       "r": 320.2912000000001,
+       "t": 379.0980000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 14,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 13,
+      "text": "10,288,436"
+     },
+     {
+      "bbox": {
+       "b": 387.819572438163,
+       "coord_origin": "TOPLEFT",
+       "l": 347.66290000000004,
+       "r": 391.1491000000001,
+       "t": 379.0980000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 14,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 13,
+      "text": "12,192,455"
+     },
+     {
+      "bbox": {
+       "b": 387.819572438163,
+       "coord_origin": "TOPLEFT",
+       "l": 429.22090000000003,
+       "r": 462.02320000000014,
+       "t": 379.0980000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 14,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 13,
+      "text": "128,866"
+     },
+     {
+      "bbox": {
+       "b": 387.819572438163,
+       "coord_origin": "TOPLEFT",
+       "l": 503.76790000000005,
+       "r": 532.8802000000001,
+       "t": 379.0980000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 14,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 13,
+      "text": "99,430"
+     },
+     {
+      "bbox": {
+       "b": 398.817572438163,
+       "coord_origin": "TOPLEFT",
+       "l": 56.656900000000064,
+       "r": 115.71760000000009,
+       "t": 390.0960000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 15,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 14,
+      "text": "Contract assets"
+     },
+     {
+      "bbox": {
+       "b": 398.817572438163,
+       "coord_origin": "TOPLEFT",
+       "l": 236.25190000000003,
+       "r": 245.56690000000003,
+       "t": 390.0960000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 2,
+      "end_row_offset_idx": 15,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 1,
+      "start_row_offset_idx": 14,
+      "text": "13"
+     },
+     {
+      "bbox": {
+       "b": 398.817572438163,
+       "coord_origin": "TOPLEFT",
+       "l": 279.60490000000004,
+       "r": 320.2840000000001,
+       "t": 390.0960000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 15,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 14,
+      "text": "1,834,889"
+     },
+     {
+      "bbox": {
+       "b": 398.817572438163,
+       "coord_origin": "TOPLEFT",
+       "l": 387.28990000000005,
+       "r": 391.15090000000004,
+       "t": 390.0960000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 15,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 14,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 398.817572438163,
+       "coord_origin": "TOPLEFT",
+       "l": 458.15590000000003,
+       "r": 462.0169,
+       "t": 390.0960000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 15,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 14,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 398.817572438163,
+       "coord_origin": "TOPLEFT",
+       "l": 529.0219000000001,
+       "r": 532.8829000000001,
+       "t": 390.0960000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 15,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 14,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 409.815572438163,
+       "coord_origin": "TOPLEFT",
+       "l": 56.656900000000064,
+       "r": 124.4053000000001,
+       "t": 401.0940000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 16,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 15,
+      "text": "Current tax assets"
+     },
+     {
+      "bbox": {
+       "b": 409.815572438163,
+       "coord_origin": "TOPLEFT",
+       "l": 287.2279000000001,
+       "r": 320.27950000000016,
+       "t": 401.0940000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 16,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 15,
+      "text": "180,854"
+     },
+     {
+      "bbox": {
+       "b": 409.815572438163,
+       "coord_origin": "TOPLEFT",
+       "l": 360.1189000000001,
+       "r": 391.1464000000002,
+       "t": 401.0940000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 16,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 15,
+      "text": "148,714"
+     },
+     {
+      "bbox": {
+       "b": 409.815572438163,
+       "coord_origin": "TOPLEFT",
+       "l": 458.1559000000001,
+       "r": 462.0169000000001,
+       "t": 401.0940000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 16,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 15,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 409.815572438163,
+       "coord_origin": "TOPLEFT",
+       "l": 529.0219000000001,
+       "r": 532.8829000000001,
+       "t": 401.0940000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 16,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 15,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 420.81357243816296,
+       "coord_origin": "TOPLEFT",
+       "l": 56.656900000000064,
+       "r": 148.68190000000004,
+       "t": 412.0920000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 17,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 16,
+      "text": "Cash and bank balances"
+     },
+     {
+      "bbox": {
+       "b": 420.81357243816296,
+       "coord_origin": "TOPLEFT",
+       "l": 236.18890000000007,
+       "r": 245.62090000000006,
+       "t": 412.0920000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 2,
+      "end_row_offset_idx": 17,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 1,
+      "start_row_offset_idx": 16,
+      "text": "14"
+     },
+     {
+      "bbox": {
+       "b": 420.81357243816296,
+       "coord_origin": "TOPLEFT",
+       "l": 275.25790000000006,
+       "r": 320.28130000000004,
+       "t": 412.0920000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 17,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 16,
+      "text": "61,633,027"
+     },
+     {
+      "bbox": {
+       "b": 420.81357243816296,
+       "coord_origin": "TOPLEFT",
+       "l": 344.1079000000001,
+       "r": 391.14820000000014,
+       "t": 412.0920000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 17,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 16,
+      "text": "46,963,262"
+     },
+     {
+      "bbox": {
+       "b": 420.81357243816296,
+       "coord_origin": "TOPLEFT",
+       "l": 415.17190000000005,
+       "r": 462.0142,
+       "t": 412.0920000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 17,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 16,
+      "text": "24,555,953"
+     },
+     {
+      "bbox": {
+       "b": 420.81357243816296,
+       "coord_origin": "TOPLEFT",
+       "l": 487.2979,
+       "r": 532.8838,
+       "t": 412.0920000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 17,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 16,
+      "text": "10,323,439"
+     },
+     {
+      "bbox": {
+       "b": 431.81157243816295,
+       "coord_origin": "TOPLEFT",
+       "l": 56.656900000000064,
+       "r": 119.38960000000009,
+       "t": 423.0900000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 18,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 17,
+      "text": "Short term funds"
+     },
+     {
+      "bbox": {
+       "b": 431.81157243816295,
+       "coord_origin": "TOPLEFT",
+       "l": 236.27890000000005,
+       "r": 245.53090000000003,
+       "t": 423.0900000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 2,
+      "end_row_offset_idx": 18,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 1,
+      "start_row_offset_idx": 17,
+      "text": "15"
+     },
+     {
+      "bbox": {
+       "b": 431.81157243816295,
+       "coord_origin": "TOPLEFT",
+       "l": 272.71990000000005,
+       "r": 320.28400000000016,
+       "t": 423.0900000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 18,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 17,
+      "text": "36,608,696"
+     },
+     {
+      "bbox": {
+       "b": 431.81157243816295,
+       "coord_origin": "TOPLEFT",
+       "l": 350.57890000000003,
+       "r": 391.1329000000001,
+       "t": 423.0900000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 18,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 17,
+      "text": "9,090,851"
+     },
+     {
+      "bbox": {
+       "b": 431.81157243816295,
+       "coord_origin": "TOPLEFT",
+       "l": 415.82890000000003,
+       "r": 462.0079,
+       "t": 423.0900000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 18,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 17,
+      "text": "15,536,644"
+     },
+     {
+      "bbox": {
+       "b": 431.81157243816295,
+       "coord_origin": "TOPLEFT",
+       "l": 529.0039,
+       "r": 532.8649,
+       "t": 423.0900000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 18,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 17,
+      "text": "-"
+     },
+     {
+      "bbox": {
+       "b": 453.80757243816294,
+       "coord_origin": "TOPLEFT",
+       "l": 271.55890000000005,
+       "r": 320.26240000000007,
+       "t": 445.08600000000035
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 19,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 18,
+      "text": "131,563,272"
+     },
+     {
+      "bbox": {
+       "b": 453.80757243816294,
+       "coord_origin": "TOPLEFT",
+       "l": 344.12590000000006,
+       "r": 391.1311,
+       "t": 445.08600000000035
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 19,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 18,
+      "text": "83,043,233"
+     },
+     {
+      "bbox": {
+       "b": 453.80757243816294,
+       "coord_origin": "TOPLEFT",
+       "l": 416.57590000000005,
+       "r": 461.99530000000004,
+       "t": 445.08600000000035
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 19,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 18,
+      "text": "40,221,463"
+     },
+     {
+      "bbox": {
+       "b": 453.80757243816294,
+       "coord_origin": "TOPLEFT",
+       "l": 487.21690000000007,
+       "r": 532.8675999999999,
+       "t": 445.08600000000035
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 19,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 18,
+      "text": "10,422,869"
+     },
+     {
+      "bbox": {
+       "b": 477.4314158043278,
+       "coord_origin": "TOPLEFT",
+       "l": 56.63890000000009,
+       "r": 119.2447000000001,
+       "t": 468.0900000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 20,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 19,
+      "text": "TOTAL ASSETS"
+     },
+     {
+      "bbox": {
+       "b": 476.81157243816295,
+       "coord_origin": "TOPLEFT",
+       "l": 270.05590000000007,
+       "r": 320.2606000000002,
+       "t": 468.0900000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 20,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 19,
+      "text": "194,387,668"
+     },
+     {
+      "bbox": {
+       "b": 476.81157243816295,
+       "coord_origin": "TOPLEFT",
+       "l": 340.14790000000005,
+       "r": 391.1248000000001,
+       "t": 468.0900000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 20,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 19,
+      "text": "150,098,244"
+     },
+     {
+      "bbox": {
+       "b": 476.81157243816295,
+       "coord_origin": "TOPLEFT",
+       "l": 413.76790000000005,
+       "r": 461.9899000000001,
+       "t": 468.0900000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 20,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 19,
+      "text": "146,317,097"
+     },
+     {
+      "bbox": {
+       "b": 476.81157243816295,
+       "coord_origin": "TOPLEFT",
+       "l": 483.9229,
+       "r": 532.8523000000001,
+       "t": 468.0900000000004
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 20,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 19,
+      "text": "105,153,447"
+     },
+     {
+      "bbox": {
+       "b": 511.46941580432735,
+       "coord_origin": "TOPLEFT",
+       "l": 56.69290000000001,
+       "r": 158.8159,
+       "t": 502.12799999999993
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 21,
+      "fillable": false,
+      "row_header": false,
+      "row_section": true,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 20,
+      "text": "EQUITY AND LIABILITIES"
+     },
+     {
+      "bbox": {
+       "b": 533.4654158043273,
+       "coord_origin": "TOPLEFT",
+       "l": 56.69290000000001,
+       "r": 228.42370000000005,
+       "t": 524.1239999999999
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 22,
+      "fillable": false,
+      "row_header": false,
+      "row_section": true,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 21,
+      "text": "Equity attributable to owners of the parent"
+     },
+     {
+      "bbox": {
+       "b": 554.8495724381626,
+       "coord_origin": "TOPLEFT",
+       "l": 56.6929,
+       "r": 105.19930000000002,
+       "t": 546.1279999999999
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 23,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 22,
+      "text": "Share capital"
+     },
+     {
+      "bbox": {
+       "b": 554.8495724381626,
+       "coord_origin": "TOPLEFT",
+       "l": 236.2519,
+       "r": 245.6299,
+       "t": 546.1279999999999
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 2,
+      "end_row_offset_idx": 23,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 1,
+      "start_row_offset_idx": 22,
+      "text": "16"
+     },
+     {
+      "bbox": {
+       "b": 554.8495724381626,
+       "coord_origin": "TOPLEFT",
+       "l": 272.1349,
+       "r": 320.31550000000004,
+       "t": 546.1279999999999
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 23,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 22,
+      "text": "113,441,532"
+     },
+     {
+      "bbox": {
+       "b": 554.8495724381626,
+       "coord_origin": "TOPLEFT",
+       "l": 343.39150000000006,
+       "r": 391.1707000000002,
+       "t": 546.1279999999999
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 23,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 22,
+      "text": "68,000,000"
+     },
+     {
+      "bbox": {
+       "b": 554.8495724381626,
+       "coord_origin": "TOPLEFT",
+       "l": 413.8669,
+       "r": 462.0475,
+       "t": 546.1279999999999
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 23,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 22,
+      "text": "113,441,532"
+     },
+     {
+      "bbox": {
+       "b": 554.8495724381626,
+       "coord_origin": "TOPLEFT",
+       "l": 485.12350000000004,
+       "r": 532.9026999999999,
+       "t": 546.1279999999999
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 23,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 22,
+      "text": "68,000,000"
+     },
+     {
+      "bbox": {
+       "b": 565.8475724381625,
+       "coord_origin": "TOPLEFT",
+       "l": 56.69290000000001,
+       "r": 91.27270000000001,
+       "t": 557.126
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 24,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 23,
+      "text": "Reserves"
+     },
+     {
+      "bbox": {
+       "b": 565.8475724381625,
+       "coord_origin": "TOPLEFT",
+       "l": 236.48590000000002,
+       "r": 245.3959,
+       "t": 557.126
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 2,
+      "end_row_offset_idx": 24,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 1,
+      "start_row_offset_idx": 23,
+      "text": "17"
+     },
+     {
+      "bbox": {
+       "b": 565.8475724381625,
+       "coord_origin": "TOPLEFT",
+       "l": 274.8259,
+       "r": 320.31820000000005,
+       "t": 557.126
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 24,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 23,
+      "text": "45,661,567"
+     },
+     {
+      "bbox": {
+       "b": 565.8475724381625,
+       "coord_origin": "TOPLEFT",
+       "l": 346.3849,
+       "r": 391.18420000000003,
+       "t": 557.126
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 24,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 23,
+      "text": "43,677,754"
+     },
+     {
+      "bbox": {
+       "b": 565.8475724381625,
+       "coord_origin": "TOPLEFT",
+       "l": 416.2789,
+       "r": 462.0484,
+       "t": 557.126
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 24,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 23,
+      "text": "26,332,792"
+     },
+     {
+      "bbox": {
+       "b": 565.8475724381625,
+       "coord_origin": "TOPLEFT",
+       "l": 486.38890000000004,
+       "r": 532.9197999999999,
+       "t": 557.126
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 24,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 23,
+      "text": "29,495,507"
+     },
+     {
+      "bbox": {
+       "b": 589.4714158043273,
+       "coord_origin": "TOPLEFT",
+       "l": 56.70190000000002,
+       "r": 117.70570000000004,
+       "t": 580.1299999999999
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 1,
+      "end_row_offset_idx": 25,
+      "fillable": false,
+      "row_header": true,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 0,
+      "start_row_offset_idx": 24,
+      "text": "TOTAL EQUITY"
+     },
+     {
+      "bbox": {
+       "b": 588.8515724381625,
+       "coord_origin": "TOPLEFT",
+       "l": 270.9379,
+       "r": 320.3272000000001,
+       "t": 580.1299999999999
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 3,
+      "end_row_offset_idx": 25,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 2,
+      "start_row_offset_idx": 24,
+      "text": "159,103,099"
+     },
+     {
+      "bbox": {
+       "b": 588.8515724381625,
+       "coord_origin": "TOPLEFT",
+       "l": 345.27790000000005,
+       "r": 391.18960000000015,
+       "t": 580.1299999999999
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 4,
+      "end_row_offset_idx": 25,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 3,
+      "start_row_offset_idx": 24,
+      "text": "111,677,754"
+     },
+     {
+      "bbox": {
+       "b": 588.8515724381625,
+       "coord_origin": "TOPLEFT",
+       "l": 412.9759,
+       "r": 462.0502,
+       "t": 580.1299999999999
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 5,
+      "end_row_offset_idx": 25,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 4,
+      "start_row_offset_idx": 24,
+      "text": "139,774,324"
+     },
+     {
+      "bbox": {
+       "b": 588.8515724381625,
+       "coord_origin": "TOPLEFT",
+       "l": 487.52290000000005,
+       "r": 532.9153,
+       "t": 580.1299999999999
+      },
+      "col_span": 1,
+      "column_header": false,
+      "end_col_offset_idx": 6,
+      "end_row_offset_idx": 25,
+      "fillable": false,
+      "row_header": false,
+      "row_section": false,
+      "row_span": 1,
+      "start_col_offset_idx": 5,
+      "start_row_offset_idx": 24,
+      "text": "97,495,507"
+     }
+    ]
+   },
+   "footnotes": [],
+   "label": "table",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "prov": [
+    {
+     "bbox": {
+      "b": 245.57802059073913,
+      "coord_origin": "BOTTOMLEFT",
+      "l": 55.14153361114399,
+      "r": 539.7968452492528,
+      "t": 686.8499240362389
+     },
+     "charspan": [
+      0,
+      0
+     ],
+     "page_no": 1
+    }
+   ],
+   "references": [],
+   "self_ref": "#/tables/0"
+  }
+ ],
+ "texts": [
+  {
+   "children": [],
+   "content_layer": "furniture",
+   "label": "page_header",
+   "orig": "FINANCIAL STATEMENTS",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "prov": [
+    {
+     "bbox": {
+      "b": 817.11816334283,
+      "coord_origin": "BOTTOMLEFT",
+      "l": 253.376,
+      "r": 342.1493000000001,
+      "t": 823.242
+     },
+     "charspan": [
+      0,
+      20
+     ],
+     "page_no": 1
+    }
+   ],
+   "self_ref": "#/texts/0",
+   "text": "FINANCIAL STATEMENTS"
+  },
+  {
+   "children": [],
+   "content_layer": "body",
+   "label": "section_header",
+   "level": 1,
+   "orig": "STATEMENTS OF FINANCIAL POSITION AS AT 30 JUNE 2025",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "prov": [
+    {
+     "bbox": {
+      "b": 749.9492105263158,
+      "coord_origin": "BOTTOMLEFT",
+      "l": 118.126,
+      "r": 477.15400000000005,
+      "t": 781.7900000000001
+     },
+     "charspan": [
+      0,
+      51
+     ],
+     "page_no": 1
+    }
+   ],
+   "self_ref": "#/texts/1",
+   "text": "STATEMENTS OF FINANCIAL POSITION AS AT 30 JUNE 2025"
+  },
+  {
+   "children": [],
+   "content_layer": "furniture",
+   "label": "page_footer",
+   "orig": "86 CARLO RINO GROUP BERHAD",
+   "parent": {
+    "$ref": "#/body"
+   },
+   "prov": [
+    {
+     "bbox": {
+      "b": 27.003063157894758,
+      "coord_origin": "BOTTOMLEFT",
+      "l": 40.2247,
+      "r": 171.1351,
+      "t": 33.997799999999984
+     },
+     "charspan": [
+      0,
+      26
+     ],
+     "page_no": 1
+    }
+   ],
+   "self_ref": "#/texts/2",
+   "text": "86 CARLO RINO GROUP BERHAD"
+  }
+ ],
+ "version": "1.12.0"
+}

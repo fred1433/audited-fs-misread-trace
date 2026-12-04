@@ -1,0 +1,35 @@
+{
+  "ALB2025": {
+    "issuer": "Ancom Logistics Berhad",
+    "market": "ACE Market of Bursa Malaysia Securities Berhad",
+    "framework": "MFRS",
+    "document": "Annual Report 2025 (financial year ended 31 May 2025)",
+    "url": "https://www.ancomlogistics.com.my/docs/agm/ALB-AR2025.pdf",
+    "sha256": "e16359ffe5ce1982fa01cf2d9d4512836201dfd61d7a5042b7f2046161829e79",
+    "pages": {"sofp": [70], "pl": [71]},
+    "printed_pages": {"70": "68", "71": "69"},
+    "role": "development"
+  },
+  "ALB2024": {
+    "issuer": "Ancom Logistics Berhad",
+    "market": "ACE Market of Bursa Malaysia Securities Berhad",
+    "framework": "MFRS",
+    "document": "Annual Report 2024 (financial year ended 31 May 2024)",
+    "url": "https://www.ancomlogistics.com.my/docs/agm/ALB-AR2024.pdf",
+    "sha256": "f4089b6ea22d67d97c514a4020cc744a250ba98bb81d9352c8172b9fab3a383e",
+    "pages": {"sofp": [67], "pl": [68]},
+    "printed_pages": {"67": "65", "68": "66"},
+    "role": "prior-year check only"
+  },
+  "CRG2025": {
+    "issuer": "Carlo Rino Group Berhad",
+    "market": "ACE Market of Bursa Malaysia Securities Berhad",
+    "framework": "MFRS",
+    "document": "Annual Report 2025 (financial year ended 30 June 2025)",
+    "url": "https://ir.carlorino.net/wp-content/uploads/2025/10/CRG-Annual-Report-2025.pdf",
+    "sha256": "8a266e29166de0d1bda53640a377c5b0b62cceba5639e7a174d4dc4209a12c5b",
+    "pages": {"sofp": [88, 89], "pl": [90]},
+    "printed_pages": {"88": "86", "89": "87", "90": "88"},
+    "role": "held-out"
+  }
+}

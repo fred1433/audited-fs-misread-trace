@@ -45,3 +45,29 @@ def test_entity_comes_from_where_the_word_is_printed():
     sofp = facts("CRG2025_p88")
     ppe = find(sofp, "Property, plant and equipment", "Group", 2025)
     assert ppe["printed"] == "42,343,659"
+
+
+def test_unlabelled_equity_subtotal_is_not_total_equity():
+    """ALB2025 p70: the unlabelled subtotal under "Equity attributable to owners of the parent"
+    (RM'000 16,627) matched the "total equity" rule first and became a second Total Equity."""
+    fs = facts("ALB2025_p70")
+    f = find(fs, "[Total Equity attributable to owners of the parent]", "Group", 2025)
+    assert f["printed"] == "16,627"
+    assert f["concept"] == "ifrs-full_EquityAttributableToOwnersOfParent"
+
+
+def test_model_is_never_offered_a_total_for_a_plain_line():
+    """Initial run: the local model put "Merger reserve" and "Reserves" on Equity attributable to owners,
+    and "Short term funds" on Current assets: totals offered as candidates for single lines."""
+    from reader.mapping import candidates
+    plain = {c for c, _ in candidates("sofp", total=False)}
+    for total in ("ifrs-full_EquityAttributableToOwnersOfParent", "ifrs-full_CurrentAssets", "ifrs-full_Assets"):
+        assert total not in plain
+    assert "ifrs-full_OtherReserves" in plain
+
+
+def test_eps_printed_in_sen_under_an_rm_header():
+    """CRG2025 p90: the column header says RM, the EPS heading says (sen); 1.75 is sen, not ringgit."""
+    fs = facts("CRG2025_p90")
+    eps = [f for f in fs if f["label"] == "Basic and Diluted" and f["value"] is not None]
+    assert [(f["printed"], f["unit"]) for f in eps] == [("1.75", "sen"), ("2.40", "sen")]
